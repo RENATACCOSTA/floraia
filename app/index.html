@@ -3763,6 +3763,7 @@ Responda SOMENTE com JSON: {"nome":"até 3 palavras","porque":"1 ou 2 frases cur
 .tr-check b{display:block;font-size:14.5px}.tr-check small{display:block;color:var(--soft);font-size:12.5px}
 .tr-meadas{display:inline-flex;flex-wrap:wrap;gap:4px;align-items:center;margin-top:4px}.tr-meadas i{width:16px;height:16px;border-radius:50%;border:1px solid #0002;display:inline-block}
 .tr-seg{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:6px}
+.tr-mais{margin:4px 0 0 32px;font-size:14px}.tr-mais summary{cursor:pointer;color:var(--rose);font-weight:600;min-height:36px;display:flex;align-items:center}.tr-mais p{margin:4px 0}.tr-mais b{display:inline}.tr-pgmais{font-size:12.5px;color:var(--soft)}
 .tr-falta{background:var(--rose2);border-radius:12px;padding:10px 12px;margin-top:12px;font-size:14px}
 .tr-fim{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:22px;padding-top:14px;border-top:1px dashed var(--line)}
 .tr-okmsg{color:var(--green);font-weight:700;margin:0}
@@ -3857,16 +3858,24 @@ const PONTOS={
 
 /* ---------- materiais ---------- */
 const ITENS=[
- {id:'bastidor',kit:true,t:'Bastidor de 15 cm',d:'Madeira ou bambu. É o tamanho dos riscos do app.',img:'bastidor-risco.jpg'},
- {id:'tecido',kit:true,t:'Tecido de algodão cru, 30 × 30 cm',d:'Firme e sem elasticidade. Lave e passe antes de bordar.',img:'bastidor-risco.jpg'},
- {id:'risco',kit:true,t:'Risco impresso',d:'No kit vem impresso. Sem kit, baixe o PDF do projeto e imprima em A4, escala 100%.',img:'risco-impresso.jpg'},
- {id:'agulha',kit:true,t:'Agulha de bordar nº 6',d:'Ponta fina e olho comprido, para passar 2 ou 3 fios. O kit traz 2.',img:'agulhas-tesoura.jpg'},
- {id:'tesoura',kit:true,t:'Tesoura pequena de arremate',d:'Corta os fios rente ao avesso, sem puxar o bordado.',img:'agulhas-tesoura.jpg'},
- {id:'passador',kit:true,t:'Passador de linha',d:'Facilita colocar vários fios na agulha. Opcional sem o kit.',img:'passador.jpg'},
- {id:'meadas',kit:true,t:'Meadas de linha de bordar',d:'Algodão, 6 fios por meada. O kit traz 7 cores.',img:'meadas.jpg',meadas:true},
- {id:'marcador',kit:false,t:'Caneta para tecido ou lápis macio',d:'Que apague com calor ou com água, de ponta fina. Não vem no kit.'},
+ {id:'bastidor',kit:true,t:'Bastidor de 15 cm',d:'Madeira ou bambu. É o tamanho dos riscos do app.',img:'bastidor-risco.jpg',pg:'p. 10',
+  mais:['Para que serve: são dois aros que prendem o tecido e o deixam esticado como um tambor. Tecido firme deixa os pontos retos e do mesmo tamanho.','Como escolher: para começar, 15 cm é o ideal, porque cabe na mão e o risco inteiro fica dentro. Prefira madeira ou bambu com parafuso de metal, que aperta bem.','Cuidado: o aro interno, sem parafuso, vai por baixo do tecido. Reestique sempre que o tecido afrouxar, e tire o bordado do bastidor quando parar por vários dias, para não marcar.']},
+ {id:'tecido',kit:true,t:'Tecido de algodão cru, 30 × 30 cm',d:'Firme e sem elasticidade. Lave e passe antes de bordar.',img:'bastidor-risco.jpg',pg:'p. 13',
+  mais:['Para que serve: é a base do bordado. O algodão cru tem trama firme, a agulha passa fácil e o risco aparece bem através dele.','Como escolher: tecidos de algodão ou linho, lisos e sem elastano. Evite malha e tecidos muito finos ou transparentes no começo. Deixe sobra de pelo menos 7 cm em volta do bastidor.','Cuidado: lave e passe antes de bordar. O tecido pode encolher na primeira lavagem e o amido atrapalha a agulha.']},
+ {id:'risco',kit:true,t:'Risco impresso',d:'No kit vem impresso. Sem kit, baixe o PDF do projeto e imprima em A4, escala 100%.',img:'risco-impresso.jpg',pg:'p. 14',
+  mais:['Para que serve: o risco é o desenho que você copia para o tecido e cobre com os pontos. As linhas do risco ficam por baixo do bordado.','Como usar: imprima em A4 com escala 100% (tamanho real) e meça a régua de 5 cm do PDF antes de copiar. Centralize o desenho no tecido.','Cuidado: copie com traço fino e leve. Linhas grossas aparecem ao lado dos pontos e são difíceis de apagar.']},
+ {id:'agulha',kit:true,t:'Agulha de bordar nº 6',d:'Ponta fina e olho comprido, para passar 2 ou 3 fios. O kit traz 2.',img:'agulhas-tesoura.jpg',pg:'p. 11',
+  mais:['Para que serve: leva a linha pelo tecido. A agulha de bordar tem o olho comprido, por onde passam vários fios sem desfiar.','Como escolher: nº 6 serve para 2 a 3 fios, que é o que a trilha usa. Para 1 fio, uma agulha mais fina (nº 8 ou 9); para 4 a 6 fios, uma mais grossa (nº 3 a 5).','Cuidado: guarde num alfineteiro ou num pedaço de feltro. Agulha torta ou com a ponta gasta puxa o tecido e deixa furos maiores.']},
+ {id:'tesoura',kit:true,t:'Tesoura pequena de arremate',d:'Corta os fios rente ao avesso, sem puxar o bordado.',img:'agulhas-tesoura.jpg',pg:'p. 9',
+  mais:['Para que serve: corta a linha rente ao avesso no arremate, sem puxar os pontos.','Como escolher: pequena e de ponta fina, bem afiada. A tesoura grande de costura serve para cortar o tecido, não a linha.','Cuidado: use só para linha. Cortar papel tira o fio da lâmina.']},
+ {id:'passador',kit:true,t:'Passador de linha',d:'Facilita colocar vários fios na agulha. Opcional sem o kit.',img:'passador.jpg',pg:'p. 12',
+  mais:['Para que serve: um aramezinho que entra no olho da agulha e puxa os fios de uma vez. Ajuda muito quando os fios estão abertos.','Como usar: passe o arame pelo olho da agulha, coloque os fios dentro dele e puxe de volta.','Sem passador: umedeça e achate a ponta dos fios entre os dedos, ou dobre a linha sobre a agulha e passe a dobra pelo olho.']},
+ {id:'meadas',kit:true,t:'Meadas de linha de bordar',d:'Algodão, 6 fios por meada. O kit traz 7 cores.',img:'meadas.jpg',meadas:true,pg:'p. 12',
+  mais:['Para que serve: é a linha do bordado. Cada meada tem 6 fios finos torcidos juntos, que você separa conforme o ponto pede.','Como usar: corte cerca de 50 cm, do cotovelo à ponta dos dedos. Separe os fios um a um, puxando devagar, e junte de novo só os que vai usar: 2 fios na maioria dos pontos, 3 no nó francês.','Cuidado: linha muito comprida embola e desfia. Guarde as meadas com o rótulo, que tem o número da cor, para comprar igual depois.']},
+ {id:'marcador',kit:false,t:'Caneta para tecido ou lápis macio',d:'Que apague com calor ou com água, de ponta fina. Não vem no kit.',pg:'p. 14',
+  mais:['Para que serve: copia o risco para o tecido.','Como escolher: caneta que apaga com calor (some com o ferro de passar), caneta que sai com água ou lápis macio de ponta fina.','Cuidado: teste num retalho antes. Em alguns tecidos fica uma marca clara; e a caneta de calor pode voltar a aparecer no frio.']},
  {id:'fita',kit:false,t:'Fita adesiva',d:'Para prender o risco e o tecido na hora de copiar. Não vem no kit.'},
- {id:'luz',kit:false,t:'Janela com sol, mesa de luz ou tablet com tela branca',d:'Para enxergar o risco através do tecido. Não vem no kit.'}];
+ {id:'luz',kit:false,t:'Janela com sol, mesa de luz ou tablet com tela branca',d:'Para enxergar o risco através do tecido. Não vem no kit.',pg:'p. 14'}];
 const MAT_KEY='jp-trilha-materiais';
 const marcados=()=>{try{return new Set(JSON.parse(localStorage.getItem(MAT_KEY)||'[]'))}catch(e){return new Set()}};
 const salvarMarcados=s=>{try{localStorage.setItem(MAT_KEY,JSON.stringify([...s]))}catch(e){}};
@@ -3883,7 +3892,8 @@ function htmlMateriais(){
   const lista=modo==='kit'?ITENS:ITENS;
   const grupo=(titulo,its)=>`<h4>${titulo}</h4><ul class="tr-check">${its.map(it=>`<li><label><input type="checkbox" data-mat="${it.id}"${M.has(it.id)?' checked':''}>
     ${it.img?`<img src="${it.img}" alt="" loading="lazy">`:'<span class="tr-noimg" aria-hidden="true">✎</span>'}<span><b>${esc(it.t)}</b><small>${esc(it.d)}</small>
-    ${it.meadas?`<span class="tr-meadas">${KIT.map(([n,h])=>`<i title="${esc(n)}" style="background:${h}"></i>`).join('')} <small>cores do kit: ${KIT.map(k=>k[0]).join(', ')}</small></span>`:''}</span></label></li>`).join('')}</ul>`;
+    ${it.meadas?`<span class="tr-meadas">${KIT.map(([n,h])=>`<i title="${esc(n)}" style="background:${h}"></i>`).join('')} <small>cores do kit: ${KIT.map(k=>k[0]).join(', ')}</small></span>`:''}</span></label>
+    ${it.mais?`<details class="tr-mais"><summary>Saiba mais sobre ${esc(it.t.split(/ de | para | ou |,/)[0].toLowerCase())}</summary>${it.mais.map(x=>{const k=x.indexOf(':');return `<p>${k>0&&k<20?`<b>${esc(x.slice(0,k+1))}</b>${esc(x.slice(k+1))}`:esc(x)}</p>`}).join('')}${it.pg?`<p class="tr-pgmais">E-book Jardim de Pontos, ${esc(it.pg)}</p>`:''}</details>`:''}</li>`).join('')}</ul>`;
   const blocos=modo==='kit'?grupo('No seu kit',lista.filter(i=>i.kit))+grupo('Separe também (não vem no kit)',lista.filter(i=>!i.kit))
     :grupo('Para bordar',lista.filter(i=>i.kit))+grupo('Para copiar o risco',lista.filter(i=>!i.kit));
   const falta=ITENS.filter(i=>!M.has(i.id)&&(modo!=='kit'||!i.kit));

@@ -9,7 +9,7 @@ class Q(http.server.SimpleHTTPRequestHandler):
     def handle(self):
         try: super().handle()
         except (ConnectionResetError, BrokenPipeError): pass
-srv = socketserver.TCPServer(('127.0.0.1', 0), functools.partial(Q, directory=APP)); threading.Thread(target=srv.serve_forever, daemon=True).start()
+srv = socketserver.ThreadingTCPServer(('127.0.0.1', 0), functools.partial(Q, directory=APP)); threading.Thread(target=srv.serve_forever, daemon=True).start()
 BASE = f'http://localhost:{srv.server_address[1]}/index.html'
 DONA = "window.claude={use:async k=>k==='user'?{isOwner:async()=>true,id:async()=>'dona'}:k==='downloads'?{save:async o=>{window.__baixado=o.filename}}:null};"
 VIEWS = ['inicio', 'ateli', 'meadas', 'aula', 'tutor', 'cores', 'risco', 'video', 'aulas', 'riscos']

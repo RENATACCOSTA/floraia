@@ -13,10 +13,10 @@ export function loadConfig(env = process.env) {
     dbFile: env.DB_FILE || path.join(here, '..', 'dados', 'atelie.sqlite'),
     appDir: env.APP_DIR || path.join(here, '..', '..', 'app'),
     publicDir: path.join(here, '..', 'public'),
-    produto: { id: env.PRODUTO_ID || 'jardim-de-pontos', nome: env.PRODUTO_NOME || 'Ateliê Flora · Jardim de Pontos', precoTexto: env.PRODUTO_PRECO_TEXTO || 'R$ 97,00' },
+    produto: { id: env.PRODUTO_ID || 'jardim-de-pontos', nome: env.PRODUTO_NOME || 'FloraIA · Aprenda a bordar, desacelere a mente', precoTexto: env.PRODUTO_PRECO_TEXTO || 'R$ 97,00' },
     checkout: env.CHECKOUT_PROVIDER || (prod ? 'stripe' : 'teste'),
     stripe: { secretKey: env.STRIPE_SECRET_KEY || '', webhookSecret: env.STRIPE_WEBHOOK_SECRET || '', priceId: env.STRIPE_PRICE_ID || '' },
-    email: { resendKey: env.RESEND_API_KEY || '', from: env.EMAIL_FROM || 'Ateliê Flora <acesso@exemplo.com.br>' },
+    email: { resendKey: env.RESEND_API_KEY || '', from: env.EMAIL_FROM || 'FloraIA <acesso@exemplo.com.br>' },
     admins: (env.ADMIN_EMAILS || '').split(',').map(s => s.trim().toLowerCase()).filter(Boolean),
     devLinks: !prod && env.DEV_MOSTRAR_LINKS !== '0',   // em desenvolvimento, devolve o link de login na resposta (nunca em produção)
     sessaoDias: Number(env.SESSAO_DIAS || 30),

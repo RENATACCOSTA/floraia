@@ -21,7 +21,7 @@ export function criarAuth(cfg, db, enviarEmail) {
 
   async function enviarLink(usuario, motivo = 'login') {
     const link = gerarLink(usuario.id);
-    await enviarEmail({ para: usuario.email, assunto: motivo === 'compra' ? 'Seu acesso ao Ateliê Flora' : 'Seu link para entrar no Ateliê Flora', html: htmlLinkAcesso(cfg, link, motivo) });
+    await enviarEmail({ para: usuario.email, assunto: motivo === 'compra' ? 'Seu acesso ao FloraIA' : 'Seu link para entrar no FloraIA', html: htmlLinkAcesso(cfg, link, motivo) });
     return link;
   }
 

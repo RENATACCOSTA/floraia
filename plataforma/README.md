@@ -1,4 +1,4 @@
-# Plataforma de venda do Ateliê Flora
+# Plataforma de venda do FloraIA
 
 Servidor que vende e entrega o app: página de compra, pagamento, login por link no e-mail, acesso aos arquivos e gravação dos dados de cada aluna. O app em `../app` não foi reescrito. Uma ponte (`public/claude-shim.js`) faz o papel do ambiente do Claude.
 

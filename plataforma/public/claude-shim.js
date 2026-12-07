@@ -1,4 +1,4 @@
-/* Ponte do Ateliê Flora fora do Claude.
+/* Ponte do FloraIA fora do Claude.
  * O app foi escrito para o ambiente de artefatos do Claude (window.claude.use). Aqui cada recurso usado
  * é atendido pelo servidor ou pelo navegador, sem mudar o código do app:
  *   db        -> /api/dados (um documento JSON por nome, só da aluna conectada)

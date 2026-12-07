@@ -25,8 +25,8 @@ export function criarEmail(cfg, db, fetchImpl = globalThis.fetch) {
 
 export const htmlLinkAcesso = (cfg, link, motivo) => `
 <div style="font-family:Georgia,serif;color:#3f2c27;max-width:520px">
-  <h2 style="color:#a9566a">Ateliê Flora</h2>
+  <h2 style="color:#a9566a">FloraIA</h2>
   <p>${motivo === 'compra' ? 'Sua compra foi confirmada. Que alegria ter você no ateliê!' : 'Aqui está o seu link para entrar.'}</p>
-  <p><a href="${link}" style="display:inline-block;background:#a9566a;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none">Entrar no Ateliê Flora</a></p>
+  <p><a href="${link}" style="display:inline-block;background:#a9566a;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none">Entrar no FloraIA</a></p>
   <p style="color:#7a6259;font-size:14px">O link vale por 30 minutos e funciona uma vez. Se ele expirar, peça outro em ${cfg.baseUrl}/entrar.</p>
 </div>`;

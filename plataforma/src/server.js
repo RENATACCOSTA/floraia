@@ -1,4 +1,4 @@
-// Servidor HTTP do Ateliê Flora: páginas de compra e login, API e o app protegido por acesso.
+// Servidor HTTP do FloraIA: páginas de compra e login, API e o app protegido por acesso.
 // Sem framework: só o Node (http, fs) e o pacote oficial do Stripe.
 import http from 'node:http';
 import fs from 'node:fs';
@@ -146,6 +146,6 @@ export async function criarServidor(opts = {}) {
 if (import.meta.url === `file://${process.argv[1]}`) {
   try {
     const { server, cfg } = await criarServidor();
-    server.listen(cfg.port, () => console.log(`Ateliê Flora em ${cfg.baseUrl} (porta ${cfg.port}, checkout: ${cfg.checkout})`));
+    server.listen(cfg.port, () => console.log(`FloraIA em ${cfg.baseUrl} (porta ${cfg.port}, checkout: ${cfg.checkout})`));
   } catch (e) { console.error(e.message); process.exit(1); }
 }

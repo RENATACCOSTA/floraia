@@ -1,4 +1,4 @@
-"""Gera os 72 moldes do livro em PDF A4, no tamanho real.
+"""Gera os moldes do livro em PDF A4, no tamanho real.
 
 A página do risco do livro (576 × 576 pt) é colocada no centro de uma folha A4 em escala 1:1, como vetor (sem perda).
 O círculo do risco mede 14,4 cm (para bastidor de 15 cm). Cada folha leva título, instrução de impressão e uma régua de 5 cm.
@@ -19,7 +19,7 @@ def molde(src, rk, saida):
     x0 = (A4.width - w) / 2; y0 = 120
     pg.show_pdf_page(fitz.Rect(x0, y0, x0 + w, y0 + h), src, rk['pagina_risco'] - 1)   # escala 1:1
     n = f"{rk['n']:02d}"
-    pg.insert_text((40, 52), 'Ateliê Flora · Jardim de Pontos', fontsize=10, fontname='helv', color=(.66, .34, .42))
+    pg.insert_text((40, 52), 'FloraIA · Jardim de Pontos', fontsize=10, fontname='helv', color=(.66, .34, .42))
     pg.insert_text((40, 74), f"Risco {n} · {rk['titulo']}", fontsize=17, fontname='helv')
     pg.insert_text((40, 94), f"{rk['nivel']} · círculo de 14,4 cm, para bastidor de 15 cm", fontsize=10, fontname='helv', color=(.35, .3, .28))
     pg.insert_text((40, y0 + h + 34), 'Imprima em papel A4, escala 100% ("tamanho real"). Não use "ajustar à página".', fontsize=10, fontname='helv')
@@ -32,7 +32,7 @@ def molde(src, rk, saida):
     sh.finish(color=(0, 0, 0), width=0.7); sh.commit()
     for k in range(6): pg.insert_text((rx + k * 10 * MM - 2, ry + 12), str(k), fontsize=8, fontname='helv')
     pg.insert_text((rx + L + 12, ry - 2), '5 cm', fontsize=10, fontname='helv')
-    pg.insert_text((40, A4.height - 30), '© 2026 Renata Cerqueira da Costa · Ateliê Flora. Uso pessoal da compradora; venda e distribuição proibidas.', fontsize=7.5, fontname='helv', color=(.45, .4, .38))
+    pg.insert_text((40, A4.height - 30), '© 2026 Renata Cerqueira da Costa · FloraIA. Uso pessoal da compradora; venda e distribuição proibidas.', fontsize=7.5, fontname='helv', color=(.45, .4, .38))
     doc.set_metadata({'title': f"Risco {n} · {rk['titulo']}", 'author': 'Renata Cerqueira da Costa', 'subject': 'Molde A4 em tamanho real'})
     doc.save(saida, garbage=4, deflate=True)
 

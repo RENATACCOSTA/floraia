@@ -52,7 +52,7 @@ test('configuração: produção recusa checkout de teste e exige https e e-mail
 });
 
 test('sem login, o app e os moldes ficam fechados', async () => {
-  for (const p of ['/app/', '/app/index.html', '/app/riscos/livro/01.pdf', '/app/videos/aula1.mp4']) {
+  for (const p of ['/app/', '/app/index.html', '/app/riscos/livro/04.pdf', '/app/videos/aula1.mp4']) {
     const r = await fetch(base + p, { redirect: 'manual' }); assert.equal(r.status, 303, p); assert.match(r.headers.get('location'), /^\/entrar/);
   }
   assert.equal((await fetch(base + '/api/dados?caminho=x')).status, 401);
@@ -161,7 +161,7 @@ test('proteções: outra origem é recusada, caminho fora do app não é servido
   assert.equal((await fetch(base + '/app/%2e%2e/%2e%2e/etc/passwd', { headers: { cookie: ck } })).status, 404);
   const v = await fetch(base + '/app/videos/aula1.mp4', { headers: { cookie: ck, Range: 'bytes=0-99' } });
   assert.equal(v.status, 206); assert.equal((await v.arrayBuffer()).byteLength, 100); assert.match(v.headers.get('content-range'), /^bytes 0-99\//);
-  const pdf = await fetch(base + '/app/riscos/livro/01.pdf', { headers: { cookie: ck } });
+  const pdf = await fetch(base + '/app/riscos/livro/04.pdf', { headers: { cookie: ck } });
   assert.equal(pdf.status, 200); assert.equal(pdf.headers.get('content-type'), 'application/pdf');
   const sair = await fetch(base + '/api/auth/sair', { method: 'POST', headers: { cookie: ck } });
   assert.match(sair.headers.get('set-cookie'), /Max-Age=0/);

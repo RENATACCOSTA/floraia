@@ -54,10 +54,10 @@ def main():
                 pg.goto(base + '/app/#riscos'); pg.wait_for_selector('.rcard')
                 niveis = pg.evaluate("JP_LIB.load().then(L=>{const c={};L.filter(r=>r.n>0).forEach(r=>c[r.nivel]=(c[r.nivel]||0)+1);return {total:L.length,c,cards:document.querySelectorAll('#rGrid .rcard').length}})")
                 res[f'{nome}: seleção da biblioteca'] = f"{niveis['cards']} riscos na tela · por nível {niveis['c']}"
-                assert niveis['cards'] == 31 and niveis['c'] == {'Fácil': 10, 'Intermediário': 10, 'Avançado': 10}, niveis
+                assert niveis['cards'] == 12 and niveis['c'] == {'Fácil': 3, 'Intermediário': 5, 'Avançado': 3}, niveis
                 bad = pg.evaluate("Promise.all([...document.querySelectorAll('#rGrid .rcard img')].map(i=>fetch(i.src).then(r=>r.ok?0:1))).then(a=>a.reduce((x,y)=>x+y,0))")
                 assert bad == 0, f'{bad} prévias sem arquivo'
-                pg.click('.rcard[data-id="jp-14"]'); pg.wait_for_selector('#rPdf')
+                pg.click('.rcard[data-id="jp-04"]'); pg.wait_for_selector('#rPdf')
                 with pg.expect_download() as d: pg.click('#rPdf')
                 f = tempfile.mktemp(suffix='.pdf'); d.value.save_as(f); a4, circ, regua = medir(f)
                 res[f'{nome}: molde baixado'] = f'{d.value.suggested_filename} · A4={a4} · círculo {circ:.1f} mm · régua {regua:.2f} mm'

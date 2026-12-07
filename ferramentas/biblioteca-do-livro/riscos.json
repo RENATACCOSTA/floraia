@@ -1,0 +1,2413 @@
+[
+ {
+  "n": 1,
+  "titulo": "Margarida solitária",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 40,
+  "pagina_risco": 41,
+  "elementos": [
+   {
+    "nome": "Pétalas",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "branco",
+    "fios": "2 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Miolo",
+    "ponto": "Nó francês",
+    "cor": "amarelo-manteiga",
+    "fios": "3 fios",
+    "pag": "26"
+   },
+   {
+    "nome": "Caule",
+    "ponto": "Ponto haste",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "22"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Ponto atrás",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "20"
+   }
+  ],
+  "dica": "Bordar primeiro o miolo faz as pétalas encaixarem melhor.",
+  "tempo": "1 a 2 h",
+  "nivel": "Fácil"
+ },
+ {
+  "n": 2,
+  "titulo": "Ramo de folhas",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 42,
+  "pagina_risco": 43,
+  "elementos": [
+   {
+    "nome": "Caule",
+    "ponto": "Ponto haste",
+    "cor": "verde-musgo",
+    "fios": "2 fios",
+    "pag": "22"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Ponto de mosca",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "32"
+   }
+  ],
+  "dica": "Comece pelo caule e bordar as folhas de baixo para cima.",
+  "tempo": "1 h",
+  "nivel": "Fácil"
+ },
+ {
+  "n": 3,
+  "titulo": "Lavanda",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 44,
+  "pagina_risco": 45,
+  "elementos": [
+   {
+    "nome": "Hastes",
+    "ponto": "Ponto haste",
+    "cor": "verde-musgo",
+    "fios": "2 fios",
+    "pag": "22"
+   },
+   {
+    "nome": "Flores",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "lilás",
+    "fios": "2 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Laço",
+    "ponto": "Ponto atrás",
+    "cor": "rosa-antigo",
+    "fios": "2 fios",
+    "pag": "20"
+   }
+  ],
+  "dica": "Cada florzinha é um pontinho pétala curtinho.",
+  "tempo": "2 h",
+  "nivel": "Fácil"
+ },
+ {
+  "n": 4,
+  "titulo": "Tulipas",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 46,
+  "pagina_risco": 47,
+  "elementos": [
+   {
+    "nome": "Flores",
+    "ponto": "Ponto cheio",
+    "cor": "rosa-antigo",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Caules",
+    "ponto": "Ponto haste",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "22"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Ponto cheio",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "24"
+   }
+  ],
+  "dica": "Bordar primeiro a pétala do fundo, depois as da frente.",
+  "tempo": "2 h",
+  "nivel": "Fácil"
+ },
+ {
+  "n": 5,
+  "titulo": "Cacto no vaso",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 48,
+  "pagina_risco": 49,
+  "elementos": [
+   {
+    "nome": "Cacto",
+    "ponto": "Ponto cheio",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Vaso",
+    "ponto": "Ponto atrás",
+    "cor": "terracota",
+    "fios": "2 fios",
+    "pag": "20"
+   },
+   {
+    "nome": "Flor",
+    "ponto": "Nó francês",
+    "cor": "rosa-antigo",
+    "fios": "3 fios",
+    "pag": "26"
+   }
+  ],
+  "dica": "Use o ponto cheio sempre na mesma direção em cada parte.",
+  "tempo": "2 h",
+  "nivel": "Fácil"
+ },
+ {
+  "n": 6,
+  "titulo": "Trevos",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 50,
+  "pagina_risco": 51,
+  "elementos": [
+   {
+    "nome": "Folhas",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "verde-folha",
+    "fios": "3 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Caules",
+    "ponto": "Ponto haste",
+    "cor": "verde-musgo",
+    "fios": "2 fios",
+    "pag": "22"
+   }
+  ],
+  "dica": "Cada folha é um ponto pétala: faça as três do mesmo tamanho.",
+  "tempo": "1 a 2 h",
+  "nivel": "Fácil"
+ },
+ {
+  "n": 7,
+  "titulo": "Samambaia",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 52,
+  "pagina_risco": 53,
+  "elementos": [
+   {
+    "nome": "Caule",
+    "ponto": "Ponto haste",
+    "cor": "verde-musgo",
+    "fios": "2 fios",
+    "pag": "22"
+   },
+   {
+    "nome": "Folhinhas",
+    "ponto": "Ponto de mosca",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "32"
+   }
+  ],
+  "dica": "Pontos de mosca curtos e iguais formam as folhinhas.",
+  "tempo": "1 a 2 h",
+  "nivel": "Fácil"
+ },
+ {
+  "n": 8,
+  "titulo": "Eucalipto",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 54,
+  "pagina_risco": 55,
+  "elementos": [
+   {
+    "nome": "Caule",
+    "ponto": "Ponto haste",
+    "cor": "verde-musgo",
+    "fios": "2 fios",
+    "pag": "22"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Ponto cheio",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "24"
+   }
+  ],
+  "dica": "Folhas redondas ficam melhores em ponto cheio.",
+  "tempo": "1 a 2 h",
+  "nivel": "Fácil"
+ },
+ {
+  "n": 9,
+  "titulo": "Trigo",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 56,
+  "pagina_risco": 57,
+  "elementos": [
+   {
+    "nome": "Hastes",
+    "ponto": "Ponto haste",
+    "cor": "amarelo-manteiga",
+    "fios": "2 fios",
+    "pag": "22"
+   },
+   {
+    "nome": "Grãos",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "amarelo-manteiga",
+    "fios": "2 fios",
+    "pag": "25"
+   }
+  ],
+  "dica": "Cada grão é um ponto pétala curto, em pares.",
+  "tempo": "1 a 2 h",
+  "nivel": "Fácil"
+ },
+ {
+  "n": 10,
+  "titulo": "Campo florido",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 58,
+  "pagina_risco": 59,
+  "elementos": [
+   {
+    "nome": "Caules",
+    "ponto": "Ponto haste",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "22"
+   },
+   {
+    "nome": "Flores",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "lilás",
+    "fios": "2 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Miolos",
+    "ponto": "Nó francês",
+    "cor": "amarelo-manteiga",
+    "fios": "3 fios",
+    "pag": "26"
+   },
+   {
+    "nome": "Abelha",
+    "ponto": "Ponto cheio",
+    "cor": "amarelo-manteiga",
+    "fios": "2 fios",
+    "pag": "24"
+   }
+  ],
+  "dica": "Borde de trás para a frente: caules, folhas, flores.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 11,
+  "titulo": "Campo de margaridas",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 60,
+  "pagina_risco": 61,
+  "elementos": [
+   {
+    "nome": "Pétalas",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "branco",
+    "fios": "2 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Miolos",
+    "ponto": "Nó francês",
+    "cor": "amarelo-manteiga",
+    "fios": "3 fios",
+    "pag": "26"
+   },
+   {
+    "nome": "Caules",
+    "ponto": "Ponto haste",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "22"
+   }
+  ],
+  "dica": "Varie levemente o tamanho das flores para parecer natural.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 12,
+  "titulo": "Prado com abelha",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 62,
+  "pagina_risco": 63,
+  "elementos": [
+   {
+    "nome": "Flores",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "rosa-antigo",
+    "fios": "2 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Caules",
+    "ponto": "Ponto haste",
+    "cor": "verde-musgo",
+    "fios": "2 fios",
+    "pag": "22"
+   },
+   {
+    "nome": "Abelha",
+    "ponto": "Ponto cheio",
+    "cor": "amarelo-manteiga",
+    "fios": "2 fios",
+    "pag": "24"
+   }
+  ],
+  "dica": "Deixe o trajeto da abelha por último, em ponto atrás.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 13,
+  "titulo": "Barra de flores com nome",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 64,
+  "pagina_risco": 65,
+  "elementos": [
+   {
+    "nome": "Flores",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "lilás",
+    "fios": "2 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Miolos",
+    "ponto": "Nó francês",
+    "cor": "amarelo-manteiga",
+    "fios": "3 fios",
+    "pag": "26"
+   },
+   {
+    "nome": "Nome",
+    "ponto": "Ponto atrás",
+    "cor": "grafite",
+    "fios": "2 fios",
+    "pag": "20"
+   }
+  ],
+  "dica": "Escreva o nome com lápis antes e depois bordar com ponto atrás.",
+  "tempo": "3 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 14,
+  "titulo": "Girassol",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 66,
+  "pagina_risco": 67,
+  "elementos": [
+   {
+    "nome": "Pétalas",
+    "ponto": "Ponto cheio",
+    "cor": "amarelo-manteiga",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Miolo",
+    "ponto": "Nó francês",
+    "cor": "marrom",
+    "fios": "3 fios",
+    "pag": "26"
+   },
+   {
+    "nome": "Caule e folhas",
+    "ponto": "Ponto haste",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "22"
+   }
+  ],
+  "dica": "Bordar o miolo com nós franceses, bem juntinhos.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 15,
+  "titulo": "Guirlanda de margaridas",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 68,
+  "pagina_risco": 69,
+  "elementos": [
+   {
+    "nome": "Pétalas",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "branco",
+    "fios": "2 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Miolos",
+    "ponto": "Nó francês",
+    "cor": "amarelo-manteiga",
+    "fios": "3 fios",
+    "pag": "26"
+   },
+   {
+    "nome": "Ramos",
+    "ponto": "Ponto haste",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "22"
+   }
+  ],
+  "dica": "Divida a guirlanda em quatro partes para manter o equilíbrio.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 16,
+  "titulo": "Buquê com laço",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 70,
+  "pagina_risco": 71,
+  "elementos": [
+   {
+    "nome": "Flores",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "rosa-antigo",
+    "fios": "2 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Caules",
+    "ponto": "Ponto haste",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "22"
+   },
+   {
+    "nome": "Laço",
+    "ponto": "Ponto cheio",
+    "cor": "lilás",
+    "fios": "2 fios",
+    "pag": "24"
+   }
+  ],
+  "dica": "Laço por último: ele esconde o encontro dos caules.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 17,
+  "titulo": "Coroa de lavanda",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 72,
+  "pagina_risco": 73,
+  "elementos": [
+   {
+    "nome": "Ramos",
+    "ponto": "Ponto haste",
+    "cor": "verde-musgo",
+    "fios": "2 fios",
+    "pag": "22"
+   },
+   {
+    "nome": "Flores",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "lilás",
+    "fios": "2 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Laço",
+    "ponto": "Ponto cheio",
+    "cor": "rosa-antigo",
+    "fios": "2 fios",
+    "pag": "24"
+   }
+  ],
+  "dica": "Trabalhe a coroa em duas metades, de baixo para cima.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 18,
+  "titulo": "Dente-de-leão",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 74,
+  "pagina_risco": 75,
+  "elementos": [
+   {
+    "nome": "Haste",
+    "ponto": "Ponto haste",
+    "cor": "verde-musgo",
+    "fios": "2 fios",
+    "pag": "22"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Ponto espinha de peixe",
+    "cor": "verde-musgo",
+    "fios": "2 fios",
+    "pag": "28"
+   },
+   {
+    "nome": "Raios",
+    "ponto": "Ponto atrás",
+    "cor": "branco",
+    "fios": "1 fio",
+    "pag": "20"
+   },
+   {
+    "nome": "Miolo",
+    "ponto": "Nó francês",
+    "cor": "amarelo-manteiga",
+    "fios": "3 fios",
+    "pag": "26"
+   }
+  ],
+  "dica": "Em tecido transparente, use 1 fio e finalize o avesso com cuidado.",
+  "tempo": "2 a 3 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 19,
+  "titulo": "Flor-de-renda",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 76,
+  "pagina_risco": 77,
+  "elementos": [
+   {
+    "nome": "Hastes",
+    "ponto": "Ponto haste",
+    "cor": "verde-musgo",
+    "fios": "2 fios",
+    "pag": "22"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Ponto espinha de peixe",
+    "cor": "verde-musgo",
+    "fios": "2 fios",
+    "pag": "28"
+   },
+   {
+    "nome": "Flores",
+    "ponto": "Nó francês",
+    "cor": "branco",
+    "fios": "2 fios",
+    "pag": "26"
+   }
+  ],
+  "dica": "Cada bolinha é um nó francês: faça-os do mesmo tamanho.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 20,
+  "titulo": "Papoulas",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 78,
+  "pagina_risco": 79,
+  "elementos": [
+   {
+    "nome": "Pétalas",
+    "ponto": "Ponto cheio",
+    "cor": "vermelho",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Miolos",
+    "ponto": "Nó francês",
+    "cor": "grafite",
+    "fios": "3 fios",
+    "pag": "26"
+   },
+   {
+    "nome": "Caules",
+    "ponto": "Ponto haste",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "22"
+   }
+  ],
+  "dica": "Pétalas em ponto cheio, sempre na mesma direção, dão brilho à flor.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 21,
+  "titulo": "Violetas",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 80,
+  "pagina_risco": 81,
+  "elementos": [
+   {
+    "nome": "Pétalas",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "lilás",
+    "fios": "2 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Miolos",
+    "ponto": "Nó francês",
+    "cor": "amarelo-manteiga",
+    "fios": "3 fios",
+    "pag": "26"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Ponto espinha de peixe",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "28"
+   }
+  ],
+  "dica": "Dois tons de lilás deixam as pétalas com profundidade.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 22,
+  "titulo": "Hortênsia",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 82,
+  "pagina_risco": 83,
+  "elementos": [
+   {
+    "nome": "Florzinhas",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "azul-céu",
+    "fios": "2 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Miolos",
+    "ponto": "Nó francês",
+    "cor": "amarelo-manteiga",
+    "fios": "2 fios",
+    "pag": "26"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Ponto espinha de peixe",
+    "cor": "verde-musgo",
+    "fios": "2 fios",
+    "pag": "28"
+   }
+  ],
+  "dica": "Cada florzinha é uma cruz de quatro pétalas curtinhas.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 23,
+  "titulo": "Margaridas na jarra",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 84,
+  "pagina_risco": 85,
+  "elementos": [
+   {
+    "nome": "Pétalas",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "branco",
+    "fios": "2 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Miolos",
+    "ponto": "Nó francês",
+    "cor": "amarelo-manteiga",
+    "fios": "3 fios",
+    "pag": "26"
+   },
+   {
+    "nome": "Jarra",
+    "ponto": "Ponto caseado",
+    "cor": "azul-céu",
+    "fios": "2 fios",
+    "pag": "29"
+   }
+  ],
+  "dica": "Borde a jarra por último: ela cobre o encontro dos caules.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 24,
+  "titulo": "Jarra de girassóis",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 86,
+  "pagina_risco": 87,
+  "elementos": [
+   {
+    "nome": "Pétalas",
+    "ponto": "Ponto cheio",
+    "cor": "amarelo-manteiga",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Miolos",
+    "ponto": "Nó francês",
+    "cor": "marrom",
+    "fios": "3 fios",
+    "pag": "26"
+   },
+   {
+    "nome": "Jarra",
+    "ponto": "Ponto atrás",
+    "cor": "terracota",
+    "fios": "2 fios",
+    "pag": "20"
+   }
+  ],
+  "dica": "Nós franceses juntinhos formam o miolo escuro.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 25,
+  "titulo": "Rosa",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 88,
+  "pagina_risco": 89,
+  "elementos": [
+   {
+    "nome": "Pétalas",
+    "ponto": "Ponto atrás",
+    "cor": "rosa-antigo",
+    "fios": "2 fios",
+    "pag": "20"
+   },
+   {
+    "nome": "Centro",
+    "ponto": "Rosa tecida (roda)",
+    "cor": "rosa-antigo",
+    "fios": "3 fios",
+    "pag": "34"
+   },
+   {
+    "nome": "Caules",
+    "ponto": "Ponto haste",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "22"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Ponto espinha de peixe",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "28"
+   }
+  ],
+  "dica": "Comece pelo centro da rosa e vá abrindo as pétalas.",
+  "tempo": "4 a 5 h",
+  "nivel": "Avançado"
+ },
+ {
+  "n": 26,
+  "titulo": "Mandala floral",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 90,
+  "pagina_risco": 91,
+  "elementos": [
+   {
+    "nome": "Pétalas",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "lilás",
+    "fios": "2 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Miolos",
+    "ponto": "Nó francês",
+    "cor": "amarelo-manteiga",
+    "fios": "3 fios",
+    "pag": "26"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Ponto espinha de peixe",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "28"
+   }
+  ],
+  "dica": "Marque o centro e os eixos com lápis antes de começar.",
+  "tempo": "4 a 5 h",
+  "nivel": "Avançado"
+ },
+ {
+  "n": 27,
+  "titulo": "Vaso com flores do campo",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 92,
+  "pagina_risco": 93,
+  "elementos": [
+   {
+    "nome": "Flores",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "lilás",
+    "fios": "2 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Caules",
+    "ponto": "Ponto haste",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "22"
+   },
+   {
+    "nome": "Vaso",
+    "ponto": "Ponto caseado",
+    "cor": "terracota",
+    "fios": "2 fios",
+    "pag": "29"
+   }
+  ],
+  "dica": "Borde o vaso com ponto caseado para destacar as bordas.",
+  "tempo": "4 a 5 h",
+  "nivel": "Avançado"
+ },
+ {
+  "n": 28,
+  "titulo": "Jardim secreto",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 94,
+  "pagina_risco": 95,
+  "elementos": [
+   {
+    "nome": "Flores",
+    "ponto": "Ponto cheio degradê (longo e curto)",
+    "cor": "rosa-antigo",
+    "fios": "2 fios",
+    "pag": "31"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Ponto espinha de peixe",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "28"
+   },
+   {
+    "nome": "Miolos",
+    "ponto": "Nó francês",
+    "cor": "amarelo-manteiga",
+    "fios": "3 fios",
+    "pag": "26"
+   }
+  ],
+  "dica": "Trabalhe de trás para frente para manter a profundidade.",
+  "tempo": "5 h",
+  "nivel": "Avançado"
+ },
+ {
+  "n": 29,
+  "titulo": "Cesta de flores",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 96,
+  "pagina_risco": 97,
+  "elementos": [
+   {
+    "nome": "Cesta",
+    "ponto": "Ponto caseado",
+    "cor": "marrom",
+    "fios": "2 fios",
+    "pag": "29"
+   },
+   {
+    "nome": "Flores",
+    "ponto": "Ponto cheio degradê (longo e curto)",
+    "cor": "rosa-antigo",
+    "fios": "2 fios",
+    "pag": "31"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Ponto espinha de peixe",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "28"
+   }
+  ],
+  "dica": "Cesta em ponto caseado: dá textura e volume.",
+  "tempo": "5 h",
+  "nivel": "Avançado"
+ },
+ {
+  "n": 30,
+  "titulo": "Coroa de primavera",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 98,
+  "pagina_risco": 99,
+  "elementos": [
+   {
+    "nome": "Flores",
+    "ponto": "Ponto cheio degradê (longo e curto)",
+    "cor": "rosa-antigo",
+    "fios": "2 fios",
+    "pag": "31"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Ponto espinha de peixe",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "28"
+   },
+   {
+    "nome": "Ramos",
+    "ponto": "Ponto corrente",
+    "cor": "verde-musgo",
+    "fios": "2 fios",
+    "pag": "27"
+   },
+   {
+    "nome": "Borboleta",
+    "ponto": "Ponto cheio",
+    "cor": "azul-céu",
+    "fios": "2 fios",
+    "pag": "24"
+   }
+  ],
+  "dica": "Divida a coroa em quatro partes: facilita o equilíbrio.",
+  "tempo": "5 a 6 h",
+  "nivel": "Avançado"
+ },
+ {
+  "n": 31,
+  "titulo": "Ramo de cerejeira",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 100,
+  "pagina_risco": 101,
+  "elementos": [
+   {
+    "nome": "Galho",
+    "ponto": "Ponto corrente",
+    "cor": "marrom",
+    "fios": "2 fios",
+    "pag": "27"
+   },
+   {
+    "nome": "Flores",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "rosa-antigo",
+    "fios": "2 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Miolos",
+    "ponto": "Nó francês",
+    "cor": "amarelo-manteiga",
+    "fios": "2 fios",
+    "pag": "26"
+   }
+  ],
+  "dica": "Borde primeiro o galho e depois as flores, assim os fios ficam escondidos.",
+  "tempo": "4 a 5 h",
+  "nivel": "Avançado"
+ },
+ {
+  "n": 32,
+  "titulo": "Peônia",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 102,
+  "pagina_risco": 103,
+  "elementos": [
+   {
+    "nome": "Pétalas",
+    "ponto": "Ponto atrás",
+    "cor": "rosa-antigo",
+    "fios": "2 fios",
+    "pag": "20"
+   },
+   {
+    "nome": "Centro",
+    "ponto": "Nó francês",
+    "cor": "rosa-antigo",
+    "fios": "3 fios",
+    "pag": "26"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Ponto espinha de peixe",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "28"
+   }
+  ],
+  "dica": "Pétalas em camadas: comece pelo centro e abra para fora.",
+  "tempo": "4 a 5 h",
+  "nivel": "Avançado"
+ },
+ {
+  "n": 33,
+  "titulo": "Mandala de folhas",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 104,
+  "pagina_risco": 105,
+  "elementos": [
+   {
+    "nome": "Folhas",
+    "ponto": "Ponto espinha de peixe",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "28"
+   },
+   {
+    "nome": "Nervuras",
+    "ponto": "Ponto atrás",
+    "cor": "verde-musgo",
+    "fios": "1 fio",
+    "pag": "20"
+   },
+   {
+    "nome": "Centro",
+    "ponto": "Nó francês",
+    "cor": "amarelo-manteiga",
+    "fios": "3 fios",
+    "pag": "26"
+   }
+  ],
+  "dica": "Marque o centro e os eixos com lápis antes de começar.",
+  "tempo": "4 a 5 h",
+  "nivel": "Avançado"
+ },
+ {
+  "n": 34,
+  "titulo": "Coroa de rosas",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 106,
+  "pagina_risco": 107,
+  "elementos": [
+   {
+    "nome": "Rosas",
+    "ponto": "Rosa tecida (roda)",
+    "cor": "rosa-antigo",
+    "fios": "3 fios",
+    "pag": "34"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Ponto espinha de peixe",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "28"
+   },
+   {
+    "nome": "Ramos",
+    "ponto": "Ponto haste",
+    "cor": "verde-musgo",
+    "fios": "2 fios",
+    "pag": "22"
+   }
+  ],
+  "dica": "Divida a coroa em quatro partes para manter o equilíbrio.",
+  "tempo": "4 a 5 h",
+  "nivel": "Avançado"
+ },
+ {
+  "n": 35,
+  "titulo": "Coroa de eucalipto",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 108,
+  "pagina_risco": 109,
+  "elementos": [
+   {
+    "nome": "Ramos",
+    "ponto": "Ponto haste",
+    "cor": "verde-musgo",
+    "fios": "2 fios",
+    "pag": "22"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Ponto cheio",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Florzinhas",
+    "ponto": "Nó francês",
+    "cor": "branco",
+    "fios": "2 fios",
+    "pag": "26"
+   }
+  ],
+  "dica": "Folhas em ponto cheio pequeno, sempre na direção do ramo.",
+  "tempo": "3 a 4 h",
+  "nivel": "Avançado"
+ },
+ {
+  "n": 36,
+  "titulo": "Meia-lua de flores",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 110,
+  "pagina_risco": 111,
+  "elementos": [
+   {
+    "nome": "Flores",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "rosa-antigo",
+    "fios": "2 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Miolos",
+    "ponto": "Nó francês",
+    "cor": "amarelo-manteiga",
+    "fios": "3 fios",
+    "pag": "26"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Ponto espinha de peixe",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "28"
+   }
+  ],
+  "dica": "Comece pelas flores maiores e preencha com as folhas.",
+  "tempo": "4 a 5 h",
+  "nivel": "Avançado"
+ },
+ {
+  "n": 37,
+  "titulo": "Cantinho de flores silvestres",
+  "parte": "FLORES E FOLHAGENS",
+  "pagina": 112,
+  "pagina_risco": 113,
+  "elementos": [
+   {
+    "nome": "Flores",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "lilás",
+    "fios": "2 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Miolos",
+    "ponto": "Nó francês",
+    "cor": "amarelo-manteiga",
+    "fios": "2 fios",
+    "pag": "26"
+   },
+   {
+    "nome": "Hastes",
+    "ponto": "Ponto haste",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "22"
+   }
+  ],
+  "dica": "Varie altura e tamanho das flores para um efeito natural.",
+  "tempo": "4 a 5 h",
+  "nivel": "Avançado"
+ },
+ {
+  "n": 38,
+  "titulo": "Vela",
+  "parte": "NATAL",
+  "pagina": 118,
+  "pagina_risco": 119,
+  "elementos": [
+   {
+    "nome": "Vela",
+    "ponto": "Ponto cheio",
+    "cor": "vermelho",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Chama",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "amarelo-manteiga",
+    "fios": "2 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "25"
+   }
+  ],
+  "dica": "A chama é um ponto pétala amarelo no topo.",
+  "tempo": "1 a 2 h",
+  "nivel": "Fácil"
+ },
+ {
+  "n": 39,
+  "titulo": "Guirlanda de luzes",
+  "parte": "NATAL",
+  "pagina": 120,
+  "pagina_risco": 121,
+  "elementos": [
+   {
+    "nome": "Fio",
+    "ponto": "Ponto preso",
+    "cor": "grafite",
+    "fios": "2 fios",
+    "pag": "30"
+   },
+   {
+    "nome": "Luzes",
+    "ponto": "Nó francês",
+    "cor": "amarelo-manteiga",
+    "fios": "3 fios",
+    "pag": "26"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "25"
+   }
+  ],
+  "dica": "Fio contínuo em ponto haste e luzinhas em nós franceses.",
+  "tempo": "1 a 2 h",
+  "nivel": "Fácil"
+ },
+ {
+  "n": 40,
+  "titulo": "Azevinho",
+  "parte": "NATAL",
+  "pagina": 122,
+  "pagina_risco": 123,
+  "elementos": [
+   {
+    "nome": "Folhas",
+    "ponto": "Ponto cheio",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Nervuras",
+    "ponto": "Ponto atrás",
+    "cor": "verde-musgo",
+    "fios": "1 fio",
+    "pag": "20"
+   },
+   {
+    "nome": "Frutinhas",
+    "ponto": "Rosa tecida (roda)",
+    "cor": "vermelho",
+    "fios": "3 fios",
+    "pag": "34"
+   }
+  ],
+  "dica": "Bordar as folhas primeiro e as frutinhas por cima deixa o volume natural.",
+  "tempo": "2 a 3 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 41,
+  "titulo": "Ramo de pinheiro",
+  "parte": "NATAL",
+  "pagina": 124,
+  "pagina_risco": 125,
+  "elementos": [
+   {
+    "nome": "Galho",
+    "ponto": "Ponto haste",
+    "cor": "marrom",
+    "fios": "2 fios",
+    "pag": "22"
+   },
+   {
+    "nome": "Folhinhas",
+    "ponto": "Ponto de mosca",
+    "cor": "verde-musgo",
+    "fios": "2 fios",
+    "pag": "32"
+   },
+   {
+    "nome": "Bolinhas",
+    "ponto": "Ponto cheio",
+    "cor": "vermelho",
+    "fios": "2 fios",
+    "pag": "24"
+   }
+  ],
+  "dica": "Mantenha os pontos de mosca com o mesmo tamanho: o galho fica uniforme.",
+  "tempo": "2 a 3 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 42,
+  "titulo": "Árvore de Natal",
+  "parte": "NATAL",
+  "pagina": 126,
+  "pagina_risco": 127,
+  "elementos": [
+   {
+    "nome": "Árvore",
+    "ponto": "Ponto cheio",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Estrela",
+    "ponto": "Ponto cheio",
+    "cor": "amarelo-manteiga",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Guirlanda",
+    "ponto": "Ponto zigue-zague (chevron)",
+    "cor": "branco",
+    "fios": "2 fios",
+    "pag": "33"
+   },
+   {
+    "nome": "Enfeites",
+    "ponto": "Nó francês",
+    "cor": "vermelho",
+    "fios": "3 fios",
+    "pag": "26"
+   }
+  ],
+  "dica": "Bordar a árvore de cima para baixo, uma camada por vez.",
+  "tempo": "3 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 43,
+  "titulo": "Coroa de Natal",
+  "parte": "NATAL",
+  "pagina": 128,
+  "pagina_risco": 129,
+  "elementos": [
+   {
+    "nome": "Folhas",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Frutinhas",
+    "ponto": "Nó francês",
+    "cor": "vermelho",
+    "fios": "3 fios",
+    "pag": "26"
+   },
+   {
+    "nome": "Laço",
+    "ponto": "Ponto cheio",
+    "cor": "vermelho",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Estrela",
+    "ponto": "Ponto atrás",
+    "cor": "amarelo-manteiga",
+    "fios": "2 fios",
+    "pag": "20"
+   }
+  ],
+  "dica": "Divida a coroa em quatro partes para manter o equilíbrio.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 44,
+  "titulo": "Floco de neve",
+  "parte": "NATAL",
+  "pagina": 130,
+  "pagina_risco": 131,
+  "elementos": [
+   {
+    "nome": "Braços",
+    "ponto": "Ponto haste",
+    "cor": "azul-céu",
+    "fios": "2 fios",
+    "pag": "22"
+   },
+   {
+    "nome": "Folhinhas",
+    "ponto": "Ponto de mosca",
+    "cor": "azul-céu",
+    "fios": "2 fios",
+    "pag": "32"
+   },
+   {
+    "nome": "Brilhos",
+    "ponto": "Ponto atrás",
+    "cor": "branco",
+    "fios": "2 fios",
+    "pag": "20"
+   }
+  ],
+  "dica": "Borde um braço por vez, sempre do centro para a ponta.",
+  "tempo": "3 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 45,
+  "titulo": "Sinos de Natal",
+  "parte": "NATAL",
+  "pagina": 132,
+  "pagina_risco": 133,
+  "elementos": [
+   {
+    "nome": "Sinos",
+    "ponto": "Ponto cheio",
+    "cor": "amarelo-manteiga",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Ponto cheio",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Frutinhas",
+    "ponto": "Rosa tecida (roda)",
+    "cor": "vermelho",
+    "fios": "3 fios",
+    "pag": "34"
+   },
+   {
+    "nome": "Laço",
+    "ponto": "Ponto cheio",
+    "cor": "vermelho",
+    "fios": "2 fios",
+    "pag": "24"
+   }
+  ],
+  "dica": "Use dois tons de dourado, um para cada sino, para criar profundidade.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 46,
+  "titulo": "Meia de Natal",
+  "parte": "NATAL",
+  "pagina": 134,
+  "pagina_risco": 135,
+  "elementos": [
+   {
+    "nome": "Meia",
+    "ponto": "Ponto cheio",
+    "cor": "vermelho",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Punho",
+    "ponto": "Ponto caseado",
+    "cor": "branco",
+    "fios": "2 fios",
+    "pag": "29"
+   },
+   {
+    "nome": "Ramo",
+    "ponto": "Ponto haste",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "22"
+   }
+  ],
+  "dica": "Borde o punho da meia com ponto caseado para dar textura.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 47,
+  "titulo": "Boneco de neve",
+  "parte": "NATAL",
+  "pagina": 136,
+  "pagina_risco": 137,
+  "elementos": [
+   {
+    "nome": "Contorno",
+    "ponto": "Ponto atrás",
+    "cor": "grafite",
+    "fios": "2 fios",
+    "pag": "20"
+   },
+   {
+    "nome": "Cachecol",
+    "ponto": "Ponto cheio",
+    "cor": "vermelho",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Botões",
+    "ponto": "Nó francês",
+    "cor": "grafite",
+    "fios": "3 fios",
+    "pag": "26"
+   }
+  ],
+  "dica": "Use fio branco com contorno cinza para a neve aparecer em tecido claro.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 48,
+  "titulo": "Biscoito de gengibre",
+  "parte": "NATAL",
+  "pagina": 138,
+  "pagina_risco": 139,
+  "elementos": [
+   {
+    "nome": "Contorno",
+    "ponto": "Ponto atrás",
+    "cor": "marrom",
+    "fios": "2 fios",
+    "pag": "20"
+   },
+   {
+    "nome": "Botões",
+    "ponto": "Nó francês",
+    "cor": "vermelho",
+    "fios": "3 fios",
+    "pag": "26"
+   },
+   {
+    "nome": "Gravata",
+    "ponto": "Ponto cheio",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "24"
+   }
+  ],
+  "dica": "Contorne com ponto atrás e finalize com nós franceses nos botões.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 49,
+  "titulo": "Presentes",
+  "parte": "NATAL",
+  "pagina": 140,
+  "pagina_risco": 141,
+  "elementos": [
+   {
+    "nome": "Caixas",
+    "ponto": "Ponto cheio",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Fitas",
+    "ponto": "Ponto atrás",
+    "cor": "vermelho",
+    "fios": "2 fios",
+    "pag": "20"
+   },
+   {
+    "nome": "Laços",
+    "ponto": "Ponto cheio",
+    "cor": "vermelho",
+    "fios": "2 fios",
+    "pag": "24"
+   }
+  ],
+  "dica": "Faça as fitas por cima dos pontos da caixa, com ponto atrás.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 50,
+  "titulo": "Flor de Natal",
+  "parte": "NATAL",
+  "pagina": 142,
+  "pagina_risco": 143,
+  "elementos": [
+   {
+    "nome": "Pétalas",
+    "ponto": "Ponto cheio",
+    "cor": "vermelho",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Miolo",
+    "ponto": "Nó francês",
+    "cor": "amarelo-manteiga",
+    "fios": "3 fios",
+    "pag": "26"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Ponto espinha de peixe",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "28"
+   }
+  ],
+  "dica": "Brácteas em ponto cheio e miolo de nós franceses amarelos.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 51,
+  "titulo": "Anjo",
+  "parte": "NATAL",
+  "pagina": 144,
+  "pagina_risco": 145,
+  "elementos": [
+   {
+    "nome": "Asas",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "branco",
+    "fios": "2 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Contorno",
+    "ponto": "Ponto atrás",
+    "cor": "grafite",
+    "fios": "2 fios",
+    "pag": "20"
+   },
+   {
+    "nome": "Auréola",
+    "ponto": "Ponto corrente",
+    "cor": "amarelo-manteiga",
+    "fios": "2 fios",
+    "pag": "27"
+   }
+  ],
+  "dica": "Asas com ponto pétala, de dentro para fora.",
+  "tempo": "4 a 5 h",
+  "nivel": "Avançado"
+ },
+ {
+  "n": 52,
+  "titulo": "Casinha com neve",
+  "parte": "NATAL",
+  "pagina": 146,
+  "pagina_risco": 147,
+  "elementos": [
+   {
+    "nome": "Casa",
+    "ponto": "Ponto atrás",
+    "cor": "grafite",
+    "fios": "2 fios",
+    "pag": "20"
+   },
+   {
+    "nome": "Telhado",
+    "ponto": "Ponto cheio",
+    "cor": "branco",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Janela",
+    "ponto": "Ponto cheio",
+    "cor": "amarelo-manteiga",
+    "fios": "2 fios",
+    "pag": "24"
+   }
+  ],
+  "dica": "Linhas retas primeiro: telhado, parede e porta.",
+  "tempo": "4 a 5 h",
+  "nivel": "Avançado"
+ },
+ {
+  "n": 53,
+  "titulo": "Floresta de pinheiros",
+  "parte": "NATAL",
+  "pagina": 148,
+  "pagina_risco": 149,
+  "elementos": [
+   {
+    "nome": "Pinheiros",
+    "ponto": "Ponto de mosca",
+    "cor": "verde-musgo",
+    "fios": "2 fios",
+    "pag": "32"
+   },
+   {
+    "nome": "Troncos",
+    "ponto": "Ponto haste",
+    "cor": "marrom",
+    "fios": "2 fios",
+    "pag": "22"
+   },
+   {
+    "nome": "Neve",
+    "ponto": "Nó francês",
+    "cor": "branco",
+    "fios": "2 fios",
+    "pag": "26"
+   }
+  ],
+  "dica": "Faça os pinheiros do fundo em tons mais escuros.",
+  "tempo": "4 a 5 h",
+  "nivel": "Avançado"
+ },
+ {
+  "n": 54,
+  "titulo": "Lua e estrelas",
+  "parte": "BICHINHOS, FRUTAS E MAIS",
+  "pagina": 152,
+  "pagina_risco": 153,
+  "elementos": [
+   {
+    "nome": "Lua",
+    "ponto": "Ponto atrás",
+    "cor": "amarelo-manteiga",
+    "fios": "2 fios",
+    "pag": "20"
+   },
+   {
+    "nome": "Estrelas",
+    "ponto": "Ponto atrás",
+    "cor": "amarelo-manteiga",
+    "fios": "2 fios",
+    "pag": "20"
+   },
+   {
+    "nome": "Brilhos",
+    "ponto": "Nó francês",
+    "cor": "branco",
+    "fios": "3 fios",
+    "pag": "26"
+   }
+  ],
+  "dica": "Pontos curtos e iguais deixam a lua bem desenhada.",
+  "tempo": "1 h",
+  "nivel": "Fácil"
+ },
+ {
+  "n": 55,
+  "titulo": "Cogumelos",
+  "parte": "BICHINHOS, FRUTAS E MAIS",
+  "pagina": 154,
+  "pagina_risco": 155,
+  "elementos": [
+   {
+    "nome": "Chapéu",
+    "ponto": "Ponto cheio",
+    "cor": "vermelho",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Pintas",
+    "ponto": "Nó francês",
+    "cor": "branco",
+    "fios": "3 fios",
+    "pag": "26"
+   },
+   {
+    "nome": "Talo",
+    "ponto": "Ponto atrás",
+    "cor": "creme",
+    "fios": "2 fios",
+    "pag": "20"
+   }
+  ],
+  "dica": "Os pintinhos são nós franceses: faça no final.",
+  "tempo": "2 h",
+  "nivel": "Fácil"
+ },
+ {
+  "n": 56,
+  "titulo": "Abelhinha",
+  "parte": "BICHINHOS, FRUTAS E MAIS",
+  "pagina": 156,
+  "pagina_risco": 157,
+  "elementos": [
+   {
+    "nome": "Corpo",
+    "ponto": "Ponto cheio",
+    "cor": "amarelo-manteiga",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Listras",
+    "ponto": "Ponto cheio",
+    "cor": "grafite",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Rastro",
+    "ponto": "Ponto atrás",
+    "cor": "grafite",
+    "fios": "1 fio",
+    "pag": "20"
+   }
+  ],
+  "dica": "Alterne listras amarelas e pretas com pontos bem juntinhos.",
+  "tempo": "1 a 2 h",
+  "nivel": "Fácil"
+ },
+ {
+  "n": 57,
+  "titulo": "Passarinho no galho",
+  "parte": "BICHINHOS, FRUTAS E MAIS",
+  "pagina": 158,
+  "pagina_risco": 159,
+  "elementos": [
+   {
+    "nome": "Passarinho",
+    "ponto": "Ponto cheio",
+    "cor": "azul-céu",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Asa",
+    "ponto": "Ponto atrás",
+    "cor": "grafite",
+    "fios": "2 fios",
+    "pag": "20"
+   },
+   {
+    "nome": "Galho",
+    "ponto": "Ponto haste",
+    "cor": "marrom",
+    "fios": "2 fios",
+    "pag": "22"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "25"
+   }
+  ],
+  "dica": "Borde o galho por último: ele cobre as pontas dos fios.",
+  "tempo": "2 a 3 h",
+  "nivel": "Fácil"
+ },
+ {
+  "n": 58,
+  "titulo": "Pintinho",
+  "parte": "BICHINHOS, FRUTAS E MAIS",
+  "pagina": 160,
+  "pagina_risco": 161,
+  "elementos": [
+   {
+    "nome": "Corpo",
+    "ponto": "Ponto cheio",
+    "cor": "amarelo-manteiga",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Olhos",
+    "ponto": "Nó francês",
+    "cor": "grafite",
+    "fios": "3 fios",
+    "pag": "26"
+   },
+   {
+    "nome": "Casca",
+    "ponto": "Ponto atrás",
+    "cor": "grafite",
+    "fios": "1 fio",
+    "pag": "20"
+   }
+  ],
+  "dica": "Bico em ponto cheio pequeno e olhos em nó francês.",
+  "tempo": "1 a 2 h",
+  "nivel": "Fácil"
+ },
+ {
+  "n": 59,
+  "titulo": "Joaninha na folha",
+  "parte": "BICHINHOS, FRUTAS E MAIS",
+  "pagina": 162,
+  "pagina_risco": 163,
+  "elementos": [
+   {
+    "nome": "Corpo",
+    "ponto": "Ponto cheio",
+    "cor": "vermelho",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Pintas",
+    "ponto": "Nó francês",
+    "cor": "grafite",
+    "fios": "3 fios",
+    "pag": "26"
+   },
+   {
+    "nome": "Folha",
+    "ponto": "Ponto espinha de peixe",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "28"
+   }
+  ],
+  "dica": "As pintas são nós franceses pretos, feitos por último.",
+  "tempo": "1 a 2 h",
+  "nivel": "Fácil"
+ },
+ {
+  "n": 60,
+  "titulo": "Cerejas",
+  "parte": "BICHINHOS, FRUTAS E MAIS",
+  "pagina": 164,
+  "pagina_risco": 165,
+  "elementos": [
+   {
+    "nome": "Frutos",
+    "ponto": "Ponto cheio",
+    "cor": "vermelho",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Cabinhos",
+    "ponto": "Ponto haste",
+    "cor": "verde-musgo",
+    "fios": "2 fios",
+    "pag": "22"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "25"
+   }
+  ],
+  "dica": "Brilho do fruto com ponto atrás curto e claro.",
+  "tempo": "1 a 2 h",
+  "nivel": "Fácil"
+ },
+ {
+  "n": 61,
+  "titulo": "Arco-íris",
+  "parte": "BICHINHOS, FRUTAS E MAIS",
+  "pagina": 166,
+  "pagina_risco": 167,
+  "elementos": [
+   {
+    "nome": "Faixas",
+    "ponto": "Ponto preso",
+    "cor": "rosa-antigo",
+    "fios": "2 fios",
+    "pag": "30"
+   },
+   {
+    "nome": "Nuvens",
+    "ponto": "Ponto atrás",
+    "cor": "azul-céu",
+    "fios": "2 fios",
+    "pag": "20"
+   },
+   {
+    "nome": "Flores",
+    "ponto": "Nó francês",
+    "cor": "amarelo-manteiga",
+    "fios": "3 fios",
+    "pag": "26"
+   }
+  ],
+  "dica": "Cada faixa em uma cor, em ponto haste lado a lado.",
+  "tempo": "1 a 2 h",
+  "nivel": "Fácil"
+ },
+ {
+  "n": 62,
+  "titulo": "Borboleta e flores",
+  "parte": "BICHINHOS, FRUTAS E MAIS",
+  "pagina": 168,
+  "pagina_risco": 169,
+  "elementos": [
+   {
+    "nome": "Asas",
+    "ponto": "Ponto cheio",
+    "cor": "azul-céu",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Corpo",
+    "ponto": "Ponto cheio",
+    "cor": "grafite",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Flores",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "rosa-antigo",
+    "fios": "2 fios",
+    "pag": "25"
+   }
+  ],
+  "dica": "Preencha uma asa de cada vez, sempre na mesma direção.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 63,
+  "titulo": "Casal de passarinhos",
+  "parte": "BICHINHOS, FRUTAS E MAIS",
+  "pagina": 170,
+  "pagina_risco": 171,
+  "elementos": [
+   {
+    "nome": "Passarinhos",
+    "ponto": "Ponto cheio",
+    "cor": "azul-céu",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Asas",
+    "ponto": "Ponto atrás",
+    "cor": "grafite",
+    "fios": "2 fios",
+    "pag": "20"
+   },
+   {
+    "nome": "Galho",
+    "ponto": "Ponto haste",
+    "cor": "marrom",
+    "fios": "2 fios",
+    "pag": "22"
+   }
+  ],
+  "dica": "Use tons diferentes para cada passarinho.",
+  "tempo": "4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 64,
+  "titulo": "Coruja",
+  "parte": "BICHINHOS, FRUTAS E MAIS",
+  "pagina": 172,
+  "pagina_risco": 173,
+  "elementos": [
+   {
+    "nome": "Corpo",
+    "ponto": "Ponto atrás",
+    "cor": "marrom",
+    "fios": "2 fios",
+    "pag": "20"
+   },
+   {
+    "nome": "Olhos",
+    "ponto": "Nó francês",
+    "cor": "amarelo-manteiga",
+    "fios": "3 fios",
+    "pag": "26"
+   },
+   {
+    "nome": "Galho",
+    "ponto": "Ponto haste",
+    "cor": "marrom",
+    "fios": "2 fios",
+    "pag": "22"
+   }
+  ],
+  "dica": "Plumas em ponto atrás curvo formam o peito.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 65,
+  "titulo": "Balão de ar quente",
+  "parte": "BICHINHOS, FRUTAS E MAIS",
+  "pagina": 174,
+  "pagina_risco": 175,
+  "elementos": [
+   {
+    "nome": "Gomos",
+    "ponto": "Ponto cheio",
+    "cor": "rosa-antigo",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Cestinha",
+    "ponto": "Ponto caseado",
+    "cor": "marrom",
+    "fios": "2 fios",
+    "pag": "29"
+   },
+   {
+    "nome": "Nuvens",
+    "ponto": "Ponto atrás",
+    "cor": "azul-céu",
+    "fios": "2 fios",
+    "pag": "20"
+   }
+  ],
+  "dica": "Cada gomo do balão com uma cor diferente.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 66,
+  "titulo": "Veleiro",
+  "parte": "BICHINHOS, FRUTAS E MAIS",
+  "pagina": 176,
+  "pagina_risco": 177,
+  "elementos": [
+   {
+    "nome": "Velas",
+    "ponto": "Ponto cheio",
+    "cor": "branco",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Casco",
+    "ponto": "Ponto cheio",
+    "cor": "azul-céu",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Ondas",
+    "ponto": "Ponto corrente",
+    "cor": "azul-céu",
+    "fios": "2 fios",
+    "pag": "27"
+   }
+  ],
+  "dica": "Velas em ponto cheio na mesma direção, mastro em ponto haste.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 67,
+  "titulo": "Peixinhos",
+  "parte": "BICHINHOS, FRUTAS E MAIS",
+  "pagina": 178,
+  "pagina_risco": 179,
+  "elementos": [
+   {
+    "nome": "Peixes",
+    "ponto": "Ponto cheio",
+    "cor": "terracota",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Escamas",
+    "ponto": "Ponto atrás",
+    "cor": "grafite",
+    "fios": "1 fio",
+    "pag": "20"
+   },
+   {
+    "nome": "Algas",
+    "ponto": "Ponto de mosca",
+    "cor": "verde-musgo",
+    "fios": "2 fios",
+    "pag": "32"
+   }
+  ],
+  "dica": "Escamas em ponto atrás curvo e bolhas em ponto haste.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 68,
+  "titulo": "Coração de flores",
+  "parte": "BICHINHOS, FRUTAS E MAIS",
+  "pagina": 180,
+  "pagina_risco": 181,
+  "elementos": [
+   {
+    "nome": "Coração",
+    "ponto": "Pesponto enlaçado",
+    "cor": "verde-musgo",
+    "fios": "2 fios",
+    "pag": "23"
+   },
+   {
+    "nome": "Flores",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "rosa-antigo",
+    "fios": "2 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Folhas",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "25"
+   }
+  ],
+  "dica": "Alterne flores e folhas ao longo do coração.",
+  "tempo": "3 a 4 h",
+  "nivel": "Intermediário"
+ },
+ {
+  "n": 69,
+  "titulo": "Pássaro nas flores de cerejeira",
+  "parte": "BICHINHOS, FRUTAS E MAIS",
+  "pagina": 182,
+  "pagina_risco": 183,
+  "elementos": [
+   {
+    "nome": "Pássaro",
+    "ponto": "Ponto cheio degradê (longo e curto)",
+    "cor": "azul-céu",
+    "fios": "2 fios",
+    "pag": "31"
+   },
+   {
+    "nome": "Flores",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "rosa-antigo",
+    "fios": "2 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Galho",
+    "ponto": "Ponto corrente",
+    "cor": "marrom",
+    "fios": "2 fios",
+    "pag": "27"
+   }
+  ],
+  "dica": "Bordar as flores brancas por último realça o ramo.",
+  "tempo": "4 a 5 h",
+  "nivel": "Avançado"
+ },
+ {
+  "n": 70,
+  "titulo": "Casinha no jardim",
+  "parte": "BICHINHOS, FRUTAS E MAIS",
+  "pagina": 184,
+  "pagina_risco": 185,
+  "elementos": [
+   {
+    "nome": "Casa",
+    "ponto": "Ponto atrás",
+    "cor": "grafite",
+    "fios": "2 fios",
+    "pag": "20"
+   },
+   {
+    "nome": "Telhado",
+    "ponto": "Ponto cheio",
+    "cor": "terracota",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Flores",
+    "ponto": "Pontinho pétala (margarida)",
+    "cor": "rosa-antigo",
+    "fios": "2 fios",
+    "pag": "25"
+   },
+   {
+    "nome": "Grama",
+    "ponto": "Ponto haste",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "22"
+   }
+  ],
+  "dica": "Defina primeiro as linhas retas do telhado e da porta.",
+  "tempo": "5 h",
+  "nivel": "Avançado"
+ },
+ {
+  "n": 71,
+  "titulo": "Deserto",
+  "parte": "BICHINHOS, FRUTAS E MAIS",
+  "pagina": 186,
+  "pagina_risco": 187,
+  "elementos": [
+   {
+    "nome": "Cacto",
+    "ponto": "Ponto cheio",
+    "cor": "verde-folha",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Dunas",
+    "ponto": "Ponto atrás",
+    "cor": "marrom",
+    "fios": "2 fios",
+    "pag": "20"
+   },
+   {
+    "nome": "Sol",
+    "ponto": "Ponto atrás",
+    "cor": "amarelo-manteiga",
+    "fios": "2 fios",
+    "pag": "20"
+   }
+  ],
+  "dica": "Faça as pontas dos espinhos com pontinhos bem curtos.",
+  "tempo": "4 a 5 h",
+  "nivel": "Avançado"
+ },
+ {
+  "n": 72,
+  "titulo": "Casinha de passarinho",
+  "parte": "BICHINHOS, FRUTAS E MAIS",
+  "pagina": 188,
+  "pagina_risco": 189,
+  "elementos": [
+   {
+    "nome": "Casa",
+    "ponto": "Ponto atrás",
+    "cor": "marrom",
+    "fios": "2 fios",
+    "pag": "20"
+   },
+   {
+    "nome": "Telhado",
+    "ponto": "Ponto cheio",
+    "cor": "terracota",
+    "fios": "2 fios",
+    "pag": "24"
+   },
+   {
+    "nome": "Passarinho",
+    "ponto": "Ponto cheio",
+    "cor": "azul-céu",
+    "fios": "2 fios",
+    "pag": "24"
+   }
+  ],
+  "dica": "Linhas retas primeiro: parede, telhado e poste.",
+  "tempo": "4 a 5 h",
+  "nivel": "Avançado"
+ }
+]

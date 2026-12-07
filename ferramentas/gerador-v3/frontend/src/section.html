@@ -1,0 +1,128 @@
+<!-- ============ CRIAR MEU RISCO ============ -->
+<style>
+#v-risco .rk-steps{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 18px;padding:0;list-style:none;counter-reset:s}
+#v-risco .rk-steps li{counter-increment:s;font-size:13px;color:var(--soft);padding:4px 10px;border:1px solid var(--line);border-radius:999px;background:var(--card)}
+#v-risco .rk-steps li::before{content:counter(s) ". "}
+#v-risco .rk-steps li.on{color:#fff;background:var(--rose);border-color:var(--rose)}
+.rk{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(18px,3vw,36px);align-items:start}
+.rk-card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px;margin-bottom:14px}
+.rk-card h3{font-size:1.05rem;margin:0 0 8px}
+.rk-drop{display:grid;place-items:center;text-align:center;gap:6px;border:2px dashed var(--line);border-radius:18px;padding:22px 14px;cursor:pointer;background:var(--bg)}
+.rk-drop.on{border-color:var(--rose);background:var(--rose2)}
+.rk-chips{display:flex;flex-wrap:wrap;gap:6px}
+.rk-chips button{font-size:13.5px;padding:6px 12px}
+.rk-chips button[aria-pressed=true]{background:var(--rose);color:#fff;border-color:var(--rose)}
+.rk-styles{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.rk-styles button{display:block;text-align:left;border-radius:14px;padding:10px 12px;line-height:1.25}
+.rk-styles button small{display:block;font-weight:400;opacity:.8;margin-top:3px;font-size:12px}
+.rk-styles button[aria-pressed=true]{background:var(--rose);color:#fff;border-color:var(--rose)}
+.rk-views{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.rk-views figure{margin:0}.rk-views figcaption{font-size:12.5px;color:var(--soft);margin-top:6px;text-align:center}
+.rk-views canvas{width:100%;aspect-ratio:1;display:block;border-radius:16px;background:#fff;box-shadow:0 8px 22px rgba(60,35,25,.13)}
+.rk-badge{display:inline-block;font-size:12px;padding:2px 9px;border-radius:999px;background:var(--rose2);color:var(--rose);margin-left:6px;vertical-align:middle}
+.rk-badge.ok{background:#e3efdf;color:#3f6b35}.rk-badge.warn{background:#fbecd7;color:#8a5a12}
+.rk-versions{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.rk-versions button{flex:0 0 auto;width:92px;padding:5px;border-radius:12px;font-size:11.5px;line-height:1.2;display:flex;flex-direction:column;align-items:center;gap:3px}
+.rk-versions button img{width:78px;height:78px;flex:0 0 78px;object-fit:contain;background:#fff;border-radius:8px;display:block}
+.rk-versions button[aria-pressed=true]{outline:3px solid var(--rose);outline-offset:1px}
+.rk-row{display:grid;grid-template-columns:34px minmax(0,1fr) auto;gap:10px;align-items:center;padding:5px 9px;border-radius:12px;background:var(--bg);border:1px solid var(--line);font-size:13.5px}
+.rk-row i{width:28px;height:28px;border-radius:50%;display:block;border:1px solid rgba(0,0,0,.12)}
+.rk-row small{display:block;color:var(--soft)}
+.rk-sw{display:grid;gap:6px;margin-top:8px}
+#rkStatus{font-size:13.5px;margin:8px 0 0;min-height:1.2em}
+.rk-metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:8px}
+.rk-metrics div{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:8px 10px}
+.rk-metrics b{display:block;font-size:1.15rem}.rk-metrics small{color:var(--soft);font-size:12px}
+#rkFbYes[aria-pressed=true],#rkFbNo[aria-pressed=true]{background:var(--rose);color:#fff;border-color:var(--rose)}
+#rkStatus.err{color:#a33}
+.rk-note{font-size:12.5px;color:var(--soft);margin:6px 0 0}
+@media(max-width:780px){.rk{grid-template-columns:1fr}}
+@media print{body *{visibility:hidden}}
+</style>
+<section id="v-risco" class="view band hide"><div class="wrap">
+  <h2>Criar meu risco</h2>
+  <p class="muted">Envie uma foto ou um desenho. A Flora transforma em um risco pronto para imprimir, transferir e bordar.</p>
+  <ol class="rk-steps" id="rkSteps" aria-label="Etapas">
+    <li data-s="foto" class="on">Foto</li><li data-s="estilo">Estilo</li><li data-s="nivel">Experiência</li><li data-s="bastidor">Bastidor</li>
+    <li data-s="decor">Decoração</li><li data-s="gerar">Gerar</li><li data-s="aprovar">Aprovar</li><li data-s="cores">Cores</li><li data-s="baixar">Baixar</li>
+  </ol>
+  <div class="rk">
+    <div>
+      <div class="rk-card">
+        <h3>1. Sua foto ou desenho</h3>
+        <label class="rk-drop" id="rkDrop"><input type="file" id="rkFile" accept="image/jpeg,image/png,image/webp" class="hide">
+          <b>Escolher foto ou desenho</b><span class="muted" style="font-size:13.5px">JPG, PNG ou WebP, até 15 MB. A foto fica privada.</span></label>
+        <p class="rk-note">Use fotos suas ou com permissão. Personagens e marcas famosas servem só para uso pessoal.</p>
+      </div>
+      <div class="rk-views hide" id="rkViews">
+        <figure><canvas id="rkLine" width="720" height="720" aria-label="Risco"></canvas><figcaption id="rkLineCap">Risco</figcaption></figure>
+        <figure><canvas id="rkColor" width="560" height="560" aria-label="Referência colorida"></canvas><figcaption>Referência colorida · simulação ilustrativa, o bordado real pode ficar diferente</figcaption></figure>
+      </div>
+      <p id="rkStatus" role="status" aria-live="polite"></p>
+      <div class="rk-card hide" id="rkMetrics" style="margin-top:12px">
+        <h3>Este risco em números <span class="muted" style="font-weight:400;font-size:13px">medido no tamanho do bastidor</span></h3>
+        <div class="rk-metrics" id="rkMetricsBody"></div>
+        <p class="rk-note" id="rkMetricsTip"></p>
+      </div>
+      <div class="rk-card hide" id="rkFeedback" style="margin-top:12px">
+        <h3>Este risco ficou bom para bordar?</h3>
+        <div class="acts"><button class="ghost" id="rkFbYes" type="button">Sim, gostei</button><button class="ghost" id="rkFbNo" type="button">Não ficou bom</button></div>
+        <div class="rk-chips hide" id="rkFbWhy" style="margin-top:8px"></div>
+        <p class="rk-note" id="rkFbNote">Sua resposta ajuda a Flora a acertar mais nos próximos riscos.</p>
+        <details style="margin-top:6px"><summary class="rk-note" style="cursor:pointer">Dados para a equipe</summary>
+          <p class="rk-note" id="rkFbCount"></p><button class="ghost" id="rkFbCsv" type="button" style="margin-top:6px">Baixar avaliações (CSV)</button></details>
+      </div>
+      <div class="rk-card hide" id="rkVersionsCard" style="margin-top:12px">
+        <h3>Versões <span class="muted" style="font-weight:400;font-size:13px">mudar zoom, traço ou espelho nunca apaga uma versão</span></h3>
+        <div class="rk-versions" id="rkVersions"></div>
+        <div class="acts" style="margin-top:10px"><button id="rkApprove">Aprovar este risco</button><button class="ghost" id="rkUnapprove">Desfazer aprovação</button></div>
+      </div>
+    </div>
+    <div>
+      <div class="rk-card"><h3>2. Estilo</h3><div class="rk-styles" id="rkStyles"></div></div>
+      <div class="rk-card"><h3>3. Sua experiência</h3>
+        <div class="rk-chips" id="rkLevel"><button class="ghost" data-v="iniciante">Iniciante</button><button class="ghost" data-v="intermediario">Intermediário</button><button class="ghost" data-v="avancado">Avançado</button></div></div>
+      <div class="rk-card"><h3>4. Bastidor</h3>
+        <div class="rk-chips" id="rkHoop"></div>
+        <label class="rk-note" style="display:flex;gap:8px;align-items:center;margin-top:8px">Outro tamanho (cm) <input id="rkHoopCustom" type="number" min="8" max="40" step="0.5" style="width:90px"></label></div>
+      <div class="rk-card"><h3>5. Decoração e ajustes</h3>
+        <label class="done" style="margin:0 0 6px"><input type="checkbox" id="rkDecor"> Pode acrescentar elementos decorativos</label>
+        <div class="rk-chips" id="rkDecorItems"></div>
+        <div class="rk-chips" id="rkPrefs" style="margin-top:10px"></div></div>
+      <div class="rk-card"><h3>6. Gerar</h3>
+        <div class="acts"><button id="rkIA">Risco com IA no aparelho</button><button class="ghost" id="rkArt">Gerar risco artístico</button><button class="ghost" id="rkAuto">Risco automático (rápido)</button></div>
+        <label class="done" style="margin:8px 0 0"><input type="checkbox" id="rkFaceless" checked> Sem rosto: apagar olhos, nariz e boca (fica o contorno)</label>
+        <p class="rk-note">A IA de traço é uma rede neural treinada para desenhar contornos a partir de fotos. Roda no seu celular, sem custo, e a foto não sai do aparelho. Na primeira vez baixa cerca de 21 MB.</p>
+        <p class="rk-note" id="rkArtNote"></p>
+        <div style="margin-top:12px;padding-top:10px;border-top:1px dashed var(--line)">
+          <b style="font-size:14px">Sem o motor conectado: gere o desenho no ChatGPT ou no Gemini</b>
+          <p class="rk-note">Copie o prompt (montado com as suas escolhas acima), envie a foto lá junto com ele e traga a imagem gerada para cá: o Ateliê limpa, ajusta ao bastidor e gera o PDF.</p>
+          <div class="acts" style="margin-top:6px"><button class="ghost" id="rkCopyPrompt" type="button">Copiar prompt</button></div>
+          <div class="rk-chips" id="rkFixes" style="margin-top:8px"></div>
+          <textarea id="rkPromptBox" class="hide" rows="7" style="width:100%;margin-top:8px;font-size:12.5px" readonly aria-label="Prompt para copiar"></textarea>
+        </div>
+        <details id="rkAutoOpts" style="margin-top:8px"><summary class="rk-note" style="cursor:pointer">Ajustes: Detalhe, Limpeza e Zoom (valem para a IA e o automático)</summary>
+          <div class="rk-chips" id="rkModes" style="margin:8px 0"><button class="ghost" data-m="desenho">Desenho ou risco</button><button class="ghost" data-m="foto">Foto (contornos)</button><button class="ghost" data-m="silhueta">Formas simples</button></div>
+          <div class="ctl">
+            <div class="r"><span>Detalhe</span><input type="range" id="rkDet" min="1" max="10" value="5"><output id="rkDetO">5</output></div>
+            <div class="r"><span>Limpeza</span><input type="range" id="rkClean" min="0" max="10" value="5"><output id="rkCleanO">5</output></div>
+            <div class="r"><span>Zoom</span><input type="range" id="rkZoom" min="100" max="250" value="100"><output id="rkZoomO">1,0×</output></div>
+          </div></details>
+      </div>
+      <div class="rk-card"><h3>Visualização</h3>
+        <div class="ctl">
+          <div class="r"><span>Traço</span><input type="range" id="rkW" min="1" max="5" value="2"><output id="rkWO">2</output></div>
+          <label class="done" style="margin:0"><input type="checkbox" id="rkCircle" checked> Mostrar o círculo do bastidor</label>
+          <label class="done" style="margin:0"><input type="checkbox" id="rkMirror"> Espelhar (transferência a quente pelo avesso)</label>
+        </div></div>
+      <div class="rk-card"><h3>8. Cores <span class="muted" style="font-weight:400;font-size:13px">mudam só as cores, nunca o desenho</span></h3>
+        <div class="rk-chips" id="rkPalettes"></div>
+        <p class="rk-note">Toque numa área da referência colorida e depois numa linha para trocar a cor daquela área.</p>
+        <div class="rk-sw" id="rkSw"></div></div>
+      <div class="rk-card"><h3>9. Baixar</h3>
+        <div class="acts"><button id="rkPdf">PDF para imprimir</button><button class="ghost" id="rkPng">PNG 300 dpi</button><button class="ghost" id="rkSvg">SVG</button><button class="ghost" id="rkAsk">Perguntar à Flora</button></div>
+        <p class="rk-note" id="rkExportNote">O PDF sai em tamanho real, com um quadrado de 5 cm para conferir a impressão.</p>
+        <p class="rk-note" style="font-size:11.5px">IA de traço: Informative Drawings (Chan, Durand e Isola, MIT, 2022), licença MIT. Detecção de rosto: face-api, licença MIT. Detalhes em ia/LEIA-ME.txt.</p></div>
+    </div>
+  </div>
+</div></section>

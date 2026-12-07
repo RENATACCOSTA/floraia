@@ -1,0 +1,21 @@
+IA de traço do Ateliê Flora (roda no aparelho da cliente, sem servidor e sem custo por uso)
+
+contorno-q8.onnx
+  Modelo "contour style" do Informative Drawings: Caroline Chan, Frédo Durand e Phillip Isola,
+  "Learning to generate line drawings that convey geometry and semantics", CVPR 2022.
+  Código e pesos: licença MIT (LICENSE-informative-drawings.txt).
+  Conversão para ONNX 512x512: Kazuhito Takahashi, licença MIT (LICENSE-onnx-conversao.txt).
+  Quantizado para 8 bits pelo Jardim de Pontos (onnxruntime quantize_dynamic, pesos QUInt8):
+  17,9 MB -> 6,1 MB, 99,8% dos pixels iguais ao modelo original no teste.
+  SHA-256: 22c250731a3fb5e2afdd35350f2b0b87e467b86c2b7c391de704abb31c61ab19
+  O estilo "contour" foi treinado com o Contour Drawings Dataset (CC BY 3.0, segundo o artigo).
+
+ort.wasm.bundle.min.mjs, ort-wasm-simd-threaded.wasm
+  ONNX Runtime Web 1.31.1, Microsoft, licença MIT.
+
+face-api.js, face/
+  @vladmandic/face-api 1.7.15, licença MIT (LICENSE-face-api.txt). Usado só para achar olhos,
+  nariz e boca e apagá-los no modo "sem rosto". Nada sai do aparelho.
+
+neural-worker.mjs
+  Código do Jardim de Pontos: roda o modelo num Web Worker para não travar a tela.

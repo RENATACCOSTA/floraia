@@ -2795,6 +2795,144 @@ function RiscoExportFactory(Svg) {
 })();
 
 </script>
+<script id="renderizador-riscos">
+(()=>{
+// Renderizador dos riscos do gerador: Risco, Cores, Bordado preenchido e Bordado em contorno.
+// Versão revisada a partir do código original (ver LEIA-ME.md, "O que mudou").
+const SVG_NS = "http://www.w3.org/2000/svg";
+const MODOS = new Set(["risco", "cores", "preenchido", "contorno"]);
+const COR_HEX = /^#[a-fA-F0-9]{6}$/;
+const PONTOS = new Set(["cheio", "longo-e-curto", "espinha-de-peixe", "no-frances", "haste", "atras"]);
+const FUNDO = { risco: "#FFFFFF", cores: "#FFFFFF", preenchido: "#EEE5D5", contorno: "#EEE5D5" };
+const AVISO = "Simulação digital, não é foto de peça bordada";
+let contador = 0;
+
+function criarSvg(tag, atributos) {
+  const elemento = document.createElementNS(SVG_NS, tag);
+  for (const [nome, valor] of Object.entries(atributos)) elemento.setAttribute(nome, valor);
+  return elemento;
+}
+
+function escurecer(hex, f) {
+  const n = parseInt(hex.slice(1), 16);
+  const c = [n >> 16, (n >> 8) & 255, n & 255].map(v => Math.round(v * f));
+  return "#" + c.map(v => v.toString(16).padStart(2, "0")).join("");
+}
+
+// Textura do ponto. Linhas escuras e claras para dar relevo; a direção acompanha o eixo mais curto da forma.
+function texturaBordada(id, cor, ponto, angulo) {
+  const textura = criarSvg("pattern", {
+    id, width: 12, height: 12, patternUnits: "userSpaceOnUse", patternTransform: `rotate(${angulo})`
+  });
+  textura.append(criarSvg("rect", { width: 12, height: 12, fill: cor }));
+  const sombra = escurecer(cor, 0.78);
+  if (ponto === "no-frances") {
+    for (const [cx, cy] of [[3, 3], [9, 9]]) {
+      textura.append(criarSvg("circle", { cx, cy, r: 2.6, fill: sombra }));
+      textura.append(criarSvg("circle", { cx: cx - 0.7, cy: cy - 0.7, r: 1.2, fill: "#FFFFFF", "fill-opacity": 0.45 }));
+    }
+    return textura;
+  }
+  const desenhos = {
+    "espinha-de-peixe": "M0 1 L6 6 L12 1 M0 7 L6 12 L12 7",
+    "longo-e-curto": "M2 0 L2 8 M6 4 L6 12 M10 0 L10 9",
+    "cheio": "M2 0 L2 12 M6 0 L6 12 M10 0 L10 12"
+  };
+  const d = desenhos[ponto] ?? desenhos.cheio;
+  textura.append(criarSvg("path", { d, fill: "none", stroke: sombra, "stroke-opacity": 0.55, "stroke-width": 1.2 }));
+  textura.append(criarSvg("path", { d, fill: "none", stroke: "#FFFFFF", "stroke-opacity": 0.35, "stroke-width": 0.6, transform: "translate(1 0)" }));
+  return textura;
+}
+
+function validarDesenho(desenho) {
+  if (!desenho || !Array.isArray(desenho.pecas)) throw new Error("O risco não tem a lista de peças.");
+  if (!Array.isArray(desenho.viewBox) || desenho.viewBox.length !== 4 || !desenho.viewBox.every(Number.isFinite)) {
+    throw new Error("viewBox precisa ter 4 números.");
+  }
+}
+
+function renderizarRisco(svg, desenho, modo, paleta = {}) {
+  if (!MODOS.has(modo)) throw new Error(`Modo inválido: ${modo}`);
+  validarDesenho(desenho);
+  const bordado = modo === "preenchido" || modo === "contorno";
+  const defs = criarSvg("defs", {});
+  const prefixo = `bordado-${++contador}-${Math.random().toString(36).slice(2, 8)}`;  // não depende de https
+  const [x0, y0, w, h] = desenho.viewBox;
+  const escala = w / 1000;  // espessuras pensadas para viewBox de 1000
+
+  const caminhos = desenho.pecas.flatMap((peca, indice) => {
+    const cor = paleta[peca.id] ?? peca.cor;
+    if (!COR_HEX.test(cor ?? "")) throw new Error(`Cor inválida na peça ${peca.id}`);
+    const regiao = peca.tipo === "regiao";
+    const ponto = modo === "contorno" ? peca.contorno : peca.cheio;
+    const textura = bordado && regiao && (modo === "preenchido" || ponto === "no-frances");
+    if (!peca.d) return [];
+    const out = [];
+
+    if (regiao) {
+      // Corpo da peça: tampa o que está atrás (as linhas escondidas não aparecem nem são bordadas).
+      let fill = FUNDO[modo];
+      if (modo === "cores") fill = cor;
+      if (textura) {
+        const id = `${prefixo}-${indice}`;
+        defs.append(texturaBordada(id, cor, ponto, anguloCurto(peca.d)));
+        fill = `url(#${id})`;
+      }
+      out.push(criarSvg("path", { d: peca.d, fill, "fill-rule": "evenodd", stroke: "none", "data-peca": peca.id }));
+    }
+
+    // Traço visível: o campo "risco" (fronteiras atribuídas a esta peça) ou o caminho inteiro.
+    if (modo === "preenchido" && regiao) {
+      out.push(criarSvg("path", { d: peca.d, fill: "none", stroke: escurecer(cor, 0.82), "stroke-width": 1.2 * escala, "fill-rule": "evenodd" }));
+      return out;
+    }
+    if (textura) return out;
+    const traco = regiao ? (peca.risco ?? peca.d) : peca.d;
+    if (!traco) return out;
+    const atributos = {
+      d: traco, fill: "none",
+      stroke: modo === "risco" ? "#202020" : (modo === "cores" && regiao ? "#202020" : cor),
+      "stroke-width": (bordado ? 4 : 2) * escala, "stroke-linecap": "round", "stroke-linejoin": "round", "data-peca": peca.id
+    };
+    if (bordado) {
+      if (ponto === "no-frances") { atributos["stroke-dasharray"] = `0 ${9 * escala}`; atributos["stroke-width"] = 6 * escala; }
+      else atributos["stroke-dasharray"] = ponto === "haste" ? `${8 * escala} ${1 * escala}` : `${5 * escala} ${2 * escala}`;
+    }
+    out.push(criarSvg("path", atributos));
+    return out;
+  });
+
+  const extras = [];
+  const raio = (desenho.areaUtil?.raio ?? 480) * escala, cx = x0 + w / 2, cy = y0 + h / 2;
+  if (modo === "risco" || modo === "cores") {
+    extras.push(criarSvg("circle", { cx, cy, r: raio, fill: "none", stroke: "#9A8A78", "stroke-width": 1.5 * escala, "stroke-dasharray": `${6 * escala} ${6 * escala}` }));
+  }
+  if (bordado) {
+    const aviso = criarSvg("text", { x: cx, y: y0 + h - 8 * escala, "text-anchor": "middle", "font-size": 18 * escala, fill: "#7A6654", "font-family": "sans-serif" });
+    aviso.textContent = AVISO;
+    extras.push(aviso);
+  }
+  svg.setAttribute("viewBox", desenho.viewBox.join(" "));
+  svg.style.backgroundColor = FUNDO[modo];
+  svg.replaceChildren(defs, ...caminhos, ...extras);
+}
+
+// Ângulo (graus) que atravessa o lado curto da forma, a partir dos pontos do caminho.
+function anguloCurto(d) {
+  const nums = (d.match(/-?\d*\.?\d+/g) || []).map(Number);
+  const pts = []; for (let i = 0; i + 1 < nums.length; i += 2) pts.push([nums[i], nums[i + 1]]);
+  if (pts.length < 3) return 0;
+  const mx = pts.reduce((s, p) => s + p[0], 0) / pts.length, my = pts.reduce((s, p) => s + p[1], 0) / pts.length;
+  let sxx = 0, syy = 0, sxy = 0;
+  for (const [x, y] of pts) { sxx += (x - mx) ** 2; syy += (y - my) ** 2; sxy += (x - mx) * (y - my); }
+  const eixoLongo = 0.5 * Math.atan2(2 * sxy, sxx - syy);  // direção principal
+  return (eixoLongo * 180) / Math.PI;  // as linhas da textura são verticais: girar pelo eixo longo deixa os pontos atravessando o lado curto
+}
+
+window.JP_REND = { renderizarRisco };
+
+})();
+</script>
 <script>
 /* Biblioteca de riscos: dados em riscos/biblioteca.json */
 (()=>{
@@ -2829,7 +2967,14 @@ function RiscoExportFactory(Svg) {
     $('#rGrid').querySelectorAll('.rfav').forEach(b=>b.onclick=()=>{const on=toggleFav(b.dataset.id);if(cat==='♥ Favoritos')draw();else{b.setAttribute('aria-pressed',on);b.textContent=on?'♥':'♡'}});
     $('#rGrid').querySelectorAll('.rcard').forEach(b=>b.onclick=()=>open(b.dataset.id));
   }
-  const VIEWS={fill:['preenchido','Simulação digital, não é foto de peça bordada · ponto cheio'],sim:['simulacao','Simulação digital, não é foto de peça bordada · pontos do livro'],cor:['cor_preenchido','Mapa de cores (plano)'],risco:['risco','Risco para transferir']};
+  const GEOL={};
+  async function contornoDe(r){const k=r.n<=37?'flores':r.n<=53?'natal':'bichinhos';if(!GEOL[k])GEOL[k]=fetch('riscos/lab/'+k+'.json').then(x=>x.json());const d=await GEOL[k];const g=d.riscos[r.n];if(!g)throw new Error('sem geometria');
+    const hexOf=c=>(r.cores.find(x=>x.nome===c)||{}).hex||(/^#[0-9a-f]{6}$/i.test(c||'')?c:'#6f9a52');
+    const pecas=g.shapes.map((s,i)=>{const e=g.els[s[0]]||{};const p=(e.ponto||'').toLowerCase();const cont=p.includes('nó francês')?'no-frances':(p.includes('haste')||p.includes('corrente'))?'haste':'atras';const base={id:'p'+i,nome:e.nome||'',cor:hexOf(e.cor)};
+      if(s[1]==='c'){const x=s[2],y=s[3],q=2.2;return{...base,tipo:'regiao',d:`M${x-q} ${y} A${q} ${q} 0 1 0 ${x+q} ${y} A${q} ${q} 0 1 0 ${x-q} ${y} Z`,cheio:'no-frances',contorno:'no-frances'}}
+      return s[1]==='f'?{...base,tipo:'regiao',d:s[2],cheio:'cheio',contorno:cont}:{...base,tipo:'linha',d:s[2],cheio:cont==='no-frances'?'no-frances':cont,contorno:cont}});
+    return{titulo:r.titulo,viewBox:d.viewBox,areaUtil:{raio:d.circle[2]/d.viewBox[2]*1000},pecas}}
+  const VIEWS={cont:['','Simulação digital, não é foto de peça bordada · só contorno, nas cores da ficha'],fill:['preenchido','Simulação digital, não é foto de peça bordada · ponto cheio'],sim:['simulacao','Simulação digital, não é foto de peça bordada · pontos do livro'],cor:['cor_preenchido','Mapa de cores (plano)'],risco:['risco','Risco para transferir']};
   function open(id){
     const r=LIB.find(x=>x.id===id); if(!r) return;
     HIST=[id,...HIST.filter(x=>x!==id)].slice(0,20); persist();
@@ -2839,22 +2984,24 @@ function RiscoExportFactory(Svg) {
       <h2 style="margin:2px 0 6px">${esc(r.titulo)}</h2>
       <p style="margin:0 0 8px">${nv(r)} <b>Tempo:</b> ${esc(r.tempo)}</p>
       <div class="cols"><div>
-        <div class="tabs">${Object.entries(r.arquivos.preenchido?{fill:'Como pode ficar',sim:'Pontos do livro',cor:'Cores',risco:'Risco'}:{sim:'Como pode ficar',cor:'Cores',risco:'Risco'}).map(([k,t],i)=>`<button type="button" data-v="${k}" class="${i?'':'on'}">${t}</button>`).join('')}</div>
-        <div class="vis"><img id="rImg" alt=""><span class="lbl" id="rLbl"></span></div>
+        <div class="tabs">${Object.entries(r.arquivos.preenchido?{fill:'Como pode ficar',sim:'Pontos do livro',cont:'Só contorno',cor:'Cores',risco:'Risco'}:{sim:'Como pode ficar',cor:'Cores',risco:'Risco'}).filter(([k])=>k!=='cont'||(r.n>0&&window.JP_REND)).map(([k,t],i)=>`<button type="button" data-v="${k}" class="${i?'':'on'}">${t}</button>`).join('')}</div>
+        <div class="vis"><img id="rImg" alt=""><svg id="rSvg" class="hide" role="img" style="width:100%;display:block;aspect-ratio:1"></svg><span class="lbl" id="rLbl"></span></div>
       </div><div>
         <h3 style="margin:4px 0">Combinação de cores</h3>
         <div class="pal">${r.cores.map(c=>`<span><i style="background:${esc(c.hex)}"></i>${esc(c.nome)}${window.JP_MEADAS&&JP_MEADAS.count()?(JP_MEADAS.has(c.hex)?' <b style="color:#3f6a2c" title="Você tem uma linha parecida">✓</b>':''):''}</span>`).join('')}</div>
         <div id="rMd"></div>
         <h3 style="margin:4px 0">Elementos e pontos</h3>
         <table><tr><th>Elemento</th><th>Ponto</th><th>Cor</th><th>Fios</th></tr>${r.elementos.map(e=>`<tr><td>${esc(e.nome)}</td><td>${esc(e.ponto)}${e.pag?` <small style="color:#8a7563">(pág. ${esc(e.pag)})</small>`:''}</td><td>${e.cor?`<span class="rsw" style="background:${esc(hex(e.cor))}"></span>${esc(e.cor)}`:'<small>sem cor na ficha</small>'}</td><td>${esc(e.fios)}</td></tr>`).join('')}</table>
-        ${r.arquivos.preenchido?`<p style="font-size:12.5px;color:#7a6654;margin:8px 0 0"><b>Como pode ficar</b> mostra a versão preenchida: pétalas, folhas e corpos em ponto cheio (formas largas em cheio longo e curto) e miolos em nós franceses; caules e linhas seguem o ponto da ficha. A aba <b>Pontos do livro</b> mostra exatamente os pontos da tabela.</p>`:''}
+        ${r.arquivos.preenchido?`<p style="font-size:12.5px;color:#7a6654;margin:8px 0 0"><b>Como pode ficar</b> mostra a versão preenchida: pétalas, folhas e corpos em ponto cheio (formas largas em cheio longo e curto) e miolos em nós franceses; caules e linhas seguem o ponto da ficha. A aba <b>Pontos do livro</b> mostra exatamente os pontos da tabela. A aba <b>Só contorno</b> é uma versão mais simples: todas as partes só com linhas, nas cores da ficha (bom para começar).</p>`:''}
         ${r.versao_enriquecida?`<div style="background:#f3eefa;border-radius:10px;padding:10px 12px;margin-top:12px"><b>✨ Versão enriquecida</b><p style="margin:4px 0 8px;font-size:13.5px">${esc(r.versao_enriquecida.nota)}</p><table>${r.versao_enriquecida.elementos.map(e=>`<tr><td>${esc(e.nome)}</td><td>${esc(e.ponto)}${e.pag?` <small style="color:#8a7563">(pág. ${esc(e.pag)})</small>`:''}</td><td>${esc(e.cor)}</td><td>${esc(e.fios)}</td></tr>`).join('')}</table><div class="acts"><button class="btn" type="button" id="rPdf2">Baixar versão enriquecida (PDF)</button></div></div>`:''}
         ${r.dica?`<p style="background:#fbf6ee;border-radius:10px;padding:8px 12px;margin-top:12px"><b>Dica:</b> ${esc(r.dica)}</p>`:''}
         <div class="acts"><button class="btn" type="button" id="rPdf">Baixar risco (PDF)</button><button class="btn ghost" type="button" id="rLab">Colorir no Laboratório</button><button class="btn ghost" type="button" id="rFav" aria-pressed="${isFav(r.id)}">${isFav(r.id)?'♥ Nos favoritos':'♡ Favoritar'}</button>${r.aula?`<a class="btn ghost" href="${esc(r.aula)}">Ver vídeo-aulas</a>`:''}</div>
         <p style="font-size:12px;color:#8a7563;margin-top:10px">${r.pagina_livro?`Ficha completa na pág. ${esc(r.pagina_livro)} do livro. Imprima o PDF em escala 100% e confira a régua de 5 cm. `:''}${esc(r.origem)}.</p>
       </div></div>`;
     const VE=r.versao_enriquecida;
-    const set=k=>{const [f,l0]=VIEWS[k];const l=VE&&k==='fill'?'Simulação digital, não é foto de peça bordada · versão enriquecida':VE&&k==='risco'?'Risco para transferir · versão enriquecida':l0;$('#rImg').src=(VE&&k==='risco')?VE.risco:(r.arquivos[f]||r.arquivos[k==='cor'?'cor':f]);$('#rImg').alt=l+': '+r.titulo;$('#rLbl').textContent=l;
+    const set=k=>{const [f,l0]=VIEWS[k];const sv=$('#rSvg'),im=$('#rImg');sv.classList.toggle('hide',k!=='cont');im.classList.toggle('hide',k==='cont');
+      if(k==='cont'){$('#rLbl').textContent=l0;sv.setAttribute('aria-label','Só contorno: '+r.titulo);$('#rBox').querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.v===k));
+        contornoDe(r).then(D=>{JP_REND.renderizarRisco(sv,D,'contorno');sv.querySelectorAll('text').forEach(t=>t.remove())}).catch(()=>{sv.classList.add('hide');im.classList.remove('hide');$('#rLbl').textContent='Não consegui montar o contorno deste risco.'});return}const l=VE&&k==='fill'?'Simulação digital, não é foto de peça bordada · versão enriquecida':VE&&k==='risco'?'Risco para transferir · versão enriquecida':l0;$('#rImg').src=(VE&&k==='risco')?VE.risco:(r.arquivos[f]||r.arquivos[k==='cor'?'cor':f]);$('#rImg').alt=l+': '+r.titulo;$('#rLbl').textContent=l;
       $('#rBox').querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.v===k))};
     $('#rBox').querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>set(b.dataset.v)); set(r.arquivos.preenchido?'fill':'sim');
     $('#rBox .x').onclick=close; $('#rPdf').onclick=()=>baixar(r); const mdBox=()=>{const el=$('#rMd');if(!el||!window.JP_MEADAS)return;const M=JP_MEADAS;

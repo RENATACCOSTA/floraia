@@ -243,7 +243,7 @@ nav.areas a{gap:7px}
       <ul class="facts"><li>Bastidor de 15 cm</li><li>Agulha nº 6</li><li>7 meadas</li><li>12 aulas</li><li>6 pontos</li><li>Nível iniciante</li><li>4 a 6 h (estimativa)</li></ul>
       <div class="acts"><button type="button" id="aulaGo">Começar a etapa 1</button><button class="ghost" onclick="location.hash='tutor'"><img src="flora-avatar.jpg" alt="" style="width:30px;height:30px;border-radius:50%;margin-left:-8px">Conversar com a Flora</button><button class="ghost" onclick="location.hash='cores'">Testar outras cores</button></div>
     </div>
-    <figure><img class="main" src="kit-caixa.jpg" alt="Caixa aberta do kit Jardim de Pontos com bastidor, tecido, agulhas, tesoura, passador, 7 meadas e risco"><img class="inset" src="risco.jpg" alt="Bordado finalizado do risco Acredite no seu potencial"><figcaption>Do kit ao bordado pronto</figcaption></figure>
+    <figure><img class="main" src="kit-caixa.jpg" alt="Caixa aberta do kit Jardim de Pontos com bastidor, tecido, agulhas, tesoura, passador, 7 meadas e risco"><figcaption>O kit Jardim de Pontos</figcaption></figure>
   </div>
 
   <h2 style="margin-top:48px">Antes de começar</h2>
@@ -3118,7 +3118,7 @@ window.JP_REND = { renderizarRisco };
     const el=$('#hiCont'), a=A(), done=a.DONE?a.DONE.size:0, total=a.STEPS?a.STEPS.length:12, hist=L()?L().history():[], lib=L()?await L().load():[];
     const lastR=hist.length?lib.find(x=>x.id===hist[0]):null, lv=get('jp-last-view',null);
     if(done>0&&done<total&&(!lastR||!lv||lv.v.startsWith('aula'))){
-      el.innerHTML=`<div class="cont"><img src="risco.jpg" alt=""><div style="flex:1"><b>Aula do risco “Acredite no seu potencial”</b><p>${done} de ${total} etapas feitas. A próxima está esperando por você.</p><div class="af-bar" aria-label="${done} de ${total} etapas"><i style="width:${Math.round(done/total*100)}%"></i></div></div></div><div class="acts" style="margin-top:12px"><a class="btn" href="#aula">Continuar a aula</a></div>`}
+      el.innerHTML=`<div class="cont"><img src="kit-caixa.jpg" alt=""><div style="flex:1"><b>Aula do risco “Acredite no seu potencial”</b><p>${done} de ${total} etapas feitas. A próxima está esperando por você.</p><div class="af-bar" aria-label="${done} de ${total} etapas"><i style="width:${Math.round(done/total*100)}%"></i></div></div></div><div class="acts" style="margin-top:12px"><a class="btn" href="#aula">Continuar a aula</a></div>`}
     else if(lastR){
       el.innerHTML=`<div class="cont"><img src="${esc(lastR.arquivos.previa)}" alt=""><div style="flex:1"><b>${esc(lastR.titulo)}</b><p>Último risco que você abriu · ${esc(lastR.nivel)} · ${esc(lastR.tempo)}</p></div></div><div class="acts" style="margin-top:12px"><button type="button" class="btn" id="hiContB">Abrir o risco</button>${done<total?'<a class="btn af-btn2" href="#aula">Ir para a aula</a>':''}</div>`;
       $('#hiContB').onclick=()=>{location.hash='riscos';setTimeout(()=>L().open(lastR.id),80)}}

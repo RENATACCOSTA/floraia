@@ -3,7 +3,8 @@
 const SVG_NS = "http://www.w3.org/2000/svg";
 const MODOS = new Set(["risco", "cores", "preenchido", "contorno"]);
 const COR_HEX = /^#[a-fA-F0-9]{6}$/;
-const PONTOS = new Set(["cheio", "longo-e-curto", "espinha-de-peixe", "no-frances", "haste", "atras"]);
+const PONTOS = new Set(["cheio", "longo-e-curto", "espinha-de-peixe", "no-frances", "haste", "atras", "corrido", "margarida", "nenhum"]);
+const TRACO = { haste: [8, 1], atras: [5, 2], corrido: [6, 6] };  // margarida: alça contínua
 const FUNDO = { risco: "#FFFFFF", cores: "#FFFFFF", preenchido: "#EEE5D5", contorno: "#EEE5D5" };
 const AVISO = "Simulação digital, não é foto de peça bordada";
 let contador = 0;
@@ -66,7 +67,8 @@ function renderizarRisco(svg, desenho, modo, paleta = {}) {
     if (!COR_HEX.test(cor ?? "")) throw new Error(`Cor inválida na peça ${peca.id}`);
     const regiao = peca.tipo === "regiao";
     const ponto = modo === "contorno" ? peca.contorno : peca.cheio;
-    const textura = bordado && regiao && (modo === "preenchido" || ponto === "no-frances");
+    const semTextura = peca.cheio === "nenhum" || peca.cheio === "margarida";
+    const textura = bordado && regiao && ((modo === "preenchido" && !semTextura) || ponto === "no-frances");
     if (!peca.d) return [];
     const out = [];
 
@@ -83,12 +85,13 @@ function renderizarRisco(svg, desenho, modo, paleta = {}) {
     }
 
     // Traço visível: o campo "risco" (fronteiras atribuídas a esta peça) ou o caminho inteiro.
-    if (modo === "preenchido" && regiao) {
+    if (modo === "preenchido" && regiao && textura) {
       out.push(criarSvg("path", { d: peca.d, fill: "none", stroke: escurecer(cor, 0.82), "stroke-width": 1.2 * escala, "fill-rule": "evenodd" }));
       return out;
     }
     if (textura) return out;
     const traco = regiao ? (peca.risco ?? peca.d) : peca.d;
+    const pontoTraco = modo === "preenchido" && regiao ? (peca.cheio === "margarida" ? "margarida" : peca.contorno) : ponto;
     if (!traco) return out;
     const atributos = {
       d: traco, fill: "none",
@@ -96,8 +99,10 @@ function renderizarRisco(svg, desenho, modo, paleta = {}) {
       "stroke-width": (bordado ? 4 : 2) * escala, "stroke-linecap": "round", "stroke-linejoin": "round", "data-peca": peca.id
     };
     if (bordado) {
-      if (ponto === "no-frances") { atributos["stroke-dasharray"] = `0 ${9 * escala}`; atributos["stroke-width"] = 6 * escala; }
-      else atributos["stroke-dasharray"] = ponto === "haste" ? `${8 * escala} ${1 * escala}` : `${5 * escala} ${2 * escala}`;
+      if (pontoTraco === "no-frances") { atributos["stroke-dasharray"] = `0 ${9 * escala}`; atributos["stroke-width"] = 6 * escala; }
+      else if (TRACO[pontoTraco]) atributos["stroke-dasharray"] = TRACO[pontoTraco].map(v => v * escala).join(" ");
+    } else if (modo === "risco" && pontoTraco === "corrido") {
+      atributos["stroke-dasharray"] = `${10 * escala} ${7 * escala}`;  // o risco mostra o tracejado do ponto corrido
     }
     out.push(criarSvg("path", atributos));
     return out;

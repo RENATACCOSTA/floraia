@@ -15,7 +15,7 @@ def medir(caminho):
 
 if __name__ == '__main__':
     app = sys.argv[1] if len(sys.argv) > 1 else '../app'
-    falhas = 0; arquivos = sorted(glob.glob(os.path.join(app, 'riscos/livro/[0-9][0-9].pdf')))
+    falhas = 0; arquivos = sorted(glob.glob(os.path.join(app, 'riscos/livro/[0-9][0-9].pdf'))) + sorted(glob.glob(os.path.join(app, 'riscos/colecao/*.pdf')))
     for f in arquivos:
         a4, c, r = medir(f)
         ok = a4 and c is not None and abs(c - 144.2) <= 0.5 and r is not None and abs(r - 50) <= 0.2

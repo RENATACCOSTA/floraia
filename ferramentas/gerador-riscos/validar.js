@@ -1,13 +1,24 @@
 // Confere um risco gerado contra as regras do prompt antes de salvar ou mostrar à cliente.
 // Uso: node validar.js risco.json   (sai com código 1 se houver erro)
 const fs = require("fs");
-const PONTOS = new Set(["cheio", "longo-e-curto", "espinha-de-peixe", "no-frances", "haste", "atras"]);
-const CONTORNO = new Set(["haste", "atras", "no-frances"]);
+const PONTOS = new Set(["cheio", "longo-e-curto", "espinha-de-peixe", "no-frances", "haste", "atras", "corrido", "margarida", "nenhum"]);
+const CONTORNO = new Set(["haste", "atras", "no-frances", "corrido", "margarida"]);
 
 function pontosDoCaminho(d) {
   const nums = (d.match(/-?\d*\.?\d+(?:e-?\d+)?/gi) || []).map(Number);
   const pts = []; for (let i = 0; i + 1 < nums.length; i += 2) pts.push([nums[i], nums[i + 1]]);
   return pts;
+}
+
+// Largura da forma medida no eixo curto dela (as formas inclinadas não ficam mais largas do que são).
+function larguraNoEixo(pts) {
+  if (pts.length < 3) return 0;
+  const mx = pts.reduce((a, p) => a + p[0], 0) / pts.length, my = pts.reduce((a, p) => a + p[1], 0) / pts.length;
+  let sxx = 0, syy = 0, sxy = 0;
+  for (const [x, y] of pts) { sxx += (x - mx) ** 2; syy += (y - my) ** 2; sxy += (x - mx) * (y - my); }
+  const a = 0.5 * Math.atan2(2 * sxy, sxx - syy), nx = -Math.sin(a), ny = Math.cos(a);
+  const proj = pts.map(([x, y]) => (x - mx) * nx + (y - my) * ny);
+  return (Math.max(...proj) - Math.min(...proj)) * 0.9;  // pontos de controle passam um pouco da curva
 }
 
 function validar(r) {
@@ -41,8 +52,7 @@ function validar(r) {
       const sub = p.d.split(/(?=M)/).filter(s => s.trim());
       if (sub.some(s => !/Z\s*$/i.test(s))) erros.push(`${q}: região com caminho que não fecha em Z.`);
       // largura aproximada (eixo curto) para conferir o ponto sugerido
-      const pts = pontosDoCaminho(p.d); const xs = pts.map(a => a[0]), ys = pts.map(a => a[1]);
-      const curto = Math.min(Math.max(...xs) - Math.min(...xs), Math.max(...ys) - Math.min(...ys)) * mmPorUnidade;
+      const curto = larguraNoEixo(pontosDoCaminho(p.d)) * mmPorUnidade;
       if (p.cheio === "cheio" && curto > 8) avisos.push(`${q}: tem cerca de ${curto.toFixed(0)} mm de largura; acima de 8 mm o ponto cheio fica frouxo, prefira longo-e-curto.`);
       if (curto < 1.5) avisos.push(`${q}: muito estreita (${curto.toFixed(1)} mm) para preencher; prefira uma linha.`);
     }

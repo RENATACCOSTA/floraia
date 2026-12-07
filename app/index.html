@@ -706,6 +706,7 @@ input[type=range]{accent-color:var(--rose);padding:0;border:0;background:none;mi
   <h2>Biblioteca de riscos</h2>
   <p>Uma seleção dos riscos do livro <b>Jardim de Pontos</b>: os 10 melhores de cada nível (Fácil, Intermediário e Avançado), escolhidos pelo desenho e pela variedade de pontos, mais o mostruário <b>Jardim dos Pontos</b>. Estão organizados por categoria, com nível, cores sugeridas e uma prévia de como pode ficar pronto, preenchida em ponto cheio.</p>
   <p class="rnote">As prévias são <b>simulações digitais, não fotos de peças bordadas</b>. Cores e pontos seguem a ficha de cada risco; elementos sem cor na ficha aparecem em verde-folha.</p>
+  <div id="colBox" class="hide" style="margin:14px 0 18px"></div>
   <div class="rfil" id="rCat"></div>
   <div class="rfil" id="rNiv"></div>
   <input id="rBusca" type="search" placeholder="Buscar pelo nome (ex.: rosa, guirlanda, gato)" style="width:100%;max-width:420px;padding:9px 12px;border:1px solid #d9cbb8;border-radius:10px;font:inherit">
@@ -2802,7 +2803,8 @@ function RiscoExportFactory(Svg) {
 const SVG_NS = "http://www.w3.org/2000/svg";
 const MODOS = new Set(["risco", "cores", "preenchido", "contorno"]);
 const COR_HEX = /^#[a-fA-F0-9]{6}$/;
-const PONTOS = new Set(["cheio", "longo-e-curto", "espinha-de-peixe", "no-frances", "haste", "atras"]);
+const PONTOS = new Set(["cheio", "longo-e-curto", "espinha-de-peixe", "no-frances", "haste", "atras", "corrido", "margarida", "nenhum"]);
+const TRACO = { haste: [8, 1], atras: [5, 2], corrido: [6, 6] };  // margarida: alça contínua
 const FUNDO = { risco: "#FFFFFF", cores: "#FFFFFF", preenchido: "#EEE5D5", contorno: "#EEE5D5" };
 const AVISO = "Simulação digital, não é foto de peça bordada";
 let contador = 0;
@@ -2865,7 +2867,8 @@ function renderizarRisco(svg, desenho, modo, paleta = {}) {
     if (!COR_HEX.test(cor ?? "")) throw new Error(`Cor inválida na peça ${peca.id}`);
     const regiao = peca.tipo === "regiao";
     const ponto = modo === "contorno" ? peca.contorno : peca.cheio;
-    const textura = bordado && regiao && (modo === "preenchido" || ponto === "no-frances");
+    const semTextura = peca.cheio === "nenhum" || peca.cheio === "margarida";
+    const textura = bordado && regiao && ((modo === "preenchido" && !semTextura) || ponto === "no-frances");
     if (!peca.d) return [];
     const out = [];
 
@@ -2882,12 +2885,13 @@ function renderizarRisco(svg, desenho, modo, paleta = {}) {
     }
 
     // Traço visível: o campo "risco" (fronteiras atribuídas a esta peça) ou o caminho inteiro.
-    if (modo === "preenchido" && regiao) {
+    if (modo === "preenchido" && regiao && textura) {
       out.push(criarSvg("path", { d: peca.d, fill: "none", stroke: escurecer(cor, 0.82), "stroke-width": 1.2 * escala, "fill-rule": "evenodd" }));
       return out;
     }
     if (textura) return out;
     const traco = regiao ? (peca.risco ?? peca.d) : peca.d;
+    const pontoTraco = modo === "preenchido" && regiao ? (peca.cheio === "margarida" ? "margarida" : peca.contorno) : ponto;
     if (!traco) return out;
     const atributos = {
       d: traco, fill: "none",
@@ -2895,8 +2899,10 @@ function renderizarRisco(svg, desenho, modo, paleta = {}) {
       "stroke-width": (bordado ? 4 : 2) * escala, "stroke-linecap": "round", "stroke-linejoin": "round", "data-peca": peca.id
     };
     if (bordado) {
-      if (ponto === "no-frances") { atributos["stroke-dasharray"] = `0 ${9 * escala}`; atributos["stroke-width"] = 6 * escala; }
-      else atributos["stroke-dasharray"] = ponto === "haste" ? `${8 * escala} ${1 * escala}` : `${5 * escala} ${2 * escala}`;
+      if (pontoTraco === "no-frances") { atributos["stroke-dasharray"] = `0 ${9 * escala}`; atributos["stroke-width"] = 6 * escala; }
+      else if (TRACO[pontoTraco]) atributos["stroke-dasharray"] = TRACO[pontoTraco].map(v => v * escala).join(" ");
+    } else if (modo === "risco" && pontoTraco === "corrido") {
+      atributos["stroke-dasharray"] = `${10 * escala} ${7 * escala}`;  // o risco mostra o tracejado do ponto corrido
     }
     out.push(criarSvg("path", atributos));
     return out;
@@ -3024,9 +3030,54 @@ window.JP_REND = { renderizarRisco };
       t('PDF do risco pronto: imprima em escala 100%.');
     }catch(e){t('Não consegui baixar o PDF agora. Tente de novo.')}
   }
+  /* ---------- Coleção FloraIA: riscos originais. A dona vê todos; as alunas, só os aprovados. ---------- */
+  let COL=null;
+  async function colecao(){
+    const box=$('#colBox'); if(!box||!window.JP_REND||COL) return;
+    try{
+      const idx=await (await fetch('riscos/colecao/indice.json')).json();
+      let dona=false; try{if(window.claude&&claude.use){const u=await claude.use('user');dona=!!(u&&u.isOwner&&await u.isOwner())}}catch(e){}
+      const itens=idx.riscos.filter(x=>x.aprovado||dona); if(!itens.length){box.classList.add('hide');return}
+      COL=await Promise.all(itens.map(async x=>({...x,d:await (await fetch('riscos/colecao/'+x.arquivo)).json()})));
+      const pend=COL.some(x=>!x.aprovado);
+      box.innerHTML=`<h3 style="margin:0 0 4px">Coleção FloraIA <small style="font-weight:400;color:#8a7563">· riscos originais novos</small></h3>
+        ${pend?'<p class="rnote" style="margin:0 0 10px">Só você vê os riscos marcados <b>Em aprovação</b>. Eles aparecem para as alunas depois que você aprovar.</p>':''}
+        <div class="rgrid">${COL.map((x,i)=>`<div class="rcw"><button type="button" class="rcard" data-col="${i}"><svg class="colsv" role="img" aria-label="Cores de ${esc(x.titulo)}" style="width:100%;display:block;aspect-ratio:1;background:#fff"></svg>
+        <div><b>${esc(x.codigo)} · ${esc(x.titulo)}</b><small>${esc(x.nivel)}${x.aprovado?'':' · <span class="rmd" style="background:#fbe9d0;color:#8a5a1c">Em aprovação</span>'}</small>
+        <span class="rchips">${x.d.paleta.map(c=>`<i style="background:${esc(c.hex)}" title="${esc(c.nome)}"></i>`).join('')}</span></div></button></div>`).join('')}</div>`;
+      box.classList.remove('hide');
+      box.querySelectorAll('.colsv').forEach((sv,i)=>{try{JP_REND.renderizarRisco(sv,COL[i].d,'cores')}catch(e){}});
+      box.querySelectorAll('[data-col]').forEach(b=>b.onclick=()=>abrirCol(COL[+b.dataset.col]));
+    }catch(e){box.classList.add('hide')}
+  }
+  function abrirCol(x){const d=x.d;const vistos=new Set();const ficha=d.ficha.filter(f=>{const k=f.parte+'|'+f.contorno+'|'+f.preenchimentoOpcional;if(vistos.has(k))return false;vistos.add(k);return true});
+    $('#rBox').innerHTML=`<button class="x" type="button" aria-label="Fechar">×</button>
+      <small style="color:#8a7563">Coleção FloraIA · ${esc(d.codigo)}${x.aprovado?'':' · em aprovação'}</small>
+      <h2 style="margin:2px 0 6px">${esc(d.titulo)}</h2>
+      <p style="margin:0 0 8px"><b>Nível:</b> ${esc(d.nivel)} · <b>Bastidor:</b> ${esc(d.diametroCm)} cm</p>
+      <div class="cols"><div>
+        <div class="tabs">${[['risco','Risco'],['cores','Cores'],['preenchido','Bordado preenchido'],['contorno','Bordado em contorno']].map(([k,t])=>`<button type="button" data-m="${k}">${t}</button>`).join('')}</div>
+        <div class="vis"><svg id="colSvg" role="img" style="width:100%;display:block;aspect-ratio:1"></svg><span class="lbl" id="colLbl"></span></div>
+      </div><div>
+        <p style="margin:0 0 8px">${esc(d.nota)}</p>
+        <h3 style="margin:4px 0">Paleta</h3><div class="pal">${d.paleta.map(c=>`<span><i style="background:${esc(c.hex)}"></i>${esc(c.nome)}</span>`).join('')}</div>
+        <h3 style="margin:4px 0">Partes e pontos</h3>
+        <table><tr><th>Parte</th><th>Contorno</th><th>Preenchimento opcional</th></tr>${ficha.map(f=>`<tr><td>${esc(f.parte)}</td><td>${esc(f.contorno)}</td><td>${esc(f.preenchimentoOpcional||'—')}</td></tr>`).join('')}</table>
+        <h3 style="margin:10px 0 4px">Ordem de execução</h3><ol style="margin:0;padding-left:20px;font-size:14px">${d.ordem.map(o=>`<li>${esc(o)}</li>`).join('')}</ol>
+        <p style="font-size:13px;color:#7a6654;margin:8px 0 0">Iniciante: borde só o contorno; o preenchimento é opcional.</p>
+        <div class="acts"><button class="btn" type="button" id="colPdf">Baixar molde A4 (PDF)</button></div>
+        <p style="font-size:12px;color:#8a7563;margin-top:10px">Imprima em escala 100% e confira a régua de 5 cm. Risco original © 2026 Renata Cerqueira da Costa · FloraIA.</p>
+      </div></div>`;
+    const LB={risco:'Risco para transferir',cores:'Cores (mapa plano)',preenchido:'Simulação digital, não é foto de peça bordada · bordado preenchido',contorno:'Simulação digital, não é foto de peça bordada · bordado em contorno'};
+    const set=m=>{const sv=$('#colSvg');try{JP_REND.renderizarRisco(sv,d,m)}catch(e){}sv.querySelectorAll('text').forEach(t=>t.remove());$('#colLbl').textContent=LB[m];sv.setAttribute('aria-label',LB[m]+': '+d.titulo);
+      $('#rBox').querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.m===m))};
+    $('#rBox').querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>set(b.dataset.m)); set('cores');
+    $('#rBox .x').onclick=close; $('#colPdf').onclick=()=>baixar({titulo:d.codigo+' '+d.titulo,arquivos:{pdf:'riscos/colecao/'+d.codigo+'.pdf'}});
+    $('#rDet').classList.remove('hide'); document.body.style.overflow='hidden'; $('#rBox .x').focus();
+  }
   $('#rBusca').addEventListener('input',e=>{q=e.target.value.trim();draw()});
   function load(){ if(loaded) return loaded;
-    loaded=(async()=>{try{const d=await (await fetch('riscos/biblioteca.json')).json(); LIB=d.riscos; draw(); return LIB}
+    loaded=(async()=>{try{const d=await (await fetch('riscos/biblioteca.json')).json(); LIB=d.riscos; draw(); colecao(); return LIB}
     catch(e){loaded=null;$('#rGrid').innerHTML='<p>Não consegui carregar a biblioteca. Recarregue a página.</p>';return []}})();
     return loaded}
   /* usado por Início e Meu Ateliê */

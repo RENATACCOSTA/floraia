@@ -9,7 +9,7 @@ A4 = fitz.paper_rect('a4')
 LADO = 150 * MM                       # viewBox 1000 = 150 mm, então r=480 → 72 mm (círculo de 14,4 cm)
 X0, Y0 = (A4.width - LADO) / 2, 100
 NOMEPT = {'atras': 'atrás', 'haste': 'haste', 'margarida': 'margarida', 'no-frances': 'nó francês', 'corrido': 'corrido',
-          'cheio': 'cheio', 'longo-e-curto': 'longo e curto', 'espinha-de-peixe': 'espinha de peixe', 'nenhum': '—'}
+          'corrente': 'corrente', 'cheio': 'cheio', 'longo-e-curto': 'longo e curto', 'espinha-de-peixe': 'espinha de peixe', 'nenhum': '—'}
 
 
 def svg_risco(r):

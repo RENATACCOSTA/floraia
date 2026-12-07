@@ -671,36 +671,6 @@ input[type=range]{accent-color:var(--rose);padding:0;border:0;background:none;mi
 #rDet .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 @media(max-width:720px){#rDet .cols{grid-template-columns:1fr}#v-riscos .rgrid{grid-template-columns:repeat(2,1fr);gap:10px}#rDet{padding:0}#rDet .box{border-radius:0;min-height:100%}}
 </style>
-<style>
-/* Pilotos do motor artístico */
-.pl-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:14px}
-.pl-card{display:block;text-align:left;padding:0;min-height:0;border-radius:20px;overflow:hidden;background:var(--card);border:1.5px solid var(--line);color:var(--ink);font:inherit;width:100%}
-.pl-card[aria-pressed=true]{border-color:var(--rose)}
-.pl-card img{width:100%;aspect-ratio:1;object-fit:cover;display:block}
-.pl-card div{padding:10px 14px 12px}.pl-card b{display:block;font-size:16px}.pl-card small{color:var(--soft)}
-.pl-det{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;margin-top:22px;align-items:start}
-.pl-vis img{width:100%;border-radius:18px;border:1px solid var(--line);display:block;background:#faf7f1}
-.pl-tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px}
-.pl-tabs button{min-height:40px;background:var(--card);color:var(--ink);border-color:var(--line);font-size:14px}
-.pl-tabs button[aria-pressed=true]{background:var(--rose);border-color:var(--rose);color:#fff}
-.pl-side{display:grid;gap:12px}
-.pl-qa{list-style:none;padding:0;margin:0;display:grid;gap:6px}.pl-qa li{display:grid;grid-template-columns:22px 1fr;gap:6px;font-size:14px}
-.pl-qa small{display:block;color:var(--soft)}
-.pl-pal{display:flex;flex-wrap:wrap;gap:6px}.pl-pal span{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:3px 10px 3px 4px;font-size:13.5px;background:var(--card)}.pl-pal i{width:20px;height:20px;border-radius:50%;border:1px solid #0002}
-.pl-steps{margin:0;padding-left:22px;display:grid;gap:8px}.pl-steps li{font-size:14.5px}.pl-steps b{display:block}
-.pl-cat{width:100%;border-collapse:collapse;font-size:13.5px}.pl-cat td,.pl-cat th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:left;vertical-align:top}
-@media(max-width:860px){.pl-det{grid-template-columns:1fr}}
-</style>
-<section id="v-pilotos" class="view band hide"><div class="wrap">
-  <h2>Pilotos do novo motor artístico</h2>
-  <p class="muted" style="margin-top:-4px">Três projetos de teste feitos com o novo motor de pontos. <b>Estão em aprovação e não substituem a biblioteca.</b> As imagens bordadas são simulações digitais, não fotos de peças bordadas.</p>
-  <div class="pl-cards" id="plCards"></div>
-  <div id="plDet"></div>
-  <div class="af-sec"><h2>Biblioteca técnica de pontos</h2></div>
-  <p class="muted" style="margin-top:-6px">Cada ponto tem um desenho próprio na simulação, com parâmetros e regras de uso. O ponto do passo a passo é sempre o mesmo da simulação.</p>
-  <img src="riscos/pilotos/pontos.jpg" alt="Amostra simulada dos 9 pontos do catálogo" style="width:100%;max-width:640px;border-radius:18px;border:1px solid var(--line);display:block;margin:10px 0" loading="lazy">
-  <div style="overflow-x:auto"><table class="pl-cat" id="plCat"></table></div>
-</div></section>
 
 <section id="v-riscos" class="view band hide"><div class="wrap">
   <h2>Biblioteca de riscos</h2>
@@ -858,7 +828,7 @@ const SYSTEM=$('#prompt').textContent;
 let sample=null,tts=null,downloads=null,imgOK=false;
 
 /* ---------- routing ---------- */
-const VIEWS=['inicio','ateli','meadas','pilotos','aula','aulas','riscos','tutor','cores','risco','video','prompt'];
+const VIEWS=['inicio','ateli','meadas','aula','aulas','riscos','tutor','cores','risco','video','prompt'];
 function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'inicio';
   VIEWS.forEach(n=>$('#v-'+n).classList.toggle('hide',n!==v));
   
@@ -3098,8 +3068,8 @@ window.JP_REND = { renderizarRisco };
   const save=()=>{try{A().queueSave&&A().queueSave()}catch(e){}};
 
   /* ---------- navegação: lembra a última tela de cada área ---------- */
-  const AREA={inicio:'inicio',aula:'aprender',aulas:'aprender',tutor:'aprender',riscos:'explorar',pilotos:'explorar',risco:'criar',cores:'criar',ateli:'ateli',meadas:'ateli',video:'ateli',prompt:'ateli'};
-  const SUB={explorar:[['riscos','Biblioteca de riscos'],['pilotos','Pilotos novos (em aprovação)']],aprender:[['aula','Aula do risco'],['aulas','Vídeo-aulas'],['tutor','Flora, a tutora']],criar:[['risco','Criar meu risco'],['cores','Laboratório de cores']],
+  const AREA={inicio:'inicio',aula:'aprender',aulas:'aprender',tutor:'aprender',riscos:'explorar',risco:'criar',cores:'criar',ateli:'ateli',meadas:'ateli',video:'ateli',prompt:'ateli'};
+  const SUB={explorar:[['riscos','Biblioteca de riscos']],aprender:[['aula','Aula do risco'],['aulas','Vídeo-aulas'],['tutor','Flora, a tutora']],criar:[['risco','Criar meu risco'],['cores','Laboratório de cores']],
              ateli:[['ateli','Meu Ateliê'],['meadas','Minhas meadas'],['sep','Ferramentas da criadora'],['video','Editor de vídeo'],['prompt','Prompt da Flora']]};
   const lastIn=get('jp-area-last',{});
   function onRoute(){
@@ -3718,55 +3688,6 @@ Responda SOMENTE com JSON: {"nome":"até 3 palavras","porque":"1 ou 2 frases cur
 })();
 </script>
 
-<script>
-/* Pilotos do motor artístico: dados em riscos/pilotos/dados.json (golden dataset + catálogo de pontos + geometria para o Laboratório) */
-(()=>{
-  const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const A=()=>window.JP_APP||{}, toast=m=>(A().toast||(()=>{}))(m);
-  let D=null, cur=null, tab='simulacao', APR={}, REF=null, owner=false;
-  const QN={fidelidade:'Fidelidade risco ↔ simulação',cores:'Cores ↔ partes',pontos:'Pontos ↔ passo a passo',linhas_auxiliares:'Sem linhas auxiliares',sobreposicoes:'Sem sobreposições indevidas',composicao:'Composição (aproximação)',impressao_a4:'Impressão A4 e medidas reais',execucao_manual:'Viável à mão',celular:'Leve no celular'};
-  async function load(){if(D)return D;D=await (await fetch('riscos/pilotos/dados.json')).json();
-    try{if(window.claude&&claude.use){const [db,user]=await Promise.all([claude.use('db'),claude.use('user')]);if(user&&user.isOwner)owner=!!(await user.isOwner());
-      if(db&&user){const id=await user.id();if(id){REF=db.doc('data/users/'+id+'/pilotos');const sn=await REF.get();if(sn&&sn.exists)APR=sn.data().aprovacoes||{}}}}}catch(e){}
-    return D}
-  async function render(){await load();
-    $('#plCards').innerHTML=D.pilotos.map(p=>`<button type="button" class="pl-card" data-p="${p.id}" aria-pressed="${cur===p.id}"><img src="${esc(p.arquivos.simulacao)}" alt="Simulação de ${esc(p.titulo)}" loading="lazy"><div><b>${esc(p.titulo)}</b><small>${esc(p.nivel)} · ${esc(p.tempo)} · ${APR[p.id]?.status==='aprovado'?'✓ aprovado':APR[p.id]?.status==='ajustes'?'ajustes pedidos':'aguardando aprovação'}</small></div></button>`).join('');
-    $('#plCards').querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{cur=b.dataset.p;tab='simulacao';render();setTimeout(()=>$('#plDet').scrollIntoView({behavior:'smooth',block:'start'}),50)});
-    $('#plCat').innerHTML='<tr><th>Ponto</th><th>Tipo</th><th>Parâmetros</th><th>Regra de uso</th><th>E-book</th></tr>'+Object.values(D.catalogo).map(c=>`<tr><td><b>${esc(c.nome)}</b></td><td>${esc(c.grupo)}</td><td>${Object.entries(c.params).map(([k,v])=>esc(k.replace(/_/g,' ')+': '+v)).join('<br>')}</td><td>${esc(c.regra)}</td><td>${c.pagina_ebook?'p. '+c.pagina_ebook:'—'}</td></tr>`).join('');
-    const p=D.pilotos.find(x=>x.id===cur); if(!p){$('#plDet').innerHTML='<p class="af-empty" style="margin-top:16px">Toque num piloto para ver o risco, a simulação, o mapa de pontos e o passo a passo.</p>';return}
-    const T={simulacao:'Simulação',ilustracao:'Ilustração',mapa:'Mapa de pontos',comparacao:'Antes e depois'};
-    const q=p.testes, nOk=Object.values(q).filter(x=>x.ok).length, ap=APR[p.id];
-    const cores=[...new Map(p.elementos.map(e=>[e.cor,e])).values()];
-    $('#plDet').innerHTML=`<div class="pl-det"><div class="pl-vis">
-        <h3 style="margin:0 0 8px">${esc(p.titulo)}</h3>
-        <div class="pl-tabs" role="tablist">${Object.entries(T).map(([k,t])=>`<button type="button" data-t="${k}" aria-pressed="${tab===k}">${t}</button>`).join('')}</div>
-        <img src="${esc(p.arquivos[tab])}" alt="${esc(T[tab])} de ${esc(p.titulo)}">
-        <p class="muted" style="margin:6px 2px 0">${tab==='simulacao'?'Simulação digital, não é foto de peça bordada.':tab==='comparacao'?'Mesma composição desenhada pelo motor anterior e pelo novo'+(p.id!=='p3'?', ao lado do risco parecido que está hoje na biblioteca':'')+'.':tab==='mapa'?'Cada número indica a parte e o ponto usado.':'Ilustração plana com as cores da paleta.'}</p>
-      </div><div class="pl-side">
-        <div class="af-card"><p style="margin:0 0 8px">${esc(p.tema)}.</p><p class="muted" style="margin:0 0 10px">${esc(p.nivel)} · ${esc(p.tempo)} · tecido ${esc(p.tecido)} · bastidor de 15 ou 20 cm</p>
-          <div class="pl-pal">${cores.map(e=>`<span><i style="background:${esc(e.cor)}"></i>${esc(e.nome_cor)}</span>`).join('')}</div>
-          <div class="acts" style="margin-top:12px"><button type="button" id="plPdf">Baixar risco (PDF A4)</button><button type="button" class="ghost" id="plLab">Personalizar cores</button></div>
-          <p class="muted" style="margin:8px 0 0;font-size:13px">O PDF tem duas páginas: círculo de 14 cm (bastidor de 15) e de 19 cm (bastidor de 20). Imprima em escala 100%.</p></div>
-        <div class="af-card"><h3 style="margin:0 0 8px">Passo a passo</h3><ol class="pl-steps">${p.passos.map(s=>`<li><b>${esc(s.parte)}: ${esc(s.ponto)}</b><span class="muted">${esc(s.cor)} · ${s.fios} ${s.fios===1?'fio':'fios'}</span><br>${esc(s.texto)}</li>`).join('')}</ol></div>
-        <div class="af-card"><h3 style="margin:0 0 8px">Testes automáticos: ${nOk} de ${Object.keys(q).length}</h3><ul class="pl-qa">${Object.entries(q).map(([k,v])=>`<li><span aria-hidden="true">${v.ok?'✓':'✗'}</span><span><b>${esc(QN[k]||k)}</b>${v.ok?'':' <span style="color:#9a3b2e">(não passou)</span>'}<small>${esc(v.valor)}</small></span></li>`).join('')}</ul>
-          <p class="muted" style="margin:10px 0 0;font-size:13px">Beleza e naturalidade não se medem por teste: dependem da sua revisão.</p></div>
-        <div class="af-card"><h3 style="margin:0 0 6px">Limitações e custo</h3><ul style="margin:0;padding-left:18px">${p.limitacoes.map(l=>`<li style="font-size:14px">${esc(l)}</li>`).join('')}</ul>
-          <p class="muted" style="margin:8px 0 0;font-size:13px">Geração: ${p.custo.segundos_render} s de processamento local, US$ 0 em serviços de IA.</p></div>
-        ${owner?`<div class="af-card" style="border-color:var(--rose)"><h3 style="margin:0 0 6px">Sua aprovação</h3><p class="muted" style="margin:0 0 8px">${ap?`Último registro: ${ap.status==='aprovado'?'aprovado':'ajustes pedidos'} em ${new Date(ap.em).toLocaleDateString('pt-BR')}.`:'Ainda sem decisão.'}</p>
-          <label for="plNota" class="hide">Observações</label><textarea id="plNota" rows="3" style="width:100%" placeholder="Observações ou ajustes (opcional)">${esc(ap?.nota||'')}</textarea>
-          <div class="acts"><button type="button" id="plOk">Aprovar piloto</button><button type="button" class="ghost" id="plAdj">Pedir ajustes</button></div></div>`:''}
-      </div></div>`;
-    $('#plDet').querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{tab=b.dataset.t;render()});
-    $('#plPdf').onclick=async()=>{try{const r=await fetch(p.arquivos.risco);const b=await r.blob();const nome='risco-'+p.titulo.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-')+'.pdf';
-      if(A().downloads)await A().downloads.save({filename:nome,data:b});else{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=nome;a.click()}toast('PDF pronto: imprima em escala 100%.')}catch(e){toast('Não consegui baixar o PDF agora.')}};
-    $('#plLab').onclick=()=>{if(window.JP_LAB)JP_LAB.openLib(p.id)};
-    const decide=async st=>{APR[p.id]={status:st,nota:($('#plNota').value||'').slice(0,600),em:Date.now()};try{REF&&await REF.set({aprovacoes:APR,updatedAt:new Date().toISOString()})}catch(e){}toast(st==='aprovado'?'Piloto aprovado.':'Pedido de ajustes registrado.');render()};
-    if(owner){$('#plOk').onclick=()=>decide('aprovado');$('#plAdj').onclick=()=>decide('ajustes')}
-  }
-  window.JP_PILOTOS={load};
-  addEventListener('hashchange',()=>{if(location.hash==='#pilotos')render()});if(location.hash==='#pilotos')render();
-})();
-</script>
 
 </body>
 </html>

@@ -1,8 +1,8 @@
 // Confere um risco gerado contra as regras do prompt antes de salvar ou mostrar à cliente.
 // Uso: node validar.js risco.json   (sai com código 1 se houver erro)
 const fs = require("fs");
-const PONTOS = new Set(["cheio", "longo-e-curto", "espinha-de-peixe", "no-frances", "haste", "atras", "corrido", "margarida", "nenhum"]);
-const CONTORNO = new Set(["haste", "atras", "no-frances", "corrido", "margarida"]);
+const PONTOS = new Set(["cheio", "longo-e-curto", "espinha-de-peixe", "no-frances", "haste", "atras", "corrido", "margarida", "nenhum", "corrente"]);
+const CONTORNO = new Set(["haste", "atras", "no-frances", "corrido", "margarida", "corrente"]);
 
 function pontosDoCaminho(d) {
   const nums = (d.match(/-?\d*\.?\d+(?:e-?\d+)?/gi) || []).map(Number);

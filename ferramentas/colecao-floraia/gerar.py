@@ -12,10 +12,11 @@ COR = {
     'branco': '#F6F1E6', 'amarelo': '#F2C14E', 'dourado': '#D9A23A', 'mel': '#C9822E', 'castanho': '#7A4B2A',
     'verde-folha': '#6F9A52', 'verde-musgo': '#4F7A3E', 'verde-claro': '#93B872', 'rosa': '#D9707F',
     'rosa-claro': '#EBA3AE', 'lilas': '#9B7BC2', 'azul': '#7FA7CF', 'terracota': '#C96A4A', 'cinza': '#5B5B66',
+    'marrom': '#8A5A3B', 'caramelo': '#B9824F', 'laranja': '#E8945A', 'azul-mar': '#5FA8C6', 'areia': '#D8C3A0', 'creme': '#F3E6CF',
 }
 NOME_PONTO = {'atras': 'Ponto atrás', 'haste': 'Ponto haste', 'margarida': 'Pontinho pétala (margarida)',
               'no-frances': 'Nó francês', 'cheio': 'Ponto cheio', 'corrido': 'Ponto corrido',
-              'espinha-de-peixe': 'Ponto espinha de peixe', 'longo-e-curto': 'Ponto cheio longo e curto', 'nenhum': 'Sem preenchimento'}
+              'espinha-de-peixe': 'Ponto espinha de peixe', 'longo-e-curto': 'Ponto cheio longo e curto', 'nenhum': 'Sem preenchimento', 'corrente': 'Ponto corrente'}
 
 
 def n(v): return f'{v:.1f}'.replace('.0', '') if abs(v - round(v)) < 0.05 else f'{v:.1f}'
@@ -334,7 +335,85 @@ def ini10():
     return r
 
 
-RISCOS = [ini01, ini02, ini03, ini04, ini05, ini06, ini07, ini08, ini09, ini10]
+def ramo_miudos(r, pre, nome, base, topo, dobra, galhos, cor_m='amarelo'):
+    """Ramo de miúdos: haste curva, galhinhos curtos e bolinhas (nós franceses) nas pontas."""
+    p = (base, (base[0] + dobra[0], base[1] - (base[1] - topo[1]) * 0.35), (topo[0] + dobra[1], topo[1] + (base[1] - topo[1]) * 0.3), topo)
+    r.add(f'{pre}-haste', f'{nome}: haste', 'linha', curva(*p), 'verde-musgo', 'haste', 'haste')
+    k = 0
+    for t, lado, L in galhos:
+        q = bez(*p, t); a = bez_tan(*p, t) + lado * r.rng.uniform(35, 55); L *= r.j(0.1)
+        e = (q[0] + L * math.cos(math.radians(a)), q[1] + L * math.sin(math.radians(a)))
+        r.add(f'{pre}-galho-{k + 1}', f'{nome}: galhinho {k + 1}', 'linha', f'M{pt(q)} Q{pt(((q[0] + e[0]) / 2 - lado * 6, (q[1] + e[1]) / 2 - 4))} {pt(e)}', 'verde-musgo', 'haste', 'haste')
+        r.add(f'{pre}-miudo-{k + 1}', f'{nome}: miúdo {k + 1}', 'regiao', circulo(e, 17 * r.j(0.12)), cor_m, 'no-frances', 'atras'); k += 1
+    r.add(f'{pre}-miudo-topo', f'{nome}: miúdo da ponta', 'regiao', circulo(topo, 18), cor_m, 'no-frances', 'atras')
+    return p
+
+
+def ini11():
+    r = Risco('INI-11', 'Regador florido', 'Regador com coração e pesponto, duas flores, ramos de miúdos e folhas: pratica os seis pontos básicos.', 1111)
+    ramo_miudos(r, 'm1', 'Ramo de miúdos da esquerda', (455, 560), (245, 255), (-40, 30), [(0.35, -1, 70), (0.55, 1, 60), (0.7, -1, 66), (0.85, 1, 55)])
+    ramo_miudos(r, 'm2', 'Ramo de miúdos do meio', (500, 560), (520, 150), (-10, -20), [(0.45, -1, 62), (0.62, 1, 58), (0.8, -1, 52)])
+    ramo_miudos(r, 'm3', 'Ramo de miúdos da direita', (545, 560), (740, 250), (35, -30), [(0.35, 1, 68), (0.55, -1, 60), (0.72, 1, 62), (0.86, -1, 52)])
+    for i, (a, b) in enumerate([((478, 560), (418, 450)), ((522, 560), (606, 430))]):
+        r.add(f'haste-flor-{i + 1}', f'Haste da flor {i + 1}', 'linha', curva(a, (a[0], a[1] - 50), (b[0], b[1] + 50), b), 'verde-musgo', 'haste', 'haste')
+    r.folha_em('folha-1', 'Folha da esquerda', (462, 540), 205, 120, 40)
+    r.folha_em('folha-2', 'Folha da direita', (540, 535), -35, 125, 40)
+    r.folha_em('folha-3', 'Folha do meio', (505, 520), -75, 95, 32, nervura=False)
+    r.flor5('flor-1', 'Flor rosa', (418, 448), 82, cor='rosa', ponto='atras')
+    r.flor5('flor-2', 'Flor rosa-clara', (606, 428), 74, cor='rosa-claro', ponto='margarida')
+    # regador: alça, bico e crivo atrás do corpo
+    r.add('alca', 'Alça', 'regiao', 'M372 640 C250 600 230 800 330 815 L336 790 C268 778 280 640 368 668 Z', 'caramelo', 'nenhum', 'corrente')
+    r.add('bico', 'Bico', 'regiao', 'M650 700 L770 585 L788 603 L662 742 Z', 'caramelo', 'nenhum', 'corrente')
+    r.add('crivo', 'Crivo do bico', 'regiao', elipse((792, 572), 44, 30, -42), 'caramelo', 'nenhum', 'corrente')
+    for i, (x, y) in enumerate([(778, 562), (804, 556), (790, 586), (816, 580)]):
+        r.add(f'crivo-furo-{i + 1}', f'Crivo: furinho {i + 1}', 'regiao', circulo((x, y), 8), 'marrom', 'no-frances', 'no-frances')
+    r.add('corpo', 'Corpo do regador', 'regiao', 'M368 572 L632 572 L690 842 Q692 862 670 862 L330 862 Q308 862 310 842 Z', 'caramelo', 'nenhum', 'corrente')
+    r.add('borda', 'Borda da abertura', 'regiao', 'M352 548 Q352 536 366 536 L634 536 Q648 536 648 548 L648 566 Q648 580 634 580 L366 580 Q352 580 352 566 Z', 'caramelo', 'nenhum', 'corrente')
+    r.add('pesponto', 'Pesponto da base', 'linha', 'M326 812 Q500 826 674 812', 'rosa', 'atras', 'atras')
+    r.add('coracao', 'Coração', 'regiao', coracao((500, 700), 58), 'rosa', 'cheio', 'corrente')
+    r.ordem = ['Contorno do regador: corpo, borda, alça, bico e crivo (ponto corrente)', 'Pesponto da base (ponto atrás)',
+               'Hastes e galhinhos (ponto haste)', 'Folhas (contorno em atrás; preenchimento opcional)',
+               'Flores (pétalas em atrás ou pontinho margarida)', 'Miúdos, miolos e furinhos do crivo (nó francês)', 'Coração (corrente ou cheio)']
+    return r
+
+
+def ini12():
+    r = Risco('INI-12', 'Praia tropical', 'Coqueiro, prancha, hibisco, sol, ondas e gaivotas: um projeto leve para treinar contornos e preenchimentos.', 1212)
+    r.add('horizonte', 'Linha do mar', 'linha', 'M110 470 L890 470', 'azul-mar', 'atras', 'atras')
+    r.add('sol', 'Sol', 'regiao', 'M560 470 C560 420 600 385 645 385 C690 385 730 420 730 470 Z', 'amarelo', 'cheio', 'atras', risco='M560 470 C560 420 600 385 645 385 C690 385 730 420 730 470')
+    for i, a in enumerate([-160, -130, -100, -70, -40, -15]):
+        c = (645, 470); r0, r1 = 105, 150 + (12 if i % 2 else 0)
+        p0 = (c[0] + r0 * math.cos(math.radians(a)), c[1] + r0 * math.sin(math.radians(a))); p1 = (c[0] + r1 * math.cos(math.radians(a)), c[1] + r1 * math.sin(math.radians(a)))
+        r.add(f'raio-{i + 1}', f'Sol: raio {i + 1}', 'linha', f'M{pt(p0)} L{pt(p1)}', 'amarelo', 'atras', 'atras')
+    r.add('gaivota-1', 'Gaivota 1', 'linha', 'M640 235 Q662 212 684 236 Q706 212 728 235', 'cinza', 'haste', 'haste')
+    r.add('gaivota-2', 'Gaivota 2', 'linha', 'M738 300 Q754 284 770 302 Q786 284 802 300', 'cinza', 'haste', 'haste')
+    r.add('onda-1', 'Onda 1', 'linha', 'M520 545 C580 515 640 575 700 545 C760 515 820 560 868 540', 'azul-mar', 'haste', 'haste')
+    r.add('onda-2', 'Onda 2', 'linha', 'M560 620 C620 590 680 650 740 620 C790 596 830 625 850 615', 'azul-mar', 'haste', 'haste')
+    r.add('onda-crista', 'Crista da onda', 'regiao', 'M600 700 C640 640 720 625 780 655 C820 675 836 712 812 735 C796 700 760 690 735 705 C760 720 760 745 735 752 C700 760 650 745 600 700 Z', 'azul-mar', 'cheio', 'haste')
+    for i, (x, y) in enumerate([(640, 800), (680, 820), (720, 798), (760, 818), (700, 848), (745, 852), (790, 790)]):
+        r.add(f'areia-{i + 1}', f'Areia: pontinho {i + 1}', 'regiao', circulo((x, y), 7), 'areia', 'no-frances', 'no-frances')
+    # coqueiro
+    r.add('tronco', 'Tronco do coqueiro', 'regiao', 'M300 850 C320 700 360 520 392 350 L422 356 C400 520 362 700 342 852 Z', 'marrom', 'longo-e-curto', 'haste')
+    for i, t in enumerate([0.15, 0.3, 0.45, 0.6, 0.75]):
+        y = 840 - t * 480; x0 = 304 + t * 90; r.add(f'tronco-anel-{i + 1}', f'Tronco: anel {i + 1}', 'linha', f'M{pt((x0, y))} Q{pt((x0 + 18, y + 10))} {pt((x0 + 38, y + 2))}', 'marrom', 'atras', 'atras')
+    topo = (405, 345)
+    for i, (a, L) in enumerate([(-172, 200), (-140, 190), (-105, 150), (-62, 175), (-25, 200), (12, 165)]):
+        r.folha_em(f'palma-{i + 1}', f'Palma {i + 1}', topo, a, L, 34, cor='verde-folha')
+    r.add('prancha', 'Prancha', 'regiao', elipse((470, 650), 50, 185, 6), 'laranja', 'cheio', 'atras')
+    r.add('prancha-faixa', 'Prancha: faixa', 'linha', curva((488, 475), (476, 580), (466, 720), (452, 825)), 'creme', 'atras', 'atras')
+    r.folha_em('folha-hib-1', 'Folha do hibisco 1', (300, 790), 200, 120, 46)
+    r.folha_em('folha-hib-2', 'Folha do hibisco 2', (330, 820), 40, 110, 40)
+    r.flor5('hibisco', 'Hibisco', (318, 770), 92, cor='rosa', ponto='atras')
+    r.add('pistilo', 'Hibisco: pistilo', 'linha', curva((318, 770), (335, 740), (352, 712), (372, 690)), 'amarelo', 'haste', 'haste')
+    for i, (x, y) in enumerate([(372, 684), (386, 694), (364, 674)]):
+        r.add(f'pistilo-no-{i + 1}', f'Hibisco: nó do pistilo {i + 1}', 'regiao', circulo((x, y), 8), 'amarelo', 'no-frances', 'no-frances')
+    r.ordem = ['Contornos: linha do mar, sol, prancha e hibisco (ponto atrás)', 'Tronco, ondas e gaivotas (ponto haste)',
+               'Palmas e folhas (contorno; preenchimento opcional em cheio)', 'Pétalas do hibisco e prancha (cheio opcional)',
+               'Pistilo, areia e detalhes (nó francês)']
+    return r
+
+
+RISCOS = [ini01, ini02, ini03, ini04, ini05, ini06, ini07, ini08, ini09, ini10, ini11, ini12]
 
 if __name__ == '__main__':
     out = sys.argv[1]; os.makedirs(out, exist_ok=True); idx = []

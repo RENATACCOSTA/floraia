@@ -17,4 +17,4 @@ Conferência: `node ../gerador-riscos/validar.js PASTA/INI-01.json` e `python3 p
 No app, os riscos aparecem no topo da Biblioteca. A dona vê todos, com o selo "Em aprovação"; as alunas veem só
 os que têm `"aprovado": true` em `app/riscos/colecao/indice.json`.
 
-Feito: Iniciante. Na biblioteca: INI-01, 02, 03, 04, 07 e 08. Retirados a pedido (em `acervo/colecao-fora`): INI-05, 06, 09 e 10. Falta: Intermediário e Avançado.
+Feito: Iniciante. Na biblioteca: INI-01, 02, 03, 04, 07, 08, 11 (Regador florido) e 12 (Praia tropical). Retirados a pedido (em `acervo/colecao-fora`): INI-05, 06, 09 e 10. Falta: Intermediário e Avançado.

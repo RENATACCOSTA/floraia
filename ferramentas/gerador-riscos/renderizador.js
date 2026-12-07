@@ -3,8 +3,8 @@
 const SVG_NS = "http://www.w3.org/2000/svg";
 const MODOS = new Set(["risco", "cores", "preenchido", "contorno"]);
 const COR_HEX = /^#[a-fA-F0-9]{6}$/;
-const PONTOS = new Set(["cheio", "longo-e-curto", "espinha-de-peixe", "no-frances", "haste", "atras", "corrido", "margarida", "nenhum"]);
-const TRACO = { haste: [8, 1], atras: [5, 2], corrido: [6, 6] };  // margarida: alça contínua
+const PONTOS = new Set(["cheio", "longo-e-curto", "espinha-de-peixe", "no-frances", "haste", "atras", "corrido", "margarida", "nenhum", "corrente"]);
+const TRACO = { haste: [8, 1], atras: [5, 2], corrido: [6, 6], corrente: [9, 2] };  // margarida: alça contínua
 const FUNDO = { risco: "#FFFFFF", cores: "#FFFFFF", preenchido: "#EEE5D5", contorno: "#EEE5D5" };
 const AVISO = "Simulação digital, não é foto de peça bordada";
 let contador = 0;

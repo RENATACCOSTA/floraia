@@ -168,10 +168,17 @@ class Risco:
             if p['corNome'] not in [c['nome'] for c in paleta]: paleta.append({'nome': p['corNome'], 'hex': p['cor']})
         partes = {}
         for p in s.pecas:
-            base = p['nome'].split(':')[0]
-            k = (base, p['corNome'], p['contorno'], p['cheio'] if p['tipo'] == 'regiao' else '')
-            partes.setdefault(k, 0); partes[k] += 1
-        ficha = [{'parte': b, 'cor': c, 'contorno': NOME_PONTO[ct], 'preenchimentoOpcional': (NOME_PONTO[ch] if ch else '')} for (b, c, ct, ch) in partes]
+            nm = p['nome'].split(':')
+            base = nm[0].strip()
+            sub = re.sub(r'\s*\d+$', '', nm[1].strip()) if len(nm) > 1 else ''
+            if sub.startswith('pétala') and not sub.endswith('s'): sub = sub.replace('pétala', 'pétalas', 1)
+            parte = f'{base}: {sub}' if sub else base
+            k = (parte, p['contorno'])
+            e = partes.setdefault(k, {'cores': [], 'cheio': []})
+            if p['corNome'] not in e['cores']: e['cores'].append(p['corNome'])
+            if p['tipo'] == 'regiao' and p['cheio'] not in ('nenhum',) and p['cheio'] not in e['cheio']: e['cheio'].append(p['cheio'])
+        ficha = [{'parte': pa, 'cor': ', '.join(v['cores']), 'contorno': NOME_PONTO[ct],
+                  'preenchimentoOpcional': ' ou '.join(NOME_PONTO[c] for c in v['cheio'])} for (pa, ct), v in partes.items()]
         return {'codigo': s.codigo, 'titulo': s.titulo, 'nivel': 'Iniciante', 'viewBox': [0, 0, 1000, 1000], 'diametroCm': 15,
                 'areaUtil': {'raio': 480}, 'nota': s.nota, 'ficha': ficha, 'ordem': s.ordem, 'paleta': paleta,
                 'pecas': [{k: v for k, v in p.items() if k != 'corNome'} for p in s.pecas], **extra}

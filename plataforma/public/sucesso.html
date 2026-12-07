@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Compra recebida · Ateliê Flora</title><link rel="stylesheet" href="/plataforma/estilo.css"></head>
+<body><main class="wrap">
+  <p class="marca">Ateliê Flora<small>JARDIM DE PONTOS</small></p>
+  <div class="card">
+    <h1>Obrigada!</h1>
+    <p id="st">Estamos confirmando o seu pagamento…</p>
+    <p class="muted">Assim que confirmar, enviamos o link de acesso para o seu e-mail. Pix e boleto podem levar alguns minutos.</p>
+    <a class="btn" href="/entrar">Já recebi, quero entrar</a>
+  </div>
+</main>
+<script>
+  const sid = new URLSearchParams(location.search).get('sid'), st = document.getElementById('st'); let n = 0;
+  const TXT = { paga: 'Pagamento confirmado! O link de acesso foi enviado para o seu e-mail.', pendente: 'Pagamento em processamento…', falhou: 'O pagamento não foi aprovado. Nada foi liberado.', expirada: 'O pagamento expirou.' };
+  async function ver() {
+    if (!sid) { st.textContent = 'Compra recebida.'; return; }
+    try { const r = await fetch('/api/compra/status?sid=' + encodeURIComponent(sid)); if (r.ok) { const j = await r.json(); st.textContent = TXT[j.status] || 'Compra recebida.'; if (j.status === 'paga' || j.status === 'falhou') return; } } catch {}
+    if (++n < 40) setTimeout(ver, 3000);
+  }
+  ver();
+</script></body></html>

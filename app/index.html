@@ -653,6 +653,7 @@ input[type=range]{accent-color:var(--rose);padding:0;border:0;background:none;mi
 .nv{display:inline-block;font-size:11px;border-radius:6px;padding:1px 6px;margin-right:4px;font-weight:600}
 .nv1{background:#e5f0dc;color:#3f6a2c}.nv2{background:#f8ebcd;color:#7a5a12}.nv3{background:#f4dcdc;color:#8a2f33}
 #v-riscos .rchips{display:flex;gap:3px;margin-top:5px}#v-riscos .rchips i{flex:none;width:14px;height:14px;border-radius:50%;border:1px solid #0002;display:inline-block}
+#v-riscos .rcapa{margin:12px 0 0}#v-riscos .rcapa img{width:100%;max-height:300px;object-fit:cover;object-position:50% 0;display:block;border-radius:14px;border:1px solid #eadfce}#v-riscos .rcapa figcaption{font-size:12.5px;color:#7a6654;margin-top:6px}
 #v-riscos .rnovo{display:inline-block;margin-left:6px;padding:0 7px;border-radius:999px;background:#e7efe1;color:#4f6b3f;font-size:11px;font-weight:600}#rBox .rbaixa{background:#f6eef0;border-radius:10px;padding:8px 12px;margin-top:12px;font-size:13px;color:#6b4a52}
 #v-riscos .rnote{font-size:13px;color:#7a6654;background:#fbf6ee;border-radius:10px;padding:8px 12px}
 #rDet{position:fixed;inset:0;background:#2b1f1699;z-index:60;display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:24px 10px}
@@ -711,6 +712,7 @@ input[type=range]{accent-color:var(--rose);padding:0;border:0;background:none;mi
   <div class="rfil" id="rNiv"></div>
   <input id="rBusca" type="search" placeholder="Buscar pelo nome (ex.: rosa, guirlanda, gato)" style="width:100%;max-width:420px;padding:9px 12px;border:1px solid #d9cbb8;border-radius:10px;font:inherit">
   <p id="rCont" style="font-size:13px;color:#8a7563;margin:8px 0 0"></p>
+  <div id="rCapa"></div>
   <div class="rgrid" id="rGrid"></div>
 </div></section>
 <div id="rDet" class="hide" role="dialog" aria-modal="true" aria-label="Detalhe do risco"><div class="box" id="rBox"></div></div>
@@ -2802,7 +2804,7 @@ function RiscoExportFactory(Svg) {
   const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const CATS=['Todas','Coleção Botânica','Flores e folhagens','Natal','Bichinhos, frutas e mais','Mostruário de pontos','♥ Favoritos','🧵 Com minhas linhas'], NIVS=['Todos','Fácil','Intermediário','Avançado'];
   const HEX={'verde-folha':'#6f9a52'};
-  let LIB=[], cat='Todas', niv='Todos', q='', loaded=null;
+  let LIB=[], COL={}, cat='Todas', niv='Todos', q='', loaded=null;
   /* favoritos e histórico: neste aparelho e, quando há conta, também em data/users/{id}/biblioteca */
   const lsGet=(k)=>{try{return JSON.parse(localStorage.getItem(k)||'[]')}catch(e){return []}};
   let FAV=lsGet('jp-favs'), HIST=lsGet('jp-hist'), REF=null, svT=null;
@@ -2824,6 +2826,7 @@ function RiscoExportFactory(Svg) {
     pills($('#rCat'),CATS,()=>cat,v=>cat=v); pills($('#rNiv'),NIVS,()=>niv,v=>niv=v);
     const L=LIB.filter(r=>(cat==='Todas'||r.categoria===cat||(cat==='♥ Favoritos'&&isFav(r.id))||(cat==='🧵 Com minhas linhas'&&(r.n>0||r.colecao)&&window.JP_MEADAS&&JP_MEADAS.canStitch(r.cores)))&&(niv==='Todos'||r.nivel===niv)&&(!q||norm(r.titulo).includes(norm(q))));
     $('#rCont').textContent=L.length+(L.length===1?' risco':' riscos');
+    const cp=COL[cat];$('#rCapa').innerHTML=cp?`<figure class="rcapa"><img src="${esc(cp.capa)}" alt="${esc(cp.alt)}"><figcaption>${esc(cp.texto)}</figcaption></figure>`:'';
     $('#rGrid').innerHTML=L.map(r=>`<div class="rcw"><button type="button" class="rfav" data-id="${esc(r.id)}" aria-pressed="${isFav(r.id)}" aria-label="Favoritar ${esc(r.titulo)}">${isFav(r.id)?'♥':'♡'}</button><button type="button" class="rcard" data-id="${esc(r.id)}"><img src="${esc(r.arquivos.previa_preenchido||r.arquivos.previa)}" alt="Prévia simulada de ${esc(r.titulo)}" loading="lazy" decoding="async">
       <div><b>${r.n?esc(String(r.n).padStart(2,'0'))+' · ':''}${esc(r.titulo)}</b><small>${nv(r)}${esc(r.tempo)}${r.colecao?'<span class="rnovo">Novo</span>':''}${window.JP_MEADAS&&JP_MEADAS.count()&&(r.n>0||r.colecao)&&JP_MEADAS.canStitch(r.cores)?'<span class="rmd" title="Você tem linhas para este risco">✓ suas linhas</span>':''}</small>
       <span class="rchips">${r.cores.map(c=>`<i style="background:${esc(c.hex)}" title="${esc(c.nome)}"></i>`).join('')}</span></div></button></div>`).join('')||(cat==='♥ Favoritos'?'<p class="af-empty" style="grid-column:1/-1">Nenhum favorito ainda. Toque no coração ♡ de um risco para guardar aqui.</p>':cat==='🧵 Com minhas linhas'?'<p class="af-empty" style="grid-column:1/-1">Nenhum risco fecha com as linhas anotadas. <a href="#meadas">Abrir Minhas meadas</a></p>':'<p>Nenhum risco com esses filtros.</p>');
@@ -2881,7 +2884,7 @@ function RiscoExportFactory(Svg) {
   }
   $('#rBusca').addEventListener('input',e=>{q=e.target.value.trim();draw()});
   function load(){ if(loaded) return loaded;
-    loaded=(async()=>{try{const d=await (await fetch('riscos/biblioteca.json')).json(); LIB=d.riscos; draw(); return LIB}
+    loaded=(async()=>{try{const d=await (await fetch('riscos/biblioteca.json')).json(); LIB=d.riscos; COL=d.colecoes||{}; draw(); return LIB}
     catch(e){loaded=null;$('#rGrid').innerHTML='<p>Não consegui carregar a biblioteca. Recarregue a página.</p>';return []}})();
     return loaded}
   /* usado por Início e Meu Ateliê */

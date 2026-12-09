@@ -5,7 +5,7 @@ Scripts que recortaram as duas pranchas da "Biblioteca de Riscos · Coleção Bo
 - `detect.py`: acha o centro e o raio de cada um dos 30 círculos.
 - `crop.py`: recorta cada círculo (traço → `NN-r.webp`, colorida → `NN-p.webp`). Espera as pranchas em `/tmp/cb/in/linha.png` e `/tmp/cb/in/cor.png`.
 - `entries.py`: ficha de cada risco (nome, nível da prancha, tempo, elementos, pontos, cores, dica).
-- `build.py`: grava as fichas no `biblioteca.json`, com as imagens embutidas como data URI.
+- `build.py`: grava as fichas no `biblioteca.json`, com as imagens embutidas como data URI, e a capa da coleção (prancha em estilo de foto, 1000 px, em `/tmp/cb/capa1000.webp`).
 
 As imagens vão dentro do JSON porque o artefato do app está no limite de 512 arquivos (511 em uso).
 

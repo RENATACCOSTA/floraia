@@ -151,7 +151,7 @@
    "aula": "#aulas",
    "arquivos": {
     "pdf": "riscos/jardim-dos-pontos-A4.pdf",
-    "previa": "riscos/jardim-dos-pontos-p.jpg",
+    "previa": "riscos/jardim-dos-pontos-b.jpg",
     "simulacao": "riscos/jardim-dos-pontos-s.jpg",
     "risco": "riscos/jardim-dos-pontos.jpg",
     "cor": "riscos/jardim-dos-pontos-c.jpg"
@@ -1764,15 +1764,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-i01.pdf",
-    "previa": "riscos/botanica/cb-i01-p.webp",
+    "previa": "riscos/botanica/cb-i01-b.jpg",
     "simulacao": "riscos/botanica/cb-i01-s.jpg",
     "risco": "riscos/botanica/cb-i01-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-i01-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-i01-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-i01-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -1829,15 +1829,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-i02.pdf",
-    "previa": "riscos/botanica/cb-i02-p.webp",
+    "previa": "riscos/botanica/cb-i02-b.jpg",
     "simulacao": "riscos/botanica/cb-i02-s.jpg",
     "risco": "riscos/botanica/cb-i02-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-i02-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-i02-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-i02-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -1890,15 +1890,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-i03.pdf",
-    "previa": "riscos/botanica/cb-i03-p.webp",
+    "previa": "riscos/botanica/cb-i03-b.jpg",
     "simulacao": "riscos/botanica/cb-i03-s.jpg",
     "risco": "riscos/botanica/cb-i03-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-i03-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-i03-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-i03-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -1951,15 +1951,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-i04.pdf",
-    "previa": "riscos/botanica/cb-i04-p.webp",
+    "previa": "riscos/botanica/cb-i04-b.jpg",
     "simulacao": "riscos/botanica/cb-i04-s.jpg",
     "risco": "riscos/botanica/cb-i04-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-i04-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-i04-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-i04-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -2005,15 +2005,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-i05.pdf",
-    "previa": "riscos/botanica/cb-i05-p.webp",
+    "previa": "riscos/botanica/cb-i05-b.jpg",
     "simulacao": "riscos/botanica/cb-i05-s.jpg",
     "risco": "riscos/botanica/cb-i05-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-i05-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-i05-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-i05-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -2088,15 +2088,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-i06.pdf",
-    "previa": "riscos/botanica/cb-i06-p.webp",
+    "previa": "riscos/botanica/cb-i06-b.jpg",
     "simulacao": "riscos/botanica/cb-i06-s.jpg",
     "risco": "riscos/botanica/cb-i06-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-i06-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-i06-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-i06-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -2160,15 +2160,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-i07.pdf",
-    "previa": "riscos/botanica/cb-i07-p.webp",
+    "previa": "riscos/botanica/cb-i07-b.jpg",
     "simulacao": "riscos/botanica/cb-i07-s.jpg",
     "risco": "riscos/botanica/cb-i07-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-i07-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-i07-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-i07-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -2236,15 +2236,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-i08.pdf",
-    "previa": "riscos/botanica/cb-i08-p.webp",
+    "previa": "riscos/botanica/cb-i08-b.jpg",
     "simulacao": "riscos/botanica/cb-i08-s.jpg",
     "risco": "riscos/botanica/cb-i08-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-i08-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-i08-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-i08-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -2308,15 +2308,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-i09.pdf",
-    "previa": "riscos/botanica/cb-i09-p.webp",
+    "previa": "riscos/botanica/cb-i09-b.jpg",
     "simulacao": "riscos/botanica/cb-i09-s.jpg",
     "risco": "riscos/botanica/cb-i09-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-i09-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-i09-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-i09-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -2380,15 +2380,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-i10.pdf",
-    "previa": "riscos/botanica/cb-i10-p.webp",
+    "previa": "riscos/botanica/cb-i10-b.jpg",
     "simulacao": "riscos/botanica/cb-i10-s.jpg",
     "risco": "riscos/botanica/cb-i10-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-i10-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-i10-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-i10-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -2478,15 +2478,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-t01.pdf",
-    "previa": "riscos/botanica/cb-t01-p.webp",
+    "previa": "riscos/botanica/cb-t01-b.jpg",
     "simulacao": "riscos/botanica/cb-t01-s.jpg",
     "risco": "riscos/botanica/cb-t01-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-t01-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-t01-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-t01-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -2550,15 +2550,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-t02.pdf",
-    "previa": "riscos/botanica/cb-t02-p.webp",
+    "previa": "riscos/botanica/cb-t02-b.jpg",
     "simulacao": "riscos/botanica/cb-t02-s.jpg",
     "risco": "riscos/botanica/cb-t02-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-t02-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-t02-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-t02-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -2637,15 +2637,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-t03.pdf",
-    "previa": "riscos/botanica/cb-t03-p.webp",
+    "previa": "riscos/botanica/cb-t03-b.jpg",
     "simulacao": "riscos/botanica/cb-t03-s.jpg",
     "risco": "riscos/botanica/cb-t03-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-t03-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-t03-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-t03-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -2735,15 +2735,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-t04.pdf",
-    "previa": "riscos/botanica/cb-t04-p.webp",
+    "previa": "riscos/botanica/cb-t04-b.jpg",
     "simulacao": "riscos/botanica/cb-t04-s.jpg",
     "risco": "riscos/botanica/cb-t04-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-t04-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-t04-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-t04-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -2822,15 +2822,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-t05.pdf",
-    "previa": "riscos/botanica/cb-t05-p.webp",
+    "previa": "riscos/botanica/cb-t05-b.jpg",
     "simulacao": "riscos/botanica/cb-t05-s.jpg",
     "risco": "riscos/botanica/cb-t05-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-t05-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-t05-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-t05-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -2909,15 +2909,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-t06.pdf",
-    "previa": "riscos/botanica/cb-t06-p.webp",
+    "previa": "riscos/botanica/cb-t06-b.jpg",
     "simulacao": "riscos/botanica/cb-t06-s.jpg",
     "risco": "riscos/botanica/cb-t06-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-t06-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-t06-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-t06-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -2996,15 +2996,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-t07.pdf",
-    "previa": "riscos/botanica/cb-t07-p.webp",
+    "previa": "riscos/botanica/cb-t07-b.jpg",
     "simulacao": "riscos/botanica/cb-t07-s.jpg",
     "risco": "riscos/botanica/cb-t07-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-t07-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-t07-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-t07-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -3068,15 +3068,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-t08.pdf",
-    "previa": "riscos/botanica/cb-t08-p.webp",
+    "previa": "riscos/botanica/cb-t08-b.jpg",
     "simulacao": "riscos/botanica/cb-t08-s.jpg",
     "risco": "riscos/botanica/cb-t08-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-t08-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-t08-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-t08-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -3136,15 +3136,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-t09.pdf",
-    "previa": "riscos/botanica/cb-t09-p.webp",
+    "previa": "riscos/botanica/cb-t09-b.jpg",
     "simulacao": "riscos/botanica/cb-t09-s.jpg",
     "risco": "riscos/botanica/cb-t09-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-t09-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-t09-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-t09-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -3190,15 +3190,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-t10.pdf",
-    "previa": "riscos/botanica/cb-t10-p.webp",
+    "previa": "riscos/botanica/cb-t10-b.jpg",
     "simulacao": "riscos/botanica/cb-t10-s.jpg",
     "risco": "riscos/botanica/cb-t10-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-t10-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-t10-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-t10-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -3266,15 +3266,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-a01.pdf",
-    "previa": "riscos/botanica/cb-a01-p.webp",
+    "previa": "riscos/botanica/cb-a01-b.jpg",
     "simulacao": "riscos/botanica/cb-a01-s.jpg",
     "risco": "riscos/botanica/cb-a01-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-a01-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-a01-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-a01-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -3342,15 +3342,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-a02.pdf",
-    "previa": "riscos/botanica/cb-a02-p.webp",
+    "previa": "riscos/botanica/cb-a02-b.jpg",
     "simulacao": "riscos/botanica/cb-a02-s.jpg",
     "risco": "riscos/botanica/cb-a02-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-a02-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-a02-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-a02-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -3418,15 +3418,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-a03.pdf",
-    "previa": "riscos/botanica/cb-a03-p.webp",
+    "previa": "riscos/botanica/cb-a03-b.jpg",
     "simulacao": "riscos/botanica/cb-a03-s.jpg",
     "risco": "riscos/botanica/cb-a03-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-a03-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-a03-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-a03-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -3505,15 +3505,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-a04.pdf",
-    "previa": "riscos/botanica/cb-a04-p.webp",
+    "previa": "riscos/botanica/cb-a04-b.jpg",
     "simulacao": "riscos/botanica/cb-a04-s.jpg",
     "risco": "riscos/botanica/cb-a04-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-a04-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-a04-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-a04-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -3581,15 +3581,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-a05.pdf",
-    "previa": "riscos/botanica/cb-a05-p.webp",
+    "previa": "riscos/botanica/cb-a05-b.jpg",
     "simulacao": "riscos/botanica/cb-a05-s.jpg",
     "risco": "riscos/botanica/cb-a05-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-a05-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-a05-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-a05-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -3668,15 +3668,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-a06.pdf",
-    "previa": "riscos/botanica/cb-a06-p.webp",
+    "previa": "riscos/botanica/cb-a06-b.jpg",
     "simulacao": "riscos/botanica/cb-a06-s.jpg",
     "risco": "riscos/botanica/cb-a06-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-a06-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-a06-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-a06-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -3755,15 +3755,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-a07.pdf",
-    "previa": "riscos/botanica/cb-a07-p.webp",
+    "previa": "riscos/botanica/cb-a07-b.jpg",
     "simulacao": "riscos/botanica/cb-a07-s.jpg",
     "risco": "riscos/botanica/cb-a07-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-a07-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-a07-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-a07-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -3842,15 +3842,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-a08.pdf",
-    "previa": "riscos/botanica/cb-a08-p.webp",
+    "previa": "riscos/botanica/cb-a08-b.jpg",
     "simulacao": "riscos/botanica/cb-a08-s.jpg",
     "risco": "riscos/botanica/cb-a08-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-a08-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-a08-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-a08-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -3918,15 +3918,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-a09.pdf",
-    "previa": "riscos/botanica/cb-a09-p.webp",
+    "previa": "riscos/botanica/cb-a09-b.jpg",
     "simulacao": "riscos/botanica/cb-a09-s.jpg",
     "risco": "riscos/botanica/cb-a09-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-a09-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-a09-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-a09-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   },
@@ -4001,15 +4001,15 @@
    "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
    "arquivos": {
     "pdf": "riscos/botanica/cb-a10.pdf",
-    "previa": "riscos/botanica/cb-a10-p.webp",
+    "previa": "riscos/botanica/cb-a10-b.jpg",
     "simulacao": "riscos/botanica/cb-a10-s.jpg",
     "risco": "riscos/botanica/cb-a10-risco.png",
-    "cor_preenchido": "riscos/botanica/cb-a10-c.webp"
+    "cor_preenchido": "riscos/botanica/cb-a10-s.jpg",
+    "previa_prancha": "riscos/botanica/cb-a10-p.webp"
    },
    "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
    "rotulos": {
-    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
-    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "sim": "Referência colorida · ilustração plana, não é foto de peça bordada",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    }
   }
@@ -4029,5 +4029,5 @@
   }
  },
  "oculto_nota": "09/12/2026: a Renata pediu para retirar os riscos antigos. Os 12 riscos marcados \"oculto\" saem da biblioteca, mas continuam aqui (o mostruário jdp é usado pela trilha). Apague o campo para mostrar de novo. Em 09/12, mais tarde: o mostruário jdp volta a aparecer, a pedido da Renata; os 11 riscos do livro seguem guardados.",
- "formato_nota": "09/12/2026: formato único da biblioteca. Todo risco visível tem card em bastidor (previa), Como pode ficar (simulacao), Cores (cor_preenchido, quando difere da simulação), Risco (PNG em alta) e PDF A4 1:1 com régua de 5 cm. Coleção Botânica: risco vetorizado da prancha de traço, cores tiradas da prancha colorida, prévia pelo motor de pontos. Ateliê Flora: card em bastidor montado a partir da imagem de referência."
+ "formato_nota": "09/12/2026: formato único da biblioteca = o da Tulipa delicada (Ateliê Flora), escolhido pela Renata. Card: ilustração colorida dentro de um bastidor de madeira clara; Como pode ficar: referência colorida em ilustração plana; Risco: traço fino e uniforme, PNG em alta; PDF A4 1:1 com régua de 5 cm. Coleção Botânica: risco vetorizado da prancha de traço e cores tiradas da prancha colorida (a imagem bordada da prancha fica em previa_prancha). Jardim dos Pontos: card feito a partir do mapa de cores."
 }

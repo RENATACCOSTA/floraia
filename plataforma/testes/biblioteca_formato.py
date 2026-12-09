@@ -31,7 +31,7 @@ with sync_playwright() as p:
         for rid in ('cb-i06', 'cb-a03', 'af-tulipa'):
             pg.evaluate(f"document.querySelector('#rGrid .rcard[data-id=\"{rid}\"]').click()"); pg.wait_for_selector('#rBox .tabs button')
             abas = pg.eval_on_selector_all('#rBox .tabs button', 'e=>e.map(x=>x.textContent)')
-            if rid.startswith('cb'): ok(abas == ['Como pode ficar', 'Cores', 'Risco'], f'{rid}: abas {abas}')
+            if rid.startswith('cb'): ok(abas == ['Como pode ficar', 'Risco'], f'{rid}: abas {abas}')
             for i in range(len(abas)):
                 pg.locator('#rBox .tabs button').nth(i).click(); pg.wait_for_timeout(250)
                 pg.wait_for_function("()=>{const i=document.querySelector('#rImg');return i.complete}")

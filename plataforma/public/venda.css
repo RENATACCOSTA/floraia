@@ -1,0 +1,44 @@
+/* Página de venda pública (identidade do app: creme, verde botânico, rosa antigo, linho) */
+body{background:#F7F2E8}
+.v-top{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:1180px;margin:0 auto;padding:14px 20px}
+.v-top .marca{font-size:32px;text-decoration:none}.v-top .marca small{display:inline;margin-left:8px;font:600 13px "Nunito Sans",sans-serif}
+.v-top nav{display:flex;gap:6px}.v-top nav a{color:var(--ink);font-weight:700;text-decoration:none;min-height:44px;display:inline-flex;align-items:center;padding:0 12px;border-radius:999px}
+.v-top nav a:hover{background:var(--rose2)}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-weight:600}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0 0 12px}h2{font-size:clamp(26px,3.4vw,34px)}
+.v-band{padding:clamp(28px,5vw,64px) 20px}.v-alt{background:var(--card)}
+.v-wrap{max-width:1180px;margin:0 auto}
+.v-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(20px,4vw,48px);align-items:center}
+.v-sub{font-size:18px;color:var(--soft);max-width:30em}
+.v-hero .btn{margin-right:6px}.btn.ghost{background:transparent;color:var(--rose);border:1.5px solid var(--rose)}
+.v-fig{margin:0;position:relative;border-radius:28px;overflow:hidden;border:1px solid var(--line)}
+.v-fig img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover}
+.v-fig figcaption{position:absolute;left:12px;bottom:12px;right:12px;max-width:360px;background:#fffdf9ee;border-radius:12px;padding:8px 12px;font-size:13px;color:var(--soft)}
+.v-passos{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:p}
+.v-passos li{position:relative;padding-top:46px}.v-passos li::before{counter-increment:p;content:counter(p);position:absolute;top:0;left:0;width:36px;height:36px;border-radius:50%;border:2px dashed var(--rose);color:var(--rose);font:600 18px/32px Georgia,serif;text-align:center}
+.v-passos p{color:var(--soft);margin:6px 0 0}
+.v-feat{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+.v-feat>div{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden;padding-bottom:14px}
+.v-feat img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:#f4efe6;margin-bottom:10px}
+.v-feat b{display:block;font:600 19px Georgia,"Playfair Display",serif;padding:0 16px}.v-feat p{margin:4px 0 0;padding:0 16px;color:var(--soft);font-size:14.5px}
+.v-breve{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;margin-top:18px;border:1.5px dashed var(--rose);border-radius:22px;padding:18px 22px;background:#f8ecee}
+.v-breve b{font:600 20px Georgia,serif}.v-breve p{margin:4px 0 0;color:var(--soft)}.v-breve button{margin-top:0}
+.v-tag,.v-selo{display:inline-block;background:var(--rose);color:#fff;font-weight:700;font-size:12px;padding:2px 10px;border-radius:999px;vertical-align:middle}
+.v-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:22px}
+.v-card{position:relative;display:flex;flex-direction:column;gap:8px;background:#fffdf9;border:1.5px dashed var(--line);border-radius:24px;padding:22px 18px}
+.v-card.v-hi{border:2px solid var(--rose)}.v-selo{position:absolute;top:-12px;left:18px}
+.v-card h3{font-size:22px;margin:0}.v-pr{font:600 30px/1.1 Georgia,"Playfair Display",serif;margin:0}.v-pr small{display:block;font:400 14px/1.4 "Nunito Sans",sans-serif;color:var(--soft);margin-top:4px}
+.v-card ul{list-style:none;padding:0;margin:0 0 8px;display:grid;gap:7px;font-size:15px}.v-card li{padding-left:24px;position:relative}
+.v-card li::before{content:"";position:absolute;left:0;top:.62em;width:15px;border-top:2.5px dashed #879D79}.v-card li.no{color:var(--soft)}.v-card li.no::before{border-top-color:var(--line)}
+.v-card button{margin-top:auto}
+.v-gar{margin-top:18px}
+.v-faq{display:grid;gap:10px;max-width:820px}.v-faq details{background:#fffdf9;border:1px solid var(--line);border-radius:16px;padding:14px 18px}.v-faq summary{cursor:pointer;font-weight:700;min-height:28px}.v-faq p{color:var(--soft);margin:8px 0 0}
+.v-rod{text-align:center;color:var(--soft);font-size:14px;padding:28px 20px 40px;border-top:1px solid var(--line)}.v-rod a{color:var(--soft)}
+dialog{border:1px solid var(--line);border-radius:24px;padding:24px;max-width:460px;width:calc(100% - 32px);background:var(--card);color:var(--ink)}
+dialog::backdrop{background:#2b1f1699}dialog h3{margin:0 0 6px}
+dialog .ck{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:14px;color:var(--soft)}dialog .ck input{width:20px;min-height:20px;margin-top:2px;flex:none}
+dialog .acts{display:flex;flex-wrap:wrap;gap:8px}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #879D79;outline-offset:2px}
+@media(max-width:1000px){.v-cards{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:820px){.v-grid,.v-passos{grid-template-columns:1fr}.v-feat{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){.v-cards,.v-feat{grid-template-columns:1fr}.v-fig figcaption{position:static;max-width:none;border-radius:0}}

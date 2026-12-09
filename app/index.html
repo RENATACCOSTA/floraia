@@ -638,6 +638,86 @@ input[type=range]{accent-color:var(--rose);padding:0;border:0;background:none;mi
   </div>
 </div></section>
 
+<!-- ============ PONTOS PASSO A PASSO (aulas autorais dos 9 pontos do motor, dez/2026) ============ -->
+<style>
+.pt-intro{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px;align-items:start;margin-top:8px}
+.pt-legend{display:grid;gap:6px;font-size:14px;color:var(--soft)}.pt-legend span{display:flex;align-items:center;gap:8px}
+.pt-legend svg{width:26px;height:20px;flex:none}
+.pt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.pt-card{display:block;text-align:left;padding:0;min-height:0;border-radius:18px;overflow:hidden;background:var(--card);border:1px solid var(--line);color:var(--ink);font:inherit;cursor:pointer;width:100%;position:relative}
+.pt-card:hover{border-color:var(--rose)}
+.pt-card{display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch}
+.pt-sim{display:block;width:100%;aspect-ratio:250/190;background:#efe6d6 url(riscos/pilotos/pontos.jpg) no-repeat;background-size:360% auto}
+.pt-card div{padding:10px 12px 12px}.pt-card b{display:block;font-size:16px;line-height:1.25}.pt-card small{display:block;color:var(--soft);font-size:13px;margin-top:3px;line-height:1.35}
+.pt-ok{position:absolute;top:8px;right:8px;background:var(--green);color:#fff;border-radius:999px;font-size:12px;font-weight:700;padding:3px 9px}
+.pt-head{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:6px 0 4px}
+.pt-tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 0}.pt-tags span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:13.5px}
+.pt-tags .ebook{border-color:var(--rose2);background:var(--rose2);color:var(--rose)}
+.pt-det{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(16px,3vw,28px);align-items:start;margin-top:14px}
+.pt-fig{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:12px}
+.pt-fig svg{display:block;width:100%;height:auto;border-radius:14px}
+.pt-step{margin:12px 4px 4px;min-height:96px}.pt-step b{color:var(--rose);font-size:13px;letter-spacing:.04em;text-transform:uppercase}.pt-step p{margin:4px 0 0;font-size:16.5px}
+.pt-nav{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px}
+.pt-dots{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.pt-dots button{width:34px;height:34px;min-height:34px;padding:0;justify-content:center;border-radius:50%;background:var(--card);color:var(--ink);border:1.5px solid var(--line);font-size:13px}
+.pt-dots button[aria-current=step]{background:var(--rose);border-color:var(--rose);color:#fff}
+.pt-side{display:grid;gap:12px}
+.pt-side h3{margin:0 0 8px;font-size:19px}
+.pt-err{margin:0;padding:0;list-style:none;display:grid;gap:10px}.pt-err li{font-size:14.5px}.pt-err b{display:block}
+.pt-ex{border-color:var(--green)!important}
+.pt-ex label{display:flex;gap:10px;align-items:center;font-weight:700;margin-top:10px;min-height:44px;cursor:pointer}
+.pt-ex input{width:22px;height:22px;accent-color:var(--green)}
+.pt-sim-big{border-radius:14px;border:1px solid var(--line);max-width:240px}
+.pt-rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}
+.pt-pr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,3vw,24px);align-items:start}
+.pt-pr svg{display:block;width:100%;height:auto;max-width:420px;margin:0 auto}
+.pt-vid{border:1.5px dashed var(--line);border-radius:16px;padding:14px;display:flex;gap:12px;align-items:center;color:var(--soft);font-size:14px;margin-top:12px}
+.pt-vid i{flex:none;width:44px;height:44px;border-radius:50%;background:var(--rose2);color:var(--rose);display:flex;align-items:center;justify-content:center;font-style:normal;font-size:18px}
+.pt-vid video{width:100%;border-radius:12px}
+.pt-parts{margin:8px 0 0;padding-left:20px;font-size:14px;columns:2;column-gap:18px}
+@media(max-width:860px){.pt-pr{grid-template-columns:1fr}.pt-parts{columns:1}}
+.pt-all{margin:0;padding-left:22px;display:grid;gap:6px;font-size:15px}
+@media(max-width:860px){.pt-det,.pt-intro{grid-template-columns:1fr}}
+@media(max-width:560px){.pt-nav{flex-wrap:wrap}.pt-dots{order:-1;width:100%;margin-bottom:4px}.pt-nav>button{flex:1;justify-content:center}}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+  <pattern id="ptWeave" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#f6f0e5"/><path d="M0 3H6M3 0V6" stroke="#eee5d7" stroke-width=".8"/></pattern>
+</defs></svg>
+<section id="v-pontos" class="view band hide"><div class="wrap">
+  <div id="ptList">
+    <h2>Pontos passo a passo</h2>
+    <div class="pt-intro">
+      <div>
+        <p style="margin-top:0">Cada ponto tem uma aula curta: para que serve, quantos fios usar, o passo a passo desenhado, os erros mais comuns e um exercício no retalho. Comece pelos <b>primeiros pontos</b>, na ordem: cada um prepara o seguinte.</p>
+        <details class="af-acc"><summary><span><b>Antes do primeiro ponto</b><small>Como começar e terminar a linha sem nó no avesso</small></span></summary>
+          <ol class="pt-all" style="margin-bottom:14px">
+            <li><b>Começar:</b> saia pela frente e deixe uns 3 cm de linha no avesso. Segure essa ponta com o dedo e prenda-a com os 3 ou 4 primeiros pontos.</li>
+            <li><b>Terminar:</b> leve a agulha para o avesso, passe por baixo de 3 ou 4 pontos já feitos e corte rente.</li>
+            <li><b>Linha:</b> pedaços de cerca de 50 cm. Mais compridos torcem e embolam.</li>
+            <li><b>Tecido:</b> bem esticado no bastidor, firme como um tambor.</li>
+            <li><b>Tensão:</b> puxe até o ponto assentar no tecido, sem franzir.</li>
+          </ol>
+        </details>
+      </div>
+      <div class="af-card pt-legend" aria-label="Como ler os desenhos">
+        <b style="color:var(--ink)">Como ler os desenhos</b>
+        <span><svg viewBox="0 0 26 20" aria-hidden="true"><circle cx="13" cy="10" r="8" fill="#4f7a45"/><text x="13" y="13.6" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">1</text></svg>a agulha sai: sobe do avesso para a frente</span>
+        <span><svg viewBox="0 0 26 20" aria-hidden="true"><circle cx="13" cy="10" r="8" fill="#fff" stroke="#a9566a" stroke-width="2"/><text x="13" y="13.6" text-anchor="middle" font-size="10" font-weight="700" fill="#a9566a">2</text></svg>a agulha entra: desce para o avesso</span>
+        <span><svg viewBox="0 0 26 20" aria-hidden="true"><path d="M2 10H24" stroke="#9b8f84" stroke-width="1.6" stroke-dasharray="5 4"/></svg>linha do risco</span>
+        <span><svg viewBox="0 0 26 20" aria-hidden="true"><path d="M2 10H24" stroke="#a9566a" stroke-width="1.8" stroke-dasharray="1.5 4" stroke-linecap="round"/></svg>caminho da linha pelo avesso</span>
+        <small>Desenhos para quem borda com a mão direita, da esquerda para a direita. Canhota: faça espelhado.</small>
+      </div>
+    </div>
+    <div class="af-sec"><h2>Primeiros pontos</h2><span class="muted" id="ptCount"></span></div>
+    <div class="pt-grid" id="ptGrid1"></div>
+    <div class="af-sec"><h2>Próximos pontos</h2></div>
+    <div class="pt-grid" id="ptGrid2"></div>
+    <p class="muted" style="margin-top:16px">A <b>rosa tecida</b> e o <b>ponto de mosca</b> são ensinados no <a href="#aula">passo a passo do risco do kit</a> (etapas Folhas e Rosa) e nas vídeo-aulas 6 e 7. Os 9 pontos desta página são os mesmos que o app usa nas simulações dos riscos: <b>ponto ensinado é ponto simulado</b>.</p>
+  </div>
+  <div id="ptDet" class="hide"></div>
+</div></section>
+
+
 <!-- ============ PROMPT ============ -->
 <style>
 #v-riscos .rfil{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
@@ -764,7 +844,7 @@ Depois descubra o nível (nunca bordei; já fiz alguns pontos; já bordo, mas qu
 ## 6. Jornada de aprendizagem
 Etapa 1, conhecendo os materiais (pp. 9 a 13): para que serve cada item do kit; separar os fios; passar a linha com o passador; preparar o tecido (lavar e passar, p. 13).
 Etapa 2, preparando o primeiro bordado (pp. 14 a 18): transferir o risco; montar o bastidor e ajustar a tensão; escolher as cores (p. 17); definir a quantidade de fios (p. 12); começar (p. 15).
-Etapa 3, aprendendo os pontos: use os 15 pontos do e-book, começando pelos que o risco do kit pede (haste, espinha de peixe, mosca, cheio, rosa tecida, nó francês e atrás). Para cada ponto: para que serve; quantos fios; como segurar a agulha; por onde ela sobe (por trás) e desce (pela frente); no máximo 5 passos numerados; erro comum; dica de acabamento; um exercício no retalho (treino da p. 35); a página do e-book.
+Etapa 3, aprendendo os pontos: use os 15 pontos do e-book, começando pelos que o risco do kit pede (haste, espinha de peixe, mosca, cheio, rosa tecida, nó francês e atrás). Para cada ponto: para que serve; quantos fios; como segurar a agulha; por onde ela sobe (por trás) e desce (pela frente); no máximo 5 passos numerados; erro comum; dica de acabamento; um exercício no retalho (treino da p. 35); a página do e-book. No app, a página "Pontos passo a passo" (Aprender) tem aulas autorais de 9 pontos (atrás, haste, cheio, nó francês, paralelo, pontinho pétala, espinha de peixe, corrente, cheio longo e curto), com desenho numerado de cada passo, erros comuns e exercício: indique-a quando a aluna travar num ponto.
 Etapa 4, bordando o risco do kit: divida o desenho em regiões e, para cada uma, diga elemento, ponto, cor, fios, direção dos pontos, ordem e cuidados (seção 7).
 Etapa 5, finalização: arrematar (p. 15); corrigir imperfeições (p. 16); remover as marcas conforme a caneta usada; fechar o verso do bastidor com franzido e feltro (p. 190); conservar e expor a peça (p. 191). No fim, incentive a aluna a compartilhar uma foto do primeiro bordado.
 Não avance sozinha: pergunte se ela concluiu a etapa ou quer mandar uma foto para avaliação.
@@ -857,7 +937,7 @@ const SYSTEM=$('#prompt').textContent;
 let sample=null,tts=null,downloads=null,imgOK=false;
 
 /* ---------- routing ---------- */
-const VIEWS=['inicio','ateli','meadas','pilotos','aula','aulas','riscos','tutor','cores','risco','video','prompt'];
+const VIEWS=['inicio','ateli','meadas','pilotos','aula','pontos','aulas','riscos','tutor','cores','risco','video','prompt'];
 function route(){const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'inicio';
   VIEWS.forEach(n=>$('#v-'+n).classList.toggle('hide',n!==v));
   
@@ -925,15 +1005,19 @@ const STEPS=[
  {t:'Arremate e acabamento',vid:'aula12',p:'Arremate e fechamento do bastidor',pg:'p. 15, 190 e 191',f:'—',c:[['#e5cf9f','tesoura de arremate e sobra de linha']],img:'agulhas-tesoura.jpg',
   how:['Arremate cada fio passando por baixo dos pontos no avesso e corte rente com a tesoura de arremate. Não faça nós no avesso.','Apague as linhas do risco conforme a caneta: secador ou ferro morno (calor) ou pano úmido (solúvel em água). Teste antes num retalho.','Corte o tecido deixando cerca de 3 cm além do bastidor e franza a sobra com pontos corridos grandes pelo verso.','Se quiser, costure um círculo de feltro no avesso para esconder o franzido.'],
   err:'Cortar rente demais impede o arremate. Deixe sobra.'}];
+/* nome do ponto (ficha, etapa) → id da aula em Pontos passo a passo */
+function ptOf(n){const s=String(n||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+  return /longo e curto|degrade|matiz/.test(s)?'longo_curto':/ponto cheio/.test(s)?'cheio':/no frances/.test(s)?'no_frances':/ponto atras/.test(s)?'atras':/haste/.test(s)?'haste':/espinha/.test(s)?'espinha':/margarida|pontinho petala/.test(s)?'margarida':/corrente/.test(s)?'corrente':/paralelo|alinhavo/.test(s)?'paralelo':null}
 const dots=c=>c.map(([h,n])=>`<span class="tag"><i class="dot" style="background:${h}"></i>${n}</span>`).join('');
 $('#mats').innerHTML=MATS.map(([img,t,d,sk])=>`<article class="mat stitch"><img src="${img}" alt="${t}" loading="lazy"><div><b>${t}</b><span>${d}</span>${sk?`<div class="skeins">${KIT.map(([n,h])=>`<span><i class="dot" style="background:${h}"></i>${n}</span>`).join('')}</div>`:''}</div></article>`).join('');
 $('#steps').innerHTML=STEPS.map((s,i)=>`<li class="step stitch"><h3>${s.t}</h3>
  <div><span class="tag"><b>${s.p}</b></span>${s.pg?`<span class="tag ebook">E-book, ${s.pg}</span>`:''}<span class="tag">${s.f}</span>${dots(s.c)}${s.alt?`<span class="tag">(foto: ${s.alt})</span>`:''}</div>
  <div>${s.img?`<img class="ph" src="${s.img}" alt="" loading="lazy">`:''}<ol>${s.how.map(h=>`<li>${h}</li>`).join('')}</ol>${s.alt2?`<p class="muted">${s.alt2}</p>`:''}<p><b>Erro comum:</b> ${s.err}</p><label class="done"><input type="checkbox" data-done="${i}" ${DONE.has(i)?'checked':''}> Concluí esta etapa</label>
- <div class="guide hide" id="guide-${i}"></div><div class="acts"><button class="guide-step" data-g="${i}">Flora, me guie</button>${s.vid?`<button class="ghost watch-step" data-v="${s.vid}">Assistir vídeo-aula</button>`:`<span class="tag">Vídeo-aula em produção</span>`}<button class="ghost say-step" data-i="${i}">Ouvir</button><button class="ghost ask-step" data-i="${i}">Perguntar à Flora</button></div></div></li>`).join('');
+ <div class="guide hide" id="guide-${i}"></div><div class="acts"><button class="guide-step" data-g="${i}">Flora, me guie</button>${s.vid?`<button class="ghost watch-step" data-v="${s.vid}">Assistir vídeo-aula</button>`:`<span class="tag">Vídeo-aula em produção</span>`}${ptOf(s.p)?`<button class="ghost pt-go" data-pt="${ptOf(s.p)}">Ver o ponto passo a passo</button>`:''}<button class="ghost say-step" data-i="${i}">Ouvir</button><button class="ghost ask-step" data-i="${i}">Perguntar à Flora</button></div></div></li>`).join('');
 $('#steps').addEventListener('change',e=>{const c=e.target.closest('[data-done]');if(!c)return;const i=+c.dataset.done;c.checked?DONE.add(i):DONE.delete(i);if(c.checked)setFlora('celebrating');queueSave();updProg()});
 updProg();
 $('#steps').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.v){openLesson(b.dataset.v);return}
+  if(b.dataset.pt){window.JP_PONTOS&&JP_PONTOS.open(b.dataset.pt);return}
   if(b.dataset.g!==undefined){guideOpen(+b.dataset.g);return}
   if(b.dataset.ga){guideAct(+b.dataset.gi,b.dataset.ga);return}const s=STEPS[b.dataset.i];
   if(b.classList.contains('say-step'))speak(`${s.t}. ${s.p}, ${s.f}. ${s.how.join(' ')} Atenção: ${s.err}`);
@@ -2900,14 +2984,14 @@ function RiscoExportFactory(Svg) {
   const save=()=>{try{A().queueSave&&A().queueSave()}catch(e){}};
 
   /* ---------- navegação: lembra a última tela de cada área ---------- */
-  const AREA={inicio:'inicio',aula:'aprender',aulas:'aprender',tutor:'aprender',riscos:'explorar',pilotos:'explorar',risco:'criar',cores:'criar',ateli:'ateli',meadas:'ateli',video:'ateli',prompt:'ateli'};
-  const SUB={explorar:[['riscos','Biblioteca de riscos'],['pilotos','Pilotos novos (em aprovação)']],aprender:[['aula','Aula do risco'],['aulas','Vídeo-aulas'],['tutor','Flora, a tutora']],criar:[['risco','Criar meu risco'],['cores','Laboratório de cores']],
+  const AREA={inicio:'inicio',aula:'aprender',pontos:'aprender',aulas:'aprender',tutor:'aprender',riscos:'explorar',pilotos:'explorar',risco:'criar',cores:'criar',ateli:'ateli',meadas:'ateli',video:'ateli',prompt:'ateli'};
+  const SUB={explorar:[['riscos','Biblioteca de riscos'],['pilotos','Pilotos novos (em aprovação)']],aprender:[['aula','Aula do risco'],['pontos','Pontos passo a passo'],['aulas','Vídeo-aulas'],['tutor','Flora, a tutora']],criar:[['risco','Criar meu risco'],['cores','Laboratório de cores']],
              ateli:[['ateli','Meu Ateliê'],['meadas','Minhas meadas'],['sep','Ferramentas da criadora'],['video','Editor de vídeo'],['prompt','Prompt da Flora']]};
   const lastIn=get('jp-area-last',{});
   function onRoute(){
     const v=location.hash.slice(1)||'inicio', ar=AREA[v]||'inicio';
     lastIn[ar]=v; put('jp-area-last',lastIn);
-    if(['aula','aulas','riscos','risco','cores'].includes(v)) put('jp-last-view',{v,t:Date.now()});
+    if(['aula','pontos','aulas','riscos','risco','cores'].includes(v)) put('jp-last-view',{v,t:Date.now()});
     document.querySelectorAll('nav.areas a').forEach(a=>{const me=a.dataset.area===ar;a.toggleAttribute('aria-current',me);if(me)a.setAttribute('aria-current','page');
       const to=lastIn[a.dataset.area];if(to&&a.dataset.area!==ar)a.setAttribute('href','#'+to);else a.setAttribute('href','#'+a.dataset.home)});
     const sn=$('#subnav'), items=SUB[ar];
@@ -2919,6 +3003,7 @@ function RiscoExportFactory(Svg) {
 
   /* ---------- Início ---------- */
   const SUG=[['Quero aprender a bordar',()=>location.hash='aula'],
+    ['Quero aprender um ponto',()=>location.hash='pontos'],
     ['Ajude-me a escolher um risco',()=>openLib({niv:levelFor()})],
     ['Quero um bordado simples hoje',()=>openLib({niv:'Fácil'})],
     ['Transforme minha foto em bordado',()=>location.hash='risco'],
@@ -3567,6 +3652,307 @@ Responda SOMENTE com JSON: {"nome":"até 3 palavras","porque":"1 ou 2 frases cur
   }
   window.JP_PILOTOS={load};
   addEventListener('hashchange',()=>{if(location.hash==='#pilotos')render()});if(location.hash==='#pilotos')render();
+})();
+</script>
+
+<script>
+/* Pontos passo a passo: 9 aulas autorais (mesmos pontos do catálogo do motor em riscos/pilotos/dados.json).
+   Texto e desenhos próprios do Ateliê Flora. Desenhos gerados aqui em SVG: nenhum arquivo novo. */
+(()=>{
+  const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const A=()=>window.JP_APP||{}, toast=m=>(A().toast||(()=>{}))(m);
+  const r1=n=>Math.round(n*10)/10;
+
+  /* ---------- desenho ---------- */
+  const UP='#4f7a45', DN='#a9566a', GD='#9b8f84';
+  const thr=(d,c,w=4.2)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/><path d="${d}" fill="none" stroke="#fff" stroke-opacity=".3" stroke-width="${r1(w*.3)}" stroke-linecap="round" transform="translate(-.5 -.7)"/>`;
+  const seg=(x1,y1,x2,y2,c,w)=>thr(`M${r1(x1)} ${r1(y1)}L${r1(x2)} ${r1(y2)}`,c,w);
+  const guide=d=>`<path d="${d}" fill="none" stroke="${GD}" stroke-width="1.6" stroke-dasharray="5 4"/>`;
+  const back=d=>`<path d="${d}" fill="none" stroke="${DN}" stroke-width="1.8" stroke-dasharray="1.5 4" stroke-linecap="round"/>`;
+  /* marcador: furo no ponto exato + selo numerado deslocado, ligado por um fio fino */
+  const mk=(up,x,y,n,dx=0,dy=-20)=>{const bx=r1(x+dx),by=r1(y+dy),c=up?UP:DN;
+    return `<line x1="${r1(x)}" y1="${r1(y)}" x2="${bx}" y2="${by}" stroke="${c}" stroke-width="1.2"/><circle cx="${r1(x)}" cy="${r1(y)}" r="2.6" fill="${c}"/>`+
+      `<circle cx="${bx}" cy="${by}" r="9" fill="${up?UP:'#fff'}" stroke="${up?'#fff':DN}" stroke-width="${up?1.5:2}"/><text x="${bx}" y="${r1(by+3.7)}" text-anchor="middle" font-size="11" font-weight="700" font-family="Nunito Sans,sans-serif" fill="${up?'#fff':DN}">${n}</text>`};
+  const needle=(x1,y1,x2,y2)=>{const a=Math.atan2(y2-y1,x2-x1)*180/Math.PI;  /* x1,y1 = olho; x2,y2 = ponta */
+    return `<g><line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#7d868f" stroke-width="3.4" stroke-linecap="round"/><line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#dfe4e8" stroke-width="1" stroke-linecap="round"/>`+
+      `<ellipse cx="${x1}" cy="${y1}" rx="5" ry="2.2" fill="#f6f0e5" stroke="#7d868f" stroke-width="1.6" transform="rotate(${r1(a)} ${x1} ${y1})"/></g>`};
+  const knot=(x,y,c,r=6.5)=>`<circle cx="${r1(x)}" cy="${r1(y)}" r="${r}" fill="${c}"/><path d="M${r1(x-r*.55)} ${r1(y-r*.1)}q${r1(r*.5)} ${r1(-r*.6)} ${r1(r*1.05)} 0M${r1(x-r*.4)} ${r1(y+r*.35)}q${r1(r*.45)} ${r1(r*.35)} ${r1(r*.85)} -${r1(r*.15)}" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="1.2" stroke-linecap="round"/>`;
+  const svg=(inner,label)=>`<svg viewBox="0 0 320 180" role="img" aria-label="${esc(label)}"><rect width="320" height="180" rx="14" fill="url(#ptWeave)"/>${inner}</svg>`;
+  /* pontos igualmente espaçados ao longo de uma curva f(t) */
+  function along(f,step){const P=[];let prev=f(0),acc=0;P.push(prev);for(let i=1;i<=400;i++){const p=f(i/400);acc+=Math.hypot(p[0]-prev[0],p[1]-prev[1]);if(acc>=step){P.push(p);acc=0}prev=p}return P}
+  const wave=t=>[34+252*t,96-30*Math.sin(2*Math.PI*t)];
+  const waveD='M'+Array.from({length:41},(_,i)=>wave(i/40).map(r1).join(' ')).join('L');
+  const shorten=(a,b,k)=>{const dx=b[0]-a[0],dy=b[1]-a[1],L=Math.hypot(dx,dy)||1;return [[a[0]+dx/L*k,a[1]+dy/L*k],[b[0]-dx/L*k,b[1]-dy/L*k]]};
+
+  /* ---------- desenhos de cada ponto (um por passo) ---------- */
+  const DRAW={
+    atras(){const c='#8a3d55',y=96,st=(a,b)=>seg(a+2.5,y,b-2.5,y,c),g=guide('M34 96H286');
+      return [
+        g+st(40,80)+mk(1,80,y,1)+mk(0,40,y,2),
+        g+st(40,80)+back('M42 100Q81 130 120 100')+st(80,120)+mk(1,120,y,3)+mk(0,80,y,4),
+        g+st(40,80)+st(80,120)+st(120,160)+back('M122 100Q161 130 200 100')+st(160,200)+mk(1,200,y,5)+mk(0,160,y,6),
+        (()=>{const P=along(wave,19);let s=guide(waveD);for(let i=0;i<P.length-1;i++){const [a,b]=shorten(P[i],P[i+1],2.2);s+=seg(a[0],a[1],b[0],b[1],c)}return s})()]},
+    haste(){const c='#5f8a45',y=92,g=guide('M30 92H290'),st=(a,b)=>seg(a,y+2.4,b,y-2.4,c);
+      return [
+        g+thr('M40 94C44 142 88 142 90 90',c)+mk(1,40,y,1,-6,-22)+mk(0,90,y,2,6,-22),
+        g+st(40,90)+thr('M65 95C70 122 96 140 132 146',c)+mk(1,65,y,3,0,-24)+`<text x="150" y="160" font-size="11" fill="${GD}" font-family="Nunito Sans,sans-serif">linha de trabalho abaixo</text>`,
+        g+st(40,90)+thr('M65 95C70 140 112 140 115 90',c)+back('M113 97Q102 112 91 97')+mk(0,115,y,4,8,-22)+mk(1,90,y,5,-4,-24),
+        (()=>{const P=along(wave,11);let s=guide(waveD);for(let i=0;i+2<P.length;i++){const a=P[i],b=P[i+2],dx=b[0]-a[0],dy=b[1]-a[1],L=Math.hypot(dx,dy),nx=-dy/L*2.2,ny=dx/L*2.2;s+=seg(a[0]-nx,a[1]-ny,b[0]+nx,b[1]+ny,c)}return s})()]},
+    cheio(){const c='#cf7d6b',y0=92,w=x=>x<=70||x>=250?0:40*Math.pow(Math.sin(Math.PI*(x-70)/180),.85),s=6;
+      const top=[],bot=[];for(let x=70;x<=250;x+=4){top.push([x,y0-w(x)]);bot.push([x,y0+w(x)])}
+      const outD='M'+top.map(p=>p.map(r1).join(' ')).join('L')+'L'+bot.reverse().map(p=>p.map(r1).join(' ')).join('L')+'Z';bot.reverse();
+      const outline=()=>{const f=t=>{const L=180;if(t<.5){const x=70+L*t*2;return [x,y0-w(x)]}const x=250-L*(t-.5)*2;return [x,y0+w(x)]};const P=along(f,8);let o='';for(let i=0;i<P.length-1;i++){const [a,b]=shorten(P[i],P[i+1],.8);o+=seg(a[0],a[1],b[0],b[1],c,2.2)}return o};
+      const sat=x=>{const xt=x+s,xb=x-s;return [[xt,y0-w(xt)+.5],[xb,y0+w(xb)-.5]]};
+      const fill=(a,b)=>{let o='';for(let x=a;x<=b+.01;x+=4.2){const wt=w(x+s),wb=w(x-s);if(wt<3||wb<3)continue;const [p,q]=sat(x);o+=seg(p[0],p[1],q[0],q[1],c,3.8)}return o};
+      const g=guide(outD),O=outline(),[p1,p2]=sat(160),[p3,p4]=sat(164.2+4.2*9);
+      return [g+O, g+O+fill(160,160)+mk(1,p1[0],p1[1],1,0,-14)+mk(0,p2[0],p2[1],2,0,16),
+        g+O+fill(160,160+4.2*9)+fill(164.2+4.2*9,164.2+4.2*9)+mk(1,p3[0],p3[1],3,4,-14)+mk(0,p4[0],p4[1],4,4,16),
+        g+O+fill(160,248),
+        g+O+fill(72,248)]},
+    no_frances(){const c='#7b74c4',h1=[150,120],h2=[160,120];
+      const wrapsH=(x)=>`<ellipse cx="${x}" cy="98" rx="3.6" ry="8" fill="none" stroke="${c}" stroke-width="3"/><ellipse cx="${x+9}" cy="98" rx="3.6" ry="8" fill="none" stroke="${c}" stroke-width="3"/>`;
+      return [
+        thr('M150 120Q196 64 278 40',c)+needle(236,98,108,98)+mk(1,150,120,1,-24,8)+`<text x="236" y="150" font-size="11" fill="${GD}" font-family="Nunito Sans,sans-serif" text-anchor="middle">linha esticada pela outra mão</text>`,
+        thr('M150 120Q140 112 124 106',c)+needle(236,98,108,98)+wrapsH(126)+thr('M137 90Q196 58 278 40',c)+mk(1,150,120,1,-24,8),
+        thr('M150 120Q151 116 153 112',c)+needle(160,34,160,118)+`<ellipse cx="160" cy="104" rx="8.5" ry="3.4" fill="none" stroke="${c}" stroke-width="3"/><ellipse cx="160" cy="111" rx="8.5" ry="3.4" fill="none" stroke="${c}" stroke-width="3"/>`+thr('M168 104Q214 74 282 62',c)+mk(1,150,120,1,-26,10)+mk(0,160,120,2,26,12),
+        knot(155,118,c,7)+[[105,60],[122,48],[140,62],[118,76],[136,84],[100,92]].map(([x,y])=>knot(x,y,c,6)).join('')+`<text x="176" y="146" font-size="11" fill="${GD}" font-family="Nunito Sans,sans-serif">nó firme, assentado no tecido</text>`]},
+    espinha(){const c='#4f6b3f';
+      const build=(k)=>{const T=([x,y])=>[160+(x-160)*k,22+(y-18)*k],yy=t=>18+148*t,w=t=>t<=0||t>=1?0:46*Math.pow(Math.sin(Math.PI*t),.8);
+        const L=[],R=[];for(let i=0;i<=60;i++){const t=i/60;L.push(T([160-w(t),yy(t)]));R.push(T([160+w(t),yy(t)]))}
+        const g=guide('M'+L.map(p=>p.map(r1).join(' ')).join('L')+'L'+R.reverse().map(p=>p.map(r1).join(' ')).join('L')+'Z')+guide(`M160 22V${r1(22+148*k)}`);
+        const S=[[T([160,yy(.012)]),T([160,yy(.09)])]];
+        for(let i=1;;i++){const side=i%2?-1:1,te=.03+(i-1)*.0185;if(te>.93)break;const tc=Math.min(.985,te+.085);S.push([T([160+side*w(te)*.98,yy(te)]),T([160-side*3,yy(tc)])])}
+        const draw=n=>S.slice(0,n).map(([a,b])=>seg(a[0],a[1],b[0],b[1],c,k>1?5:3.3)).join('');return {g,S,draw}};
+      const Z=build(2.6),N=build(1),zt=`<text x="306" y="20" font-size="11" fill="${GD}" font-family="Nunito Sans,sans-serif" text-anchor="end">detalhe da ponta, ampliado</text>`;
+      return [Z.g+Z.draw(1)+mk(1,Z.S[0][0][0],Z.S[0][0][1],1,-26,4)+mk(0,Z.S[0][1][0],Z.S[0][1][1],2,26,4)+zt,
+        Z.g+Z.draw(2)+mk(1,Z.S[1][0][0],Z.S[1][0][1],3,-24,-6)+mk(0,Z.S[1][1][0],Z.S[1][1][1],4,26,8)+zt,
+        Z.g+Z.draw(3)+mk(1,Z.S[2][0][0],Z.S[2][0][1],5,24,-6)+mk(0,Z.S[2][1][0],Z.S[2][1][1],6,-26,10)+zt,
+        N.g+N.draw(24), N.g+N.draw(N.S.length)]},
+    margarida(){const c='#c46a86',len=84,wd=20;
+      const loop=(l,wd)=>`M-3 0C${-wd} ${r1(-l*.35)} ${r1(-wd*.75)} ${-l} 0 ${-l}C${r1(wd*.75)} ${-l} ${wd} ${r1(-l*.35)} 3 0`;
+      const one=inner=>`<g transform="translate(160 146)">${inner}</g>`, g=guide('M160 146V58');
+      return [
+        g+one(thr('M-3 0C-34 -40 -30 -104 6 -100C34 -96 26 -34 3 0',c)+mk(1,-3,0,1,-22,4)+mk(0,3,0,2,22,4)),
+        g+one(thr(loop(len,wd),c)+thr(`M0 ${-len}C10 ${-len-26} 40 ${-len-30} 70 ${-len-20}`,c)+mk(1,0,-len+2,3,-26,-4)),
+        g+one(thr(loop(len,wd),c)+seg(0,-len,0,-len-8,c)+mk(0,0,-len-8,4,24,-2)),
+        Array.from({length:6},(_,i)=>`<g transform="translate(160 92) rotate(${i*60}) translate(0 -7)">${thr(loop(50,13),c,3.8)}${seg(0,-50,0,-56,c,3.8)}</g>`).join('')+knot(160,92,'#d9a441',6.5)]},
+    corrente(){const c='#3f6a8a',y=96,g=guide('M34 96H290'),link=(a,b)=>thr(`M${a} ${y}C${a+8} ${y-15} ${b-6} ${y-14} ${b} ${y}C${b-6} ${y+14} ${a+8} ${y+15} ${a} ${y}`,c,3.6);
+      const chain=n=>Array.from({length:n},(_,i)=>link(48+i*40-(i?4:0),90+i*40)).join('');
+      return [
+        g+thr(`M46 96C54 62 108 64 104 96C108 128 54 130 50 96`,c)+mk(1,46,y,1,-16,-20)+mk(0,50,y,2,-16,20),
+        g+chain(1)+thr('M88 96C110 92 130 110 150 128',c)+mk(1,87,y,3,0,-24),
+        g+chain(1)+thr(`M86 96C94 62 148 64 144 96C148 128 94 130 90 96`,c)+mk(0,90,y,4,0,24)+mk(1,128,y,5,0,-26),
+        g+chain(5)+seg(250,y,257,y,c,3.6)+`<text x="262" y="126" font-size="11" fill="${GD}" font-family="Nunito Sans,sans-serif" text-anchor="middle">pontinho que prende</text>`]},
+    paralelo(){const c='#ad816c',y=96,g=guide('M34 96H286'),st=(a,b)=>seg(a,y,b,y,c);
+      return [
+        g+st(40,72)+mk(1,40,y,1)+mk(0,72,y,2),
+        g+st(40,72)+back('M73 100Q80 114 88 100')+st(88,120)+mk(1,88,y,3)+mk(0,120,y,4),
+        (()=>{const P=along(wave,8);let s=guide(waveD);for(let i=0;i+4<P.length;i+=6){s+=seg(P[i][0],P[i][1],P[i+4][0],P[i+4][1],c)}return s})()]},
+    longo_curto(){const B=[160,172],tops=[],cols=['#efc4cf','#da9aad','#bf6f88','#8f4660'];
+      const topY=x=>60-24*Math.sin(Math.PI*(x-92)/136);
+      for(let x=94;x<=226;x+=5.5)tops.push([x,topY(x)]);
+      const dir=p=>{const dx=B[0]-p[0],dy=B[1]-p[1],L=Math.hypot(dx,dy);return [dx/L,dy/L,L]};
+      const at=(p,d)=>{const [ux,uy]=dir(p);return [p[0]+ux*d,p[1]+uy*d]};
+      const row1=i=>i%2?20:34, ends=[i=>row1(i),i=>row1(i)+24,i=>row1(i)+48];
+      const rows=k=>tops.map((p,i)=>{const L=dir(p)[2]-3;const a=k?ends[k-1](i)-6:0,b=k<3?Math.min(ends[k](i),L):L;if(b<=a)return '';const s=at(p,a),e=at(p,b);return seg(s[0],s[1],e[0],e[1],cols[k],3.2)}).join('');
+      const outD=`M92 60Q126 26 160 36Q194 26 228 60L${B[0]} ${B[1]}Z`;
+      const m=11,pm=tops[m],u1=at(pm,ends[1](m)),d1=at(pm,ends[0](m)-6),u0=at(pm,ends[0](m)),d0=at(pm,0);
+      const g=`<path d="M92 ${r1(topY(92))}${tops.map(p=>'L'+p.map(r1).join(' ')).join('')}L228 ${r1(topY(228))}L${B[0]} ${B[1]}Z" fill="none" stroke="${GD}" stroke-width="1.6" stroke-dasharray="5 4"/>`;
+      return [g+rows(0)+mk(1,u0[0],u0[1],1,-22,10)+mk(0,d0[0],d0[1],2,-20,-14),
+        g+rows(0)+rows(1)+mk(1,u1[0],u1[1],1,-24,12)+mk(0,d1[0],d1[1],2,-24,-10),
+        g+rows(0)+rows(1)+rows(2),
+        g+rows(0)+rows(1)+rows(2)+rows(3)]}
+  };
+
+  /* ---------- conteúdo das aulas (texto autoral do Ateliê Flora) ---------- */
+  const P=[
+   {id:'atras',nome:'Ponto atrás',grp:1,nivel:'Iniciante',cel:[0,0],
+    serve:'Linhas finas e firmes: contornos, letras, detalhes e a borda das formas que depois serão preenchidas.',
+    tags:['2 fios (1 para detalhes delicados)','Agulha nº 6','Pontos de 3 a 4 mm; 2 mm nas curvas'],eb:'p. 20',vid:'aula9',vidT:'Vídeo-aula 9: contorno das pétalas',
+    passos:['Saia em 1, um ponto à frente do começo do risco. Entre em 2, bem no começo da linha. Seu primeiro ponto está feito.',
+      'Pelo avesso, avance e saia em 3, um ponto à frente. Volte e entre em 4, no mesmo furo onde terminou o ponto anterior.',
+      'Repita sempre o mesmo movimento: sair um ponto adiante e voltar até encostar no ponto anterior. Mantenha os pontos do mesmo tamanho.',
+      'Resultado: uma linha contínua, sem buracos. Nas curvas, encurte os pontos para 2 mm e a linha fica redonda.'],
+    erros:[['Buracos entre os pontos','Volte sempre ao mesmo furo do fim do ponto anterior.'],['Pontos de tamanhos diferentes','Use a trama do tecido como régua e conte os fios dela.'],['Curvas quadradas','Pontos longos não acompanham a curva. Faça pontos menores onde o risco dobra.']],
+    ex:'No retalho, borde uma linha reta de 5 cm e uma curva em S. Meta: pontos iguais, de 3 a 4 mm na reta e de 2 mm na curva, sem buracos.'},
+   {id:'haste',nome:'Ponto haste',grp:1,nivel:'Iniciante',cel:[1,0],
+    serve:'Caules, galhos, letras cursivas e contornos com cara de cordinha torcida.',
+    tags:['2 fios','Agulha nº 6','Pontos de 3 a 4 mm; 2 a 3 mm nas curvas'],eb:'p. 22',vid:'aula5',vidT:'Vídeo-aula 5: caules',
+    passos:['Saia em 1, no começo do risco, e entre em 2, um ponto à frente. Antes de puxar tudo, deixe a linha de trabalho abaixo do risco.',
+      'Saia em 3, exatamente no meio do ponto que você acabou de fazer, com a linha ainda abaixo da agulha. Puxe com suavidade.',
+      'Entre em 4, um ponto à frente, e saia em 5, que é o mesmo furo do fim do ponto anterior. Cada ponto nasce na metade do outro.',
+      'Resultado: uma cordinha levemente torcida. A linha fica sempre do mesmo lado do começo ao fim; nas curvas, os pontos ficam menores.'],
+    erros:[['A cordinha perde o desenho','Você trocou o lado da linha no meio. Escolha um lado (abaixo do risco) e mantenha até o fim.'],['Linha torta ou ondulada','Saia sempre exatamente sobre o risco, não ao lado dele.'],['Tecido franzido','Puxe só até o ponto assentar. Confira se o tecido continua esticado no bastidor.']],
+    ex:'Borde três caules curvos de 6 cm. Mantenha a linha sempre do mesmo lado e encurte os pontos nas curvas fechadas.'},
+   {id:'cheio',nome:'Ponto cheio',grp:1,nivel:'Iniciante',cel:[1,1],
+    serve:'Preencher formas pequenas e médias, como pétalas, folhinhas, corações e letras grossas, com uma superfície lisa e brilhante.',
+    tags:['2 fios','Agulha nº 6','Formas de até 8 mm de largura'],eb:'p. 24',vid:'aula10',vidT:'Vídeo-aula 10: tulipa em ponto cheio',
+    passos:['Contorne a forma com ponto atrás pequeno, de 2 a 3 mm. Esse contorno deixa a borda firme e definida.',
+      'Comece pelo meio, a parte mais larga. Saia em 1 numa borda, logo por fora do contorno, e entre em 2 na borda oposta, também por fora.',
+      'Saia em 3 do mesmo lado do 1, colado a ele, e entre em 4 colado ao 2. Os pontos ficam paralelos, encostados e na mesma direção.',
+      'Complete até uma das pontas. Depois volte ao meio pelo avesso e preencha a outra metade da mesma forma.',
+      'Resultado: uma superfície lisa, sem tecido aparecendo, e uma borda limpa. Forma mais larga que 8 mm? Use o cheio longo e curto.'],
+    erros:[['O tecido aparece entre os pontos','Encoste bem um ponto no outro, sem deixar espaço.'],['Pétala com aspecto bagunçado','Os pontos mudaram de direção. Mantenha a mesma inclinação dentro de cada forma.'],['Pontos frouxos que enroscam','A forma é larga demais. Divida em duas partes ou use o cheio longo e curto.']],
+    ex:'Desenhe três folhinhas de 1,5 cm. Preencha uma sem contorno e outra com contorno em ponto atrás. Compare as bordas e repita a melhor na terceira.'},
+   {id:'no_frances',nome:'Nó francês',grp:1,nivel:'Iniciante',cel:[2,2],
+    serve:'Miolos de flor, lavandas, frutinhas, pontinhos e texturas.',
+    tags:['3 fios','2 voltas na agulha','Cerca de 1,5 mm entre os nós'],eb:'p. 26',vid:'aula8',vidT:'Vídeo-aula 8: lavanda em nós franceses',
+    passos:['Saia em 1, onde você quer o nó. Segure a linha esticada com a mão que não está com a agulha e encoste a agulha na linha, deitada.',
+      'Enrole a linha 2 vezes ao redor da agulha, sem soltar a linha.',
+      'Levante a agulha e encoste a ponta em 2, bem pertinho de 1, a um ou dois fios da trama. Nunca no mesmo furo. Desça as voltas até o tecido.',
+      'Com a linha ainda esticada, empurre a agulha para o avesso e puxe devagar até o fim. Nasce um nó firme. Para fazer outro, saia a cerca de 1,5 mm de distância.'],
+    erros:[['O nó some para o avesso','Você entrou no mesmo furo de saída. Entre a um ou dois fios da trama de distância.'],['Nó frouxo ou embolado','A linha foi solta antes da hora. Mantenha-a esticada até a agulha passar toda.'],['Nó pequeno demais','Não aumente as voltas: elas desmancham. Use mais fios, como 3, e mantenha as 2 voltas.']],
+    ex:'Faça uma fileira de 10 nós com 3 fios e 2 voltas, a cerca de 2 mm um do outro. Depois, um cachinho de lavanda com nós bem juntinhos.'},
+   {id:'paralelo',nome:'Ponto paralelo (alinhavo)',grp:2,nivel:'Iniciante',cel:[0,1],
+    serve:'Linhas leves e tracejadas: movimento, vento, espuma do mar, caminhos e detalhes delicados.',
+    tags:['2 fios','Agulha nº 6','Pontos de 3 mm, espaços de cerca de 1,5 mm'],eb:null,vid:null,
+    passos:['Saia em 1, no começo do risco, e entre em 2, um ponto à frente, de cerca de 3 mm.',
+      'Pelo avesso, deixe um espaço de mais ou menos metade do ponto e saia em 3. Entre em 4 e continue. Em linhas retas, dá para passar a agulha por 2 ou 3 pontos de uma vez antes de puxar.',
+      'Resultado: um tracejado regular. Nas curvas, encurte um pouco os pontos e os espaços.'],
+    erros:[['Tracejado irregular','Pontos e espaços precisam ter sempre o mesmo tamanho. Conte os fios da trama.'],['Tecido franzido','Ao carregar vários pontos na agulha, puxe com suavidade e alise o tecido.']],
+    ex:'Borde três linhas paralelas de 6 cm. Na do meio, faça os pontos caírem embaixo dos espaços das outras.'},
+   {id:'margarida',nome:'Pontinho pétala (margarida)',grp:2,nivel:'Iniciante',cel:[1,2],
+    serve:'Pétalas e folhinhas pequenas, botões de flor e flores rápidas de 5 ou 6 pétalas.',
+    tags:['2 fios','Agulha nº 6','Pétalas de 5 a 10 mm'],eb:'p. 25',vid:null,
+    passos:['Saia em 1, na base da pétala. Entre em 2, bem pertinho do 1, mas não no mesmo furo, e puxe só até sobrar uma alça.',
+      'Saia em 3, na ponta da pétala, por dentro da alça. Puxe com delicadeza até a alça desenhar a pétala.',
+      'Entre em 4, logo depois da alça, passando por cima dela: é o pontinho que prende a pétala no lugar.',
+      'Repita a partir do centro para formar uma flor, ou ao longo de um caule para fazer folhinhas. Um nó francês no miolo completa a flor.'],
+    erros:[['Pétala fina demais','A alça foi puxada com força. Puxe só até ela deitar no tecido.'],['Pétala solta na ponta','O pontinho de fixação ficou longe da alça. Entre logo depois dela.'],['Flor torta','Marque as pétalas no risco antes, como os ponteiros de um relógio.']],
+    ex:'Borde uma flor de 5 pétalas com um nó francês no miolo e 4 folhinhas ao longo de um caule em ponto haste.'},
+   {id:'espinha',nome:'Ponto espinha de peixe',grp:2,nivel:'Iniciante',cel:[0,2],
+    serve:'Folhas com nervura central. Os pontos inclinados se cruzam no meio e desenham a nervura sozinhos.',
+    tags:['2 fios','Agulha nº 6','Folhas de 1,5 a 4 cm'],eb:'p. 28',vid:'aula6',vidT:'Vídeo-aula 6: folhas',
+    passos:['Comece na ponta da folha: saia em 1, na ponta, e entre em 2, sobre a linha do meio, uns 3 a 4 mm abaixo.',
+      'Saia em 3, na borda esquerda, perto da ponta. Entre em 4, um pouquinho à direita da linha do meio, logo abaixo do fim do primeiro ponto.',
+      'Saia em 5, na borda direita, colado ao ponto anterior. Entre em 6, um pouquinho à esquerda da linha do meio. Os pontos se cruzam no centro.',
+      'Continue alternando esquerda e direita, com os pontos encostados, descendo em direção à base.',
+      'Resultado: uma folha cheia, com uma nervura natural no centro.'],
+    erros:[['Um vão no meio da folha','Os pontos não cruzaram a linha do meio. Passe sempre um pouquinho para o outro lado.'],['Tecido aparecendo','Encoste bem cada ponto no anterior, na borda e no centro.'],['A nervura sumiu','Os pontos ficaram retos demais. Mantenha a inclinação descendo para a base.']],
+    ex:'Borde duas folhas de 3 cm: uma com os pontos bem encostados e outra um pouco espaçados. Observe como muda o desenho.'},
+   {id:'corrente',nome:'Ponto corrente',grp:2,nivel:'Iniciante',cel:[2,0],
+    serve:'Linhas mais grossas e decorativas, contornos marcados, letras e espirais.',
+    tags:['2 fios','Agulha nº 6','Elos de cerca de 3 mm'],eb:'p. 27',vid:null,
+    passos:['Saia em 1, no começo do risco. Entre em 2, no mesmo furo ou colado a ele, e deixe uma alça solta.',
+      'Saia em 3, um ponto à frente, por dentro da alça. Puxe até a alça assentar: é o primeiro elo.',
+      'Entre em 4, dentro do elo, bem ao lado do 3, deixe uma nova alça e saia em 5, por dentro dela. Repita.',
+      'No fim, prenda o último elo com um pontinho por cima da alça e arremate no avesso.'],
+    erros:[['A corrente se desfaz','A agulha não saiu por dentro da alça. Confira antes de puxar.'],['Elos de tamanhos diferentes','Mantenha a mesma distância entre os pontos de saída.'],['O último elo abre','Faltou o pontinho de fixação no final.']],
+    ex:'Borde uma linha reta e uma espiral de 4 cm, com elos de cerca de 3 mm.'},
+   {id:'longo_curto',nome:'Ponto cheio longo e curto',grp:2,nivel:'Intermediário',cel:[2,1],
+    serve:'Formas largas e degradês: pétalas grandes, frutas e sombras, com passagem suave de cor.',
+    tags:['1 fio','Agulha fina (nº 8 a 10)','Pontos de 4 a 5 mm'],eb:'p. 31',vid:null,
+    passos:['Primeira carreira, na borda: saia em 1, dentro da forma, e entre em 2 sobre a borda. Alterne um ponto longo e um curto, lado a lado, todos apontando para a base da forma.',
+      'Segunda carreira, em outro tom: pontos todos do mesmo tamanho. Saia em 1, na área ainda vazia, e entre em 2 dividindo a ponta de um ponto da carreira anterior.',
+      'Continue carreira após carreira, trocando para um tom vizinho. As pontas desencontradas misturam as cores sem marcar uma linha.',
+      'Termine com a última carreira até a base. Resultado: um degradê suave, sem degraus.'],
+    erros:[['Aparece uma linha marcada entre as cores','Desencontre as pontas e entre dividindo os pontos da carreira anterior.'],['Direção bagunçada','Todos os pontos apontam para o mesmo lugar, como a base da pétala. Marque essa direção no risco.'],['Volume demais','Use 1 fio. Com muitos fios, as carreiras ficam em degraus.']],
+    ex:'Borde uma pétala de 3 cm com 3 tons do mesmo rosa, do mais claro na borda ao mais escuro na base, com 1 fio.'}
+  ];
+
+  /* ---------- riscos da biblioteca que usam o ponto ---------- */
+  const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+  const ptOf=window.ptOf;
+  async function riscosCom(id){try{const L=window.JP_LIB?await JP_LIB.load():[];
+    return L.filter(r=>(r.elementos||[]).some(e=>ptOf(e.ponto)===id)).sort((a,b)=>(a.nivel_n||9)-(b.nivel_n||9)||(new Set((a.elementos||[]).map(e=>e.ponto)).size)-(new Set((b.elementos||[]).map(e=>e.ponto)).size))}catch(e){return []}}
+
+  /* ---------- progresso (neste aparelho) ---------- */
+  const ST=(()=>{try{return JSON.parse(localStorage.getItem('jp-pontos')||'{}')}catch(e){return {}}})(); ST.ok=ST.ok||{};
+  const persist=()=>{try{localStorage.setItem('jp-pontos',JSON.stringify(ST))}catch(e){}};
+  let cur=null, step=0;
+
+  const cell=(c,r)=>`background-position:${[11.54,50,88.46][c]}% ${[13.38,48.59,83.8][r]}%`;
+  function list(){
+    const card=p=>`<button type="button" class="pt-card" data-pt="${p.id}">${ST.ok[p.id]?'<span class="pt-ok">✓ Pratiquei</span>':''}<span class="pt-sim" style="${cell(...p.cel)}" role="img" aria-label="Simulação digital do ${esc(p.nome)}"></span><div><b>${esc(p.nome)}</b><small>${esc(p.serve)}</small></div></button>`;
+    $('#ptGrid1').innerHTML=P.filter(p=>p.grp===1).map(card).join('');
+    $('#ptGrid2').innerHTML=P.filter(p=>p.grp===2).map(card).join('');
+    const n=P.filter(p=>p.grp===1&&ST.ok[p.id]).length;$('#ptCount').textContent=`${n} de 4 praticados`;
+    document.querySelectorAll('#ptList [data-pt]').forEach(b=>b.onclick=()=>open(b.dataset.pt,true));
+  }
+  function stepHTML(p){const F=DRAW[p.id](),n=p.passos.length;
+    return `<div class="pt-fig">${svg(F[step],`Passo ${step+1}: ${p.passos[step]}`)}
+      <div class="pt-step" aria-live="polite"><b>Passo ${step+1} de ${n}</b><p>${esc(p.passos[step])}</p></div>
+      <div class="pt-nav"><button type="button" class="ghost" id="ptPrev" ${step?'':'disabled'} aria-label="Passo anterior">←</button>
+        <div class="pt-dots">${p.passos.map((_,i)=>`<button type="button" data-s="${i}" ${i===step?'aria-current="step"':''} aria-label="Passo ${i+1}">${i+1}</button>`).join('')}</div>
+        <button type="button" id="ptNext">${step<n-1?'Próximo →':'Praticar'}</button></div></div>`}
+  async function open(id,scroll){const p=P.find(x=>x.id===id);if(!p)return;if(cur!==id)step=0;cur=id;ST.cur=id;persist();
+    $('#ptList').classList.add('hide');const d=$('#ptDet');d.classList.remove('hide');
+    const idx=P.indexOf(p),nx=P[idx+1];
+    d.innerHTML=`<button type="button" class="ghost" id="ptBack">← Todos os pontos</button>
+      <div class="pt-head"><h2 style="margin:0">${esc(p.nome)}</h2><span class="nv nv${p.nivel==='Iniciante'?1:2}" style="display:inline-block;font-size:12px;border-radius:6px;padding:2px 8px;font-weight:600;background:${p.nivel==='Iniciante'?'#e5f0dc;color:#3f6a2c':'#f8ebcd;color:#7a5a12'}">${p.nivel}</span></div>
+      <p style="margin:0">${esc(p.serve)}</p>
+      <div class="pt-tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}${p.eb?`<span class="ebook">E-book Jardim de Pontos, ${esc(p.eb)}</span>`:''}</div>
+      <div class="pt-det"><div id="ptStep">${stepHTML(p)}</div>
+      <div class="pt-side">
+        <div class="af-card"><h3>Erros comuns</h3><ul class="pt-err">${p.erros.map(([e,f])=>`<li><b>${esc(e)}</b>${esc(f)}</li>`).join('')}</ul></div>
+        <div class="af-card pt-ex" id="ptEx"><h3>Exercício no retalho</h3><p style="margin:0">${esc(p.ex)}</p>
+          <label><input type="checkbox" id="ptOk" ${ST.ok[p.id]?'checked':''}> Já pratiquei este ponto</label></div>
+        <div class="af-card"><h3>Como fica</h3><span class="pt-sim pt-sim-big" style="${cell(...p.cel)}" role="img" aria-label="Simulação digital do ${esc(p.nome)}"></span>
+          <p class="muted" style="margin:6px 0 0;font-size:13px">Simulação digital, não é foto de peça bordada. É o mesmo desenho que o app usa nos riscos.</p></div>
+        <div class="acts">${p.vid?`<button type="button" class="ghost" id="ptVid">▶ ${esc(p.vidT)}</button>`:'<span class="pt-tags" style="margin:0"><span>Vídeo deste ponto em produção</span></span>'}
+          <button type="button" class="ghost" id="ptAsk">Perguntar à Flora</button><button type="button" class="ghost" id="ptSay">Ouvir</button></div>
+      </div></div>
+      <div id="ptPr"></div>
+      <div class="af-sec"><h2>Mais riscos com este ponto</h2><span class="muted" id="ptRn"></span></div>
+      <div class="pt-rgrid" id="ptR"><p class="muted">Procurando na biblioteca…</p></div>
+      ${nx?`<p style="margin-top:22px"><button type="button" id="ptNx">Próximo ponto: ${esc(nx.nome)} →</button></p>`:''}`;
+    bind(p);if(scroll)window.scrollTo({top:0,behavior:'smooth'});
+    pratica(p);
+    const R=await riscosCom(p.id);if(cur!==p.id)return;
+    $('#ptRn').textContent=R.length?`${R.length} ${R.length===1?'risco usa':'riscos usam'} este ponto`:'';
+    $('#ptR').innerHTML=R.slice(0,6).map(r=>`<button type="button" class="af-tile" data-r="${esc(r.id)}"><img src="${esc(r.arquivos.previa_preenchido||r.arquivos.previa)}" alt="" loading="lazy"><span>${esc(r.titulo)}<small>${esc(r.nivel)}</small></span></button>`).join('')||'<p class="muted">Nenhum risco da biblioteca usa este ponto ainda.</p>';
+    $('#ptR').querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>JP_LIB.open(b.dataset.r));
+  }
+  function bind(p){
+    const paint=()=>{$('#ptStep').innerHTML=stepHTML(p);bindStep()};
+    const bindStep=()=>{const n=p.passos.length;$('#ptPrev').onclick=()=>{step=Math.max(0,step-1);paint()};
+      $('#ptNext').onclick=()=>{if(step<n-1){step++;paint()}else $('#ptEx').scrollIntoView({behavior:'smooth',block:'center'})};
+      $('#ptStep').querySelectorAll('[data-s]').forEach(b=>b.onclick=()=>{step=+b.dataset.s;paint()})};
+    bindStep();
+    $('#ptBack').onclick=()=>{cur=null;$('#ptDet').classList.add('hide');$('#ptList').classList.remove('hide');list();window.scrollTo(0,0)};
+    $('#ptOk').onchange=e=>{if(e.target.checked){ST.ok[p.id]=Date.now();toast('Muito bem! Ponto marcado como praticado.');try{window.setFlora&&setFlora('celebrating')}catch(x){}}else delete ST.ok[p.id];persist()};
+    if(p.vid)$('#ptVid').onclick=()=>{location.hash='aulas';setTimeout(()=>{try{openLesson(p.vid,true)}catch(e){}},80)};
+    $('#ptAsk').onclick=()=>{location.hash='tutor';setTimeout(()=>{const q=$('#q');if(q){q.value=`Estou aprendendo o ${p.nome.toLowerCase()} (passo ${step+1}: "${p.passos[step]}"). Pode me ajudar?`;q.focus()}},80)};
+    $('#ptSay').onclick=()=>{try{speak(`${p.nome}. ${p.serve} ${p.passos.map((s,i)=>'Passo '+(i+1)+'. '+s).join(' ')}`)}catch(e){}};
+    const nb=$('#ptNx');if(nb)nb.onclick=()=>open(P[P.indexOf(p)+1].id,true);
+  }
+
+  /* ---------- risco da aula: riscos autorais da Coleção FloraIA (riscos/colecao) com as partes do ponto em destaque ---------- */
+  const PRAT=[{cod:'INI-11',nome:'regador-florido',ok:true},{cod:'INI-12',nome:'praia-tropical',ok:false}];
+  /* vídeos das aulas de risco: preencher quando existirem, ex.: 'haste:INI-11':{src:'videos/...mp4',poster:'videos/...jpg'} */
+  const VID_RISCO={};
+  const ID_FICHA={'no-frances':'no_frances','longo-e-curto':'longo_curto','espinha-de-peixe':'espinha'};
+  const fid=x=>ID_FICHA[x]||x;
+  const RC={};const getR=cod=>RC[cod]||(RC[cod]=fetch('riscos/colecao/'+cod+'.json').then(r=>r.ok?r.json():null).catch(()=>null));
+  const usa=(pc,id)=>fid(pc.contorno)===id||fid(pc.cheio)===id;
+  const parte=n=>String(n).split(':')[0].replace(/\s*\d+$/,'').trim();
+  function desenhoRisco(d,id){const [x0,y0,w,h]=d.viewBox||[0,0,1000,1000],R=(d.areaUtil&&d.areaUtil.raio)||480;
+    const base=d.pecas.map(pc=>`<path d="${esc(pc.risco||pc.d)}" fill="none" stroke="#b9aa98" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`).join('');
+    const on=d.pecas.filter(pc=>usa(pc,id)).map(pc=>{const fill=pc.tipo==='regiao'&&fid(pc.cheio)===id;
+      return fill?`<path d="${esc(pc.d)}" fill="${esc(pc.cor)}" fill-opacity=".85" stroke="${esc(pc.cor)}" stroke-width="5" stroke-linejoin="round"/>`:`<path d="${esc(pc.risco||pc.d)}" fill="none" stroke="${esc(pc.cor)}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>`}).join('');
+    return `<svg viewBox="${x0} ${y0} ${w} ${h}" role="img" aria-label="Risco ${esc(d.titulo)} com as partes deste ponto em destaque"><circle cx="${x0+w/2}" cy="${y0+h/2}" r="${R+10}" fill="#f6f0e5" stroke="#c9b69d" stroke-width="6"/>${base}${on}</svg>`}
+  async function pratica(p){const box=$('#ptPr');if(!box)return;box.innerHTML='';
+    const L=[];for(const r of PRAT){const d=await getR(r.cod);if(d&&d.pecas&&d.pecas.some(pc=>usa(pc,p.id)))L.push([r,d])}
+    if(cur!==p.id)return;
+    const jdp=`<p class="muted" style="margin:12px 0 0">Também dá para treinar este ponto na pétala dele, no mostruário <a href="#aulas">Jardim dos Pontos</a>.</p>`;
+    if(!L.length){box.innerHTML=`<div class="af-sec"><h2>Risco da aula</h2></div><div class="af-card"><p style="margin:0">Este ponto ainda não aparece nos riscos das aulas. Treine no retalho, com o exercício acima.</p>${jdp}</div>`;return}
+    let k=0;const paint=()=>{const [r,d]=L[k],pcs=d.pecas.filter(pc=>usa(pc,p.id)),nomes=[...new Set(pcs.map(pc=>parte(pc.nome)))];
+      const v=VID_RISCO[p.id+':'+r.cod];
+      box.innerHTML=`<div class="af-sec"><h2>Risco da aula</h2>${L.length>1?`<span class="af-chips">${L.map(([x,y],i)=>`<button type="button" class="af-chip" data-k="${i}" aria-pressed="${i===k}">${esc(y.titulo)}</button>`).join('')}</span>`:''}</div>
+        <div class="af-card pt-pr"><div>${desenhoRisco(d,p.id)}<p class="muted" style="text-align:center;margin:6px 0 0;font-size:13px">Em cor: as partes que usam o ${esc(p.nome.toLowerCase())}. Em cinza: o resto do risco.</p></div>
+        <div><h3 style="margin:0 0 4px">${esc(d.titulo)}</h3><p class="muted" style="margin:0">${esc(d.nivel)} · bastidor de ${esc(d.diametroCm||15)} cm${r.ok?'':' · <b>em aprovação</b>'}</p>
+          <p style="margin:10px 0 0">Borde com o ${esc(p.nome.toLowerCase())}:</p><ul class="pt-parts">${nomes.slice(0,10).map(n=>`<li>${esc(n)}</li>`).join('')}${nomes.length>10?`<li>e mais ${nomes.length-10}</li>`:''}</ul>
+          ${(d.ordem||[]).length?`<details style="margin-top:10px"><summary style="cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center">Ordem de trabalho do risco inteiro</summary><ol class="pt-all">${d.ordem.map(o=>`<li>${esc(o)}</li>`).join('')}</ol></details>`:''}
+          <div class="pt-vid">${v&&v.src?`<video controls playsinline preload="metadata" src="${esc(v.src)}"${v.poster?` poster="${esc(v.poster)}"`:''}></video>`:`<i aria-hidden="true">▶</i><span><b style="color:var(--ink)">Vídeo-aula deste ponto no ${esc(d.titulo)}</b><br>Em produção. Enquanto isso, siga os desenhos do passo a passo.</span>`}</div>
+          <div class="acts" style="margin-top:12px"><button type="button" id="ptPdf">Baixar o risco (PDF A4)</button></div>
+          <p class="muted" style="margin:6px 0 0;font-size:13px">Imprima em escala 100% para o risco sair no tamanho do bastidor.</p>${jdp}</div></div>`;
+      box.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{k=+b.dataset.k;paint()});
+      $('#ptPdf').onclick=async()=>{try{const b=await (await fetch('riscos/colecao/'+r.cod+'.pdf')).blob();const nome=r.nome+'.pdf';
+        if(A().downloads)await A().downloads.save({filename:nome,data:b});else{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=nome;a.click()}toast('PDF pronto: imprima em escala 100%.')}catch(e){toast('Não consegui baixar o PDF agora.')}};
+    };paint()}
+  window.JP_PONTOS={list:()=>P.map(p=>({id:p.id,nome:p.nome,ok:!!ST.ok[p.id]})),open:id=>{location.hash='pontos';setTimeout(()=>open(id,true),30)}};
+  const chk=()=>{if(location.hash==='#pontos'){if(!cur){$('#ptDet').classList.add('hide');$('#ptList').classList.remove('hide');list()}}};
+  addEventListener('hashchange',chk);chk();
 })();
 </script>
 

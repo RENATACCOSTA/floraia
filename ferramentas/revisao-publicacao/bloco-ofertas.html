@@ -1,0 +1,314 @@
+<!-- ============ OFERTAS, PÁGINA DE VENDA e ACESSO (plano comercial v1: grátis + Essencial + kit, sem assinatura) ============ -->
+<style>
+#v-planos{padding-top:0}
+.pl-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,48px);align-items:center;padding-top:clamp(22px,4vw,48px)}
+.pl-hero h1{font-size:clamp(34px,5vw,52px);line-height:1.05}
+.pl-hero .sub{font-size:18px;color:var(--soft);margin:12px 0 22px;max-width:30em}
+.pl-ctas{display:flex;flex-wrap:wrap;gap:10px}.pl-ctas a.ghost,.pl-ctas button.ghost{background:transparent;color:var(--rose)}
+.pl-fig{position:relative;margin:0;border-radius:28px;overflow:hidden;border:1px solid var(--line);background:var(--card);aspect-ratio:4/3}
+.pl-fig img{width:100%;height:100%;object-fit:cover;display:block}
+.pl-fig figcaption{position:absolute;left:14px;bottom:14px;right:14px;background:color-mix(in srgb,var(--card) 94%,transparent);border-radius:14px;padding:8px 12px;font-size:13px;color:var(--soft);max-width:360px}
+.pl-passos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,3vw,28px);margin-top:18px;counter-reset:pp}
+.pl-passos div{position:relative;padding-top:46px}
+.pl-passos div::before{counter-increment:pp;content:counter(pp);position:absolute;top:0;left:0;width:36px;height:36px;border-radius:50%;border:2px dashed var(--rose);color:var(--rose);font:600 18px/32px "Playfair Display",Georgia,serif;text-align:center}
+.pl-passos p{color:var(--soft);margin:6px 0 0}
+.pl-feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:18px}
+.pl-feat>div{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.pl-feat img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:#f4efe6}
+.pl-feat>div>div{padding:12px 16px 16px}.pl-feat b{font-family:"Playfair Display",Georgia,serif;font-size:19px;display:block}.pl-feat p{margin:4px 0 0;color:var(--soft);font-size:14.5px}
+.pl-breve{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;margin-top:18px;border:1.5px dashed var(--rose);border-radius:22px;padding:18px 22px;background:color-mix(in srgb,var(--rose2) 40%,var(--card))}
+.pl-breve b{font-family:"Playfair Display",Georgia,serif;font-size:20px}.pl-breve p{margin:4px 0 0;color:var(--soft);max-width:40em}
+.pl-tag{display:inline-block;background:var(--rose);color:#fff;font-weight:700;font-size:12px;padding:2px 10px;border-radius:999px;margin-left:6px;vertical-align:middle}
+.pl-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px;align-items:stretch}
+.pl-card{position:relative;display:flex;flex-direction:column;gap:10px;background:var(--card);border:1.5px dashed var(--line);border-radius:24px;padding:22px 18px}
+.pl-card.pl-hi{border:2px solid var(--rose)}.pl-card .tag{position:absolute;top:-12px;left:18px;background:var(--rose);color:#fff;font-weight:700;font-size:12.5px;padding:3px 12px;border-radius:999px}
+.pl-card.cur{box-shadow:0 0 0 3px var(--green)}
+.pl-card h3{font-size:22px;margin:0}.pl-card .pr{font:600 30px/1.1 "Playfair Display",Georgia,serif}.pl-card .pr small{display:block;font:400 14px/1.4 "Nunito Sans",sans-serif;color:var(--soft);margin-top:4px}
+.pl-card .para{margin:0;color:var(--soft);font-size:14.5px}
+.pl-card ul{margin:0;padding:0;list-style:none;display:grid;gap:7px;font-size:15px}
+.pl-card li{padding-left:24px;position:relative}.pl-card li::before{content:"";position:absolute;left:0;top:.62em;width:15px;border-top:2.5px dashed var(--green)}
+.pl-card li.no{color:var(--soft)}.pl-card li.no::before{border-top-color:var(--line)}
+.pl-card button{margin-top:auto;justify-content:center;text-align:center;line-height:1.2}
+.pl-gar{display:flex;gap:16px;align-items:center;margin-top:20px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:16px 20px}
+.pl-gar svg{width:46px;height:46px;flex:none}.pl-gar p{margin:2px 0 0;color:var(--soft)}
+.pl-faq{display:grid;gap:10px;margin-top:18px;max-width:820px}
+.pl-faq details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px}.pl-faq summary{cursor:pointer;font-weight:700;min-height:28px}
+.pl-faq p{margin:8px 0 0;color:var(--soft)}
+.pl-ativa{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-end;margin-top:12px}.pl-ativa label{display:grid;gap:4px;font-weight:700;font-size:14.5px}
+.pl-ativa input{min-height:44px;width:min(260px,70vw);text-transform:uppercase;letter-spacing:.08em}
+.pl-dona{margin-top:22px;border:2px dashed #c98d1d;background:light-dark(#fff7e6,#3a311f);border-radius:18px;padding:14px 18px;font-size:14.5px}
+.pl-dona ul{margin:6px 0 10px;padding-left:20px}.pl-dona .af-chips{margin-top:6px}
+.hdrplan{font-weight:700;color:var(--rose);text-decoration:none;min-height:44px;display:inline-flex;align-items:center;padding:0 6px}
+.plq{display:grid;gap:10px}.plq .row{display:flex;justify-content:space-between;gap:10px;font-size:14.5px;flex-wrap:wrap}
+.pllock{color:var(--rose)!important;border-color:var(--rose2)!important}
+.tr-lock{margin-left:auto;align-self:center;font-size:12px;font-weight:700;color:var(--rose);border:1px solid var(--rose2);border-radius:999px;padding:2px 8px;white-space:nowrap}
+#plDlg{position:fixed;inset:0;z-index:80;background:#2b1f1699;display:flex;align-items:center;justify-content:center;padding:16px}
+#plDlg.hide{display:none}
+#plDlg .box{background:var(--card);border-radius:24px;max-width:480px;width:100%;padding:24px;display:grid;gap:12px;border:1px solid var(--line);max-height:calc(100vh - 32px);overflow:auto}
+#plDlg .box h3{margin:0}#plDlg .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+#plDlg form{display:grid;gap:10px}#plDlg input[type=email]{min-height:44px;width:100%}
+#plDlg .ck{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--soft)}#plDlg .ck input{margin-top:3px;flex:none}
+#plDlg .err{color:var(--rose);font-size:14px;margin:0}
+/* termos, privacidade e "em breve" */
+#v-legal .wrap{max-width:820px}#v-legal h2{margin-top:28px}#v-legal p,#v-legal li{color:var(--ink)}#v-legal .muted{color:var(--soft)}
+.lg-aviso{border:1.5px dashed var(--line);border-radius:16px;padding:12px 16px;color:var(--soft);font-size:14.5px}
+footer .lg-links{display:flex;flex-wrap:wrap;gap:4px 16px;justify-content:center;margin-top:6px}footer .lg-links a{color:var(--soft);min-height:32px;display:inline-flex;align-items:center}
+@media(max-width:1080px){.pl-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.pl-hero{grid-template-columns:1fr}.pl-feat{grid-template-columns:repeat(2,minmax(0,1fr))}.pl-passos{grid-template-columns:1fr}}
+@media(max-width:620px){.pl-cards{grid-template-columns:1fr}}
+@media(max-width:520px){.pl-feat{grid-template-columns:1fr}.pl-fig{aspect-ratio:auto}.pl-fig>img{aspect-ratio:4/3}.pl-fig figcaption{position:static;max-width:none;border-radius:0}}
+</style>
+<section id="v-planos" class="view hide">
+  <div class="band"><div class="wrap pl-hero">
+    <div>
+      <h1>Seu primeiro bordado, do kit ao bastidor pronto.</h1>
+      <p class="sub">Um método guiado, um ponto de cada vez: aulas curtas em vídeo, desenhos passo a passo, riscos autorais e um laboratório para testar cores antes de bordar. Com a Flora te acompanhando em cada etapa.</p>
+      <div class="pl-ctas"><button type="button" data-oferta="gratis">Começar grátis</button><a class="btn ghost" href="#planos" data-plgo="plCards">Ver ofertas</a></div>
+      <p class="muted" style="margin-top:12px">Sem assinatura. Pagamento único, 12 meses de acesso.</p>
+    </div>
+    <figure class="pl-fig"><img src="kit-caixa.jpg" alt="Caixa aberta do kit Jardim de Pontos com bastidor, tecido, agulhas, tesoura, passador, meadas e risco" loading="eager">
+      <figcaption>Imagem ilustrativa. O conteúdo final do kit é confirmado na pré-venda.</figcaption></figure>
+  </div></div>
+
+  <div class="band" style="background:var(--card)"><div class="wrap">
+    <h2>Como funciona</h2>
+    <div class="pl-passos">
+      <div><h3>Comece grátis</h3><p>Conheça os materiais, prepare o bastidor e faça o seu primeiro ponto, o nó francês. Sem cartão.</p></div>
+      <div><h3>Escolha o seu caminho</h3><p>Já tem material? O Flora Essencial libera todo o app. Quer tudo pronto? O kit Jardim de Pontos chega com o app incluído.</p></div>
+      <div><h3>Borde no seu ritmo</h3><p>A trilha mostra o próximo passo. Seu progresso, favoritos e meadas ficam no Meu Ateliê.</p></div>
+    </div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <h2>O que está dentro do FloraIA</h2>
+    <p class="muted">Prévias dos riscos são simulações digitais, não fotos de peças bordadas.</p>
+    <div class="pl-feat">
+      <div><img src="bastidor-risco.jpg" alt="" loading="lazy"><div><b>Trilha “Meu primeiro jardim”</b><p>Materiais e preparação, quatro pontos básicos e dois projetos guiados, na ordem certa.</p></div></div>
+      <div><img src="videos/aula7.jpg" alt="" loading="lazy"><div><b>Vídeo-aulas curtas</b><p>Uma aula por etapa do bordado do kit, com câmera lenta nos movimentos da agulha.</p></div></div>
+      <div><img src="riscos/pilotos/pontos.jpg" alt="" loading="lazy"><div><b>Pontos passo a passo</b><p>Nove pontos com desenhos numerados, erros comuns e exercício de prática.</p></div></div>
+      <div><img src="riscos/botanica/cb-t01-p.webp" alt="" loading="lazy"><div><b>Biblioteca de riscos</b><p>Coleção Botânica: 30 riscos autorais, do iniciante ao avançado, com pontos e cores sugeridos.</p></div></div>
+      <div><img src="riscos/jardim-dos-pontos-c.jpg" alt="" loading="lazy"><div><b>Laboratório de cores</b><p>Pinte cada parte do desenho e leve um PDF com paleta e ordem de execução.</p></div></div>
+      <div><img src="meadas.jpg" alt="" loading="lazy"><div><b>Meu Ateliê</b><p>Progresso, favoritos e as meadas que você já tem, num só lugar.</p></div></div>
+    </div>
+    <div class="pl-breve"><div><b>Criar risco a partir de uma foto</b><span class="pl-tag">Em breve</span><p>Transforme uma foto em um desenho pronto para bordar. Estamos aprimorando a qualidade antes de abrir. Entre na lista e seja avisada primeiro.</p></div>
+      <button type="button" class="ghost" data-lista="gerador-foto">Quero ser avisada</button></div>
+  </div></div>
+
+  <div class="band" id="plCards" style="background:var(--card)"><div class="wrap">
+    <h2>Escolha como começar</h2>
+    <p class="muted" id="plCurTxt">Pagamento único. Sem mensalidade e sem renovação automática.</p>
+    <div class="pl-cards" id="plCardsEl"></div>
+    <div class="pl-gar"><svg viewBox="0 0 46 46" aria-hidden="true"><path d="M23 4 39 10v11c0 10-7 18-16 21C14 39 7 31 7 21V10z" fill="none" stroke="var(--green)" stroke-width="2.5" stroke-linejoin="round"/><path d="m15 23 6 6 10-12" fill="none" stroke="var(--rose)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <div><b>7 dias para desistir</b><p>Comprou e não era o que esperava? Peça o reembolso em até 7 dias da compra, sem precisar explicar o motivo.</p></div></div>
+    <div class="af-card" style="margin-top:16px" id="plAtivaBox"><b>Ganhou ou comprou um kit?</b><p class="muted" style="margin:4px 0 0">Digite o código que vem dentro da caixa para liberar os 12 meses do app.</p>
+      <form class="pl-ativa" id="plAtiva"><label>Código do kit<input id="plCod" autocomplete="off" maxlength="24" placeholder="FLORA-XXXX-XXXX"></label><button type="submit">Ativar</button></form><p class="muted" id="plAtivaMsg" role="status" style="margin:8px 0 0"></p></div>
+    <h2 style="margin-top:34px">Perguntas frequentes</h2>
+    <div class="pl-faq">
+      <details><summary>Preciso saber alguma coisa de bordado?</summary><p>Não. A trilha começa do zero: materiais, como esticar o tecido no bastidor, como transferir o risco e como passar a linha na agulha. Só depois vêm os pontos.</p></details>
+      <details><summary>O que tem no plano grátis?</summary><p>A aula de materiais e preparação, a primeira aula de ponto (nó francês), as três primeiras vídeo-aulas, até 5 moldes para baixar e 1 passo a passo do Laboratório de cores.</p></details>
+      <details><summary>O que o Flora Essencial libera?</summary><p>O app inteiro por 12 meses: toda a trilha, as vídeo-aulas, os nove pontos passo a passo, a biblioteca de riscos, o Laboratório de cores sem limite e o Meu Ateliê. Não inclui material físico.</p></details>
+      <details><summary>Como funciona a pré-venda do kit?</summary><p>O kit Jardim de Pontos é produzido em lotes. Entre na lista do lote 1 e você recebe o preço, o conteúdo final e a data de envio antes de todo mundo, sem compromisso. O kit vem com um código que libera 12 meses do app.</p></details>
+      <details><summary>A Flora conversa comigo?</summary><p>A Flora guia o método com textos, vídeos e passo a passo. A conversa com a Flora por inteligência artificial está em teste com um grupo piloto e ainda não faz parte da compra.</p></details>
+      <details><summary>O que acontece depois de 12 meses?</summary><p>Seu acesso termina e nada é cobrado automaticamente. Avisaremos antes, com a opção de renovar.</p></details>
+      <details><summary>Quais formas de pagamento?</summary><p>Cartão de crédito, Pix ou boleto, num ambiente de pagamento seguro. O acesso é liberado assim que o pagamento é confirmado.</p></details>
+    </div>
+    <div class="pl-dona hide" id="plDona"></div>
+  </div></div>
+</section>
+
+<section id="v-legal" class="view band hide"><div class="wrap" id="lgBox"></div></section>
+
+<div id="plDlg" class="hide" role="dialog" aria-modal="true" aria-labelledby="plDlgT"><div class="box"><h3 id="plDlgT"></h3><p id="plDlgP" style="margin:0"></p><div id="plDlgF"></div><div class="acts" id="plDlgA"></div></div></div>
+
+<script id="planos-cfg">
+{
+/* ===================== CONFIGURAÇÃO COMERCIAL (edite aqui) =====================
+   Tudo o que depende de decisão da Renata fica neste bloco. Nada aqui cobra ninguém:
+   no Claude a compra não acontece; no site, o valor cobrado é o do preço cadastrado no Stripe. */
+const CFG={
+  precosAprovados:false,            // true quando a Renata aprovar os preços abaixo (some o aviso de pendência)
+  pilotoNoClaude:true,              // dentro do Claude, todas as alunas do piloto têm acesso completo
+  empresa:{marca:'Jardim de Pontos',razao:'',cnpj:'',email:'',endereco:''}, // dados do responsável (Termos e Privacidade)
+  gratis:{etapas:['materiais','no'],aulas:['kit','aula1','aula2'],pontos:['no_frances'],riscos:5,passos:1},
+  ofertas:[
+    {id:'gratis',nome:'Primeiro Ponto',preco:'Grátis',nota:'com cadastro por e-mail',para:'Para conhecer o método antes de decidir.',
+     itens:['Materiais e preparação','Primeira aula de ponto: nó francês','3 vídeo-aulas de preparação','Até 5 moldes e 1 passo a passo de cores'],nao:[],acao:'gratis',cta:'Começar grátis'},
+    {id:'essencial',nome:'Flora Essencial',preco:'R$ 97',nota:'pagamento único · 12 meses de acesso',para:'Para quem já tem bastidor, tecido e linhas.',
+     itens:['Trilha completa “Meu primeiro jardim”','Todas as vídeo-aulas','Os 9 pontos passo a passo','Biblioteca de riscos e Laboratório de cores sem limite','Meu Ateliê com progresso e meadas'],nao:['Material físico'],acao:'comprar',cta:'Quero o Essencial'},
+    {id:'kit',nome:'Kit Jardim de Pontos + Flora',selo:'Mais completo',hi:true,preco:'Pré-venda',nota:'preço e data de envio do lote 1 em breve',para:'Para começar com tudo na mão.',
+     itens:['Kit físico: bastidor de 15 cm, tecido com risco, 7 meadas, agulhas e passador','Tudo do Flora Essencial por 12 meses','Código de ativação dentro da caixa'],nao:[],acao:'lista',cta:'Entrar na lista do lote 1'},
+    {id:'presente',nome:'Kit Presente',preco:'Pré-venda',nota:'o mesmo kit, com embalagem e cartão',para:'Para presentear quem quer desacelerar.',
+     itens:['Kit Jardim de Pontos com embalagem de presente','Cartão com o código de ativação','Quem recebe ativa os 12 meses do app'],nao:[],acao:'lista',cta:'Quero ser avisada'}]
+};
+/* ============================================================================ */
+const KEY='flora-acesso-v2';
+const SITE=window.FLORA_PLATAFORMA||null;              // existe só no site (servidor próprio)
+const NO_CLAUDE=!SITE&&!!(window.claude&&window.claude.use);
+const fresh=()=>({riscos:[],passos:[],simular:'',listas:[]});
+let ST=fresh();try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&typeof s==='object')ST={...fresh(),...s}}catch(e){}
+let EU=null,DONA=false,REF=null;                         // EU: resposta do site ({plano, expira, email}); DONA: dona/admin
+const $p=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const oferta=id=>CFG.ofertas.find(o=>o.id===id);
+
+function plano(){                                        // 'completo' | 'gratis'
+  if(DONA&&ST.simular)return ST.simular;
+  if(SITE)return EU&&EU.plano==='essencial'?'completo':'gratis';
+  if(NO_CLAUDE&&CFG.pilotoNoClaude)return 'completo';
+  return 'gratis'}
+const completo=()=>plano()==='completo';
+function nomePlano(){if(plano()==='gratis')return 'Primeiro Ponto (grátis)';if(SITE)return 'Flora Essencial';if(DONA&&ST.simular)return 'Acesso completo (simulação)';return 'Grupo piloto (acesso completo)'}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){}
+  if(REF)REF.set({riscos:ST.riscos.slice(0,50),passos:ST.passos.slice(0,20),listas:ST.listas.slice(0,10),updatedAt:new Date().toISOString()}).catch(()=>{});
+  dispatchEvent(new Event('flora-plano'))}
+
+/* ---------- diálogo ---------- */
+let lastFocus=null;
+function dlg(t,p,acts,form){lastFocus=document.activeElement;$p('#plDlgT').textContent=t;$p('#plDlgP').textContent=p||'';$p('#plDlgP').classList.toggle('hide',!p);
+  const f=$p('#plDlgF');f.innerHTML='';if(form)f.appendChild(form);
+  const a=$p('#plDlgA');a.innerHTML='';
+  (acts||[]).forEach(([txt,fn,ghost])=>{const b=document.createElement('button');b.type='button';b.textContent=txt;if(ghost)b.className='ghost';b.onclick=()=>{close();fn&&fn()};a.appendChild(b)});
+  $p('#plDlg').classList.remove('hide');(f.querySelector('input')||a.querySelector('button'))?.focus()}
+function close(){$p('#plDlg').classList.add('hide');try{lastFocus&&lastFocus.focus()}catch(e){}}
+$p('#plDlg').addEventListener('click',e=>{if(e.target.id==='plDlg')close()});
+addEventListener('pageshow',e=>{if(e.persisted)close()});   // voltou do pagamento pelo botão Voltar
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!$p('#plDlg').classList.contains('hide'))close()});
+const verPlanos=()=>{location.hash='planos';setTimeout(()=>$p('#plCards').scrollIntoView({behavior:'smooth'}),80)};
+
+/* ---------- lista de espera (gerador por foto, kit, presente, venda do Essencial) ---------- */
+const LISTA_TXT={'gerador-foto':['Criar risco a partir de foto','Avisaremos quando o gerador de riscos por foto abrir.'],
+  kit:['Lista do lote 1 do kit','Você recebe o preço, o conteúdo final e a data de envio do lote 1 antes de todo mundo. Sem compromisso de compra.'],
+  presente:['Kit Presente','Avisaremos quando o Kit Presente estiver disponível.'],
+  essencial:['Flora Essencial','A compra abre no site do FloraIA. Deixe seu e-mail e avisaremos quando abrir.']};
+function lista(interesse){const [t,p]=LISTA_TXT[interesse]||LISTA_TXT.kit;
+  const f=document.createElement('form');f.noValidate=true;
+  f.innerHTML=`<label style="display:grid;gap:4px;font-weight:700">Seu e-mail<input type="email" name="email" autocomplete="email" required placeholder="voce@exemplo.com" value="${esc(EU&&EU.email||'')}"></label>
+    <label class="ck"><input type="checkbox" name="ok" required><span>Quero receber avisos do FloraIA sobre isso. Posso sair da lista quando quiser. Veja a <a href="#legal" data-lg="privacidade">Política de Privacidade</a>.</span></label>
+    <p class="err hide" role="alert"></p><div class="acts"><button type="submit">Entrar na lista</button><button type="button" class="ghost" data-x>Agora não</button></div>`;
+  f.querySelector('[data-x]').onclick=close;f.querySelector('[data-lg]').onclick=()=>close();
+  f.onsubmit=async e=>{e.preventDefault();const em=f.email.value.trim().toLowerCase(),er=f.querySelector('.err');
+    const falha=m=>{er.textContent=m;er.classList.remove('hide')};
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em))return falha('Confira o e-mail digitado.');
+    if(!f.ok.checked)return falha('Marque a caixa para autorizar o aviso.');
+    const b=f.querySelector('[type=submit]');b.disabled=true;b.textContent='Enviando…';
+    try{await enviarLista(em,interesse);if(!ST.listas.includes(interesse))ST.listas.push(interesse);save();
+      dlg('Pronto, você está na lista!','Enviaremos o aviso para '+em+'.',[['Fechar',null]])}
+    catch(err){b.disabled=false;b.textContent='Entrar na lista';falha(err.message||'Não foi possível salvar agora. Tente de novo.')}};
+  dlg(t,p,[],f)}
+async function enviarLista(email,interesse){
+  if(SITE){const r=await fetch('/api/lista',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({email,interesse,aceite:true})});
+    if(!r.ok){let m='';try{m=(await r.json()).erro}catch(e){}throw new Error(m||'Não foi possível salvar agora.')}return}
+  if(NO_CLAUDE){const [db,user]=await Promise.all([claude.use('db'),claude.use('user')]);const id=db&&user&&await user.id();
+    if(id){const ref=db.doc('lista-espera/'+id);let atual={};try{const s=await ref.get();if(s&&s.exists)atual=s.data()||{}}catch(e){}
+      const ints=[...new Set([...(atual.interesses||[]),interesse])];
+      await ref.set({email,interesses:ints,aceite:true,atualizadoEm:new Date().toISOString()});return}}
+  throw new Error('Para entrar na lista, abra o FloraIA conectada à sua conta.')}
+
+/* ---------- compra ---------- */
+async function comprar(id){const o=oferta(id);if(!o)return;
+  if(o.acao==='gratis'){location.hash='inicio';return}
+  if(o.acao==='lista'){lista(id);return}
+  if(!SITE){lista(id);return}                                   // no Claude não há pagamento: vira aviso de abertura
+  if(completo()&&!(DONA&&ST.simular))return dlg('Você já tem acesso completo','Seu Flora Essencial está ativo'+(EU&&EU.expira?' até '+new Date(EU.expira).toLocaleDateString('pt-BR'):'')+'.',[['Continuar bordando',()=>location.hash='inicio']]);
+  dlg('Abrindo o pagamento…','Você vai para um ambiente de pagamento seguro (cartão, Pix ou boleto).',[]);
+  try{const r=await fetch('/api/checkout',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({oferta:id})});
+    const j=await r.json();if(!r.ok||!j.url)throw new Error(j.erro);location.href=j.url}
+  catch(e){dlg('Não foi possível abrir o pagamento',e.message||'Tente de novo em instantes.',[['Fechar',null]])}}
+
+/* ---------- código do kit ---------- */
+$p('#plAtiva').addEventListener('submit',async e=>{e.preventDefault();const m=$p('#plAtivaMsg'),c=$p('#plCod').value.trim().toUpperCase();
+  if(!SITE){m.textContent='A ativação pelo código acontece no site do FloraIA, junto com o kit.';return}
+  if(c.length<6){m.textContent='Confira o código: ele está no cartão dentro da caixa.';return}
+  m.textContent='Conferindo…';
+  try{const r=await fetch('/api/ativar',{method:'POST',credentials:'same-origin',headers:{'Content-Type':'application/json'},body:JSON.stringify({codigo:c})});const j=await r.json();
+    if(!r.ok)throw new Error(j.erro);m.textContent=j.mensagem||'Código ativado!';$p('#plCod').value='';await carregarEu(true)}
+  catch(err){m.textContent=err.message||'Não foi possível ativar agora.'}});
+
+/* ---------- regras de acesso usadas pelo resto do app ---------- */
+function upsell(kind){
+  const txt={risco:['Você usou os '+CFG.gratis.riscos+' moldes do plano grátis','Com o Flora Essencial você baixa os moldes que quiser durante 12 meses.'],
+    passo:['Você usou o passo a passo do plano grátis','Com o Flora Essencial o Laboratório de cores gera quantos passo a passos você quiser.'],
+    aula:['Esta vídeo-aula faz parte do Flora Essencial','No plano grátis você assiste às três aulas de preparação. As outras abrem com o Essencial ou com o kit.'],
+    etapa:['Esta etapa faz parte do Flora Essencial','No plano grátis você faz a preparação e o nó francês. O restante da trilha abre com o Essencial ou com o kit.'],
+    ponto:['Este ponto faz parte do Flora Essencial','No plano grátis você aprende o nó francês. Os outros oito pontos abrem com o Essencial ou com o kit.']}[kind]||['Isso faz parte do Flora Essencial',''];
+  dlg(txt[0],txt[1],[['Ver ofertas',verPlanos],['Agora não',null,true]])}
+async function gate(kind,key){if(completo())return true;
+  const list=kind==='passo'?ST.passos:ST.riscos,lim=kind==='passo'?CFG.gratis.passos:CFG.gratis.riscos;key=String(key).slice(0,160);
+  if(list.includes(key))return true;
+  if(list.length>=lim){upsell(kind);return false}
+  list.push(key);save();return true}
+const aula=id=>completo()||CFG.gratis.aulas.includes(id);
+const etapa=id=>completo()||CFG.gratis.etapas.includes(id);
+const ponto=id=>completo()||CFG.gratis.pontos.includes(id);
+const criarRisco=()=>!SITE;                                     // gerador por foto: fora da venda; só no Claude (piloto)
+
+/* ---------- telas ---------- */
+function renderCards(){const P=plano();
+  $p('#plCardsEl').innerHTML=CFG.ofertas.map(o=>{const cur=(o.id==='gratis'&&P==='gratis')||(o.id==='essencial'&&P==='completo'&&SITE);
+    return `<div class="pl-card${o.hi?' pl-hi':''}${cur?' cur':''}">${o.selo?`<span class="tag">${esc(o.selo)}</span>`:''}<h3>${esc(o.nome)}</h3><div class="pr">${esc(o.preco)}<small>${esc(o.nota)}</small></div><p class="para">${esc(o.para)}</p><ul>${o.itens.map(i=>`<li>${esc(i)}</li>`).join('')}${o.nao.map(i=>`<li class="no">Sem ${esc(i.charAt(0).toLowerCase()+i.slice(1))}</li>`).join('')}</ul><button type="button" class="${o.hi||o.acao==='comprar'?'':'ghost'}" data-oferta="${o.id}"${cur?' disabled':''}>${cur?'Seu acesso atual':esc(o.cta)}</button></div>`}).join('');
+  $p('#plCurTxt').textContent='Pagamento único. Sem mensalidade e sem renovação automática.'+(P==='completo'?' Seu acesso: '+nomePlano()+'.':'');
+  renderDona()}
+function renderDona(){const box=$p('#plDona');if(!DONA){box.classList.add('hide');return}
+  const e=CFG.empresa,pend=[];
+  if(!CFG.precosAprovados)pend.push('Preços e nomes das ofertas são a sugestão do plano comercial, ainda não aprovados.');
+  if(!e.razao||!e.cnpj)pend.push('Nome do responsável e CNPJ (aparecem nos Termos e na Privacidade).');
+  if(!e.email)pend.push('E-mail de contato para dúvidas, reembolso e pedidos de dados (LGPD).');
+  pend.push('Revisão jurídica dos Termos de uso e da Política de privacidade.');
+  if(!SITE)pend.push('Pagamento só funciona no site próprio (servidor com Stripe). Aqui no Claude a compra vira lista de espera.');
+  box.innerHTML=`<b>Só você vê este quadro.</b> Pendências antes de vender:<ul>${pend.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>
+    <span>Ver o app como:</span><div class="af-chips"><button type="button" class="af-chip" data-sim="" aria-pressed="${!ST.simular}">Normal</button><button type="button" class="af-chip" data-sim="gratis" aria-pressed="${ST.simular==='gratis'}">Aluna do plano grátis</button><button type="button" class="af-chip" data-sim="completo" aria-pressed="${ST.simular==='completo'}">Aluna com acesso completo</button></div>`;
+  box.classList.remove('hide');
+  box.querySelectorAll('[data-sim]').forEach(b=>b.onclick=()=>{ST.simular=b.dataset.sim;if(ST.simular==='gratis'){ST.riscos=[];ST.passos=[]}save()})}
+function bar(n,max,l){return `<div><div class="row"><span>${l}</span><b>${n} de ${max}</b></div><div class="af-bar"><i style="width:${Math.min(100,n/max*100)}%"></i></div></div>`}
+function renderAteli(){const box=$p('#atPlano');if(!box)return;const P=plano();
+  box.innerHTML=P==='completo'
+   ?`<div class="plq"><div class="row"><b style="font-size:18px">${esc(nomePlano())}</b>${SITE&&EU&&EU.expira?`<span class="muted">até ${new Date(EU.expira).toLocaleDateString('pt-BR')}</span>`:''}</div><p class="muted" style="margin:0">Trilha, vídeo-aulas, pontos, moldes e Laboratório liberados.</p></div>`
+   :`<div class="plq"><div class="row"><b style="font-size:18px">Primeiro Ponto (grátis)</b><a href="#planos" class="hdrplan" style="min-height:0" data-plgo>Ver ofertas</a></div>${bar(ST.riscos.length,CFG.gratis.riscos,'Moldes baixados')}${bar(ST.passos.length,CFG.gratis.passos,'Passo a passo do Laboratório')}<div class="row"><span>Trilha e vídeo-aulas</span><span class="muted">preparação e nó francês</span></div></div>`;
+  box.querySelectorAll('[data-plgo]').forEach(a=>a.onclick=e=>{e.preventDefault();verPlanos()});
+  const pr=document.querySelector('a[href="#prompt"].af-card');if(pr)pr.classList.toggle('hide',!DONA)}
+
+/* ---------- Termos de uso e Política de privacidade ---------- */
+function renderLegal(){const e=CFG.empresa,resp=[e.razao,e.cnpj&&'CNPJ '+e.cnpj,e.endereco].filter(Boolean).join(' · ')||e.marca;
+  const contato=e.email?`pelo e-mail <a href="mailto:${esc(e.email)}">${esc(e.email)}</a>`:'pelos canais oficiais do '+esc(e.marca);
+  $p('#lgBox').innerHTML=`<h1 style="font-size:clamp(28px,4vw,38px)">Termos de uso e privacidade</h1>
+  <p class="lg-aviso">Versão de ${new Date(2026,11,9).toLocaleDateString('pt-BR')}. Responsável: ${esc(resp)}. Dúvidas ${contato}.</p>
+  <h2 id="lg-termos">Termos de uso</h2>
+  <p><b>O que é.</b> O FloraIA é um aplicativo para aprender bordado livre com aulas, riscos, simulações de cor e acompanhamento do seu progresso.</p>
+  <p><b>Acesso.</b> O plano grátis libera parte do conteúdo. O Flora Essencial e os kits liberam o app inteiro por 12 meses a partir da confirmação do pagamento ou da ativação do código do kit. Não há cobrança automática ao final.</p>
+  <p><b>Arrependimento.</b> Em compras pela internet você pode desistir em até 7 dias da compra (do recebimento, no caso do kit físico), com reembolso integral, conforme o art. 49 do Código de Defesa do Consumidor.</p>
+  <p><b>Conteúdo.</b> Aulas, vídeos, textos e riscos são de autoria do Jardim de Pontos e estão protegidos por direito autoral. Você pode bordá-los e vender as peças que bordar. Não é permitido revender, redistribuir ou publicar os arquivos dos riscos e das aulas.</p>
+  <p><b>Simulações.</b> Prévias coloridas são simulações digitais, não fotos de peças bordadas. Pontos, cores e tempos são sugestões.</p>
+  <p><b>Uso pessoal.</b> A conta é individual. Para manter o serviço seguro, podemos suspender contas usadas para copiar ou revender o conteúdo.</p>
+  <h2 id="lg-privacidade">Política de privacidade</h2>
+  <p><b>Quais dados usamos.</b> Seu e-mail (para entrar, receber o acesso e avisos que você pediu), seu progresso na trilha, favoritos, meadas e projetos de cor (para guardar sua evolução) e os dados da compra (valor, data e situação). O pagamento é feito na Stripe: não recebemos nem guardamos o número do seu cartão.</p>
+  <p><b>Para quê.</b> Para entregar o app e o kit, liberar e manter o seu acesso, responder seus pedidos e avisar sobre o que você pediu (como a lista de espera). Base legal: execução do contrato e, para os avisos, o seu consentimento (LGPD, art. 7º, I e V).</p>
+  <p><b>Com quem compartilhamos.</b> Só com quem ajuda a prestar o serviço: processamento de pagamento (Stripe), envio de e-mail (Resend) e hospedagem. Não vendemos seus dados.</p>
+  <p><b>Fotos.</b> Fotos que você envia para análise ou para criar riscos são usadas só para isso. Recursos com fotos fora do aparelho só serão abertos com aviso próprio e prazo de guarda definido.</p>
+  <p><b>Seus direitos.</b> Você pode pedir acesso, correção, cópia ou exclusão dos seus dados e sair de qualquer lista de aviso a qualquer momento, ${contato}.</p>
+  <p><b>Guarda.</b> Mantemos os dados enquanto a conta estiver ativa e pelo prazo exigido por lei para registros de compra.</p>
+  <p class="muted"><a href="#planos">Voltar para as ofertas</a></p>`;
+  const alvo=sessionStorage.getItem('lg-alvo');if(alvo){sessionStorage.removeItem('lg-alvo');setTimeout(()=>document.getElementById('lg-'+alvo)?.scrollIntoView(),60)}}
+
+document.addEventListener('click',e=>{const b=e.target.closest('[data-oferta]');if(b){e.preventDefault();comprar(b.dataset.oferta);return}
+  const l=e.target.closest('[data-lista]');if(l){e.preventDefault();lista(l.dataset.lista);return}
+  const g=e.target.closest('[data-lg]');if(g){try{sessionStorage.setItem('lg-alvo',g.dataset.lg)}catch(err){}if(location.hash==='#legal')renderLegal()}
+  const v=e.target.closest('[data-plgo]');if(v&&v.closest('#v-planos')){e.preventDefault();verPlanos()}});
+addEventListener('flora-plano',()=>{renderCards();renderAteli()});
+addEventListener('hashchange',()=>{if(location.hash==='#ateli')renderAteli();if(location.hash==='#planos')renderCards();if(location.hash==='#legal')renderLegal();
+  if(location.hash==='#prompt'&&!DONA)location.replace('#inicio')});
+
+/* ---------- quem é a aluna: site (servidor) ou Claude ---------- */
+async function carregarEu(forcar){if(!SITE)return;try{EU=await SITE.eu(forcar);DONA=!!(EU&&EU.admin)}catch(e){EU=null}save()}
+(async()=>{try{
+  if(SITE){await carregarEu();return}
+  if(!NO_CLAUDE)return;
+  const [db,user]=await Promise.all([claude.use('db'),claude.use('user')]);
+  try{DONA=!!(user&&user.isOwner&&await user.isOwner())}catch(e){}
+  if(db&&user){const id=await user.id();if(id){REF=db.doc('data/users/'+id+'/acesso');const sn=await REF.get();
+    if(sn&&sn.exists){const d=sn.data()||{};for(const k of ['riscos','passos','listas'])(d[k]||[]).forEach(x=>{if(typeof x==='string'&&!ST[k].includes(x))ST[k].push(x)})}}}
+  save()}catch(e){}})();
+
+renderCards();document.readyState==='loading'?addEventListener('DOMContentLoaded',renderAteli):renderAteli();
+window.PLANO={gate,aula,etapa,ponto,upsell,criarRisco,lista,completo,atual:()=>plano(),dona:()=>DONA,ofertas:CFG.ofertas};
+}
+</script>

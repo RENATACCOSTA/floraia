@@ -1,0 +1,48 @@
+# Publicação no Render (render.com): Web Service com Docker e disco persistente para o banco.
+services:
+  - type: web
+    name: atelie-flora
+    runtime: docker
+    plan: starter
+    healthCheckPath: /saude
+    disk:
+      name: dados
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: BASE_URL
+        sync: false
+      - key: CHECKOUT_PROVIDER
+        value: stripe
+      - key: STRIPE_SECRET_KEY
+        sync: false
+      - key: STRIPE_WEBHOOK_SECRET
+        sync: false
+      - key: STRIPE_PRICE_ESSENCIAL
+        sync: false
+      - key: STRIPE_PRICE_KIT
+        sync: false
+      - key: STRIPE_PRICE_PRESENTE
+        sync: false
+      - key: STRIPE_SHIPPING_RATE
+        sync: false
+      - key: CONTATO_EMAIL
+        sync: false
+      - key: EMPRESA_NOME
+        sync: false
+      - key: EMPRESA_CNPJ
+        sync: false
+      - key: RESEND_API_KEY
+        sync: false
+      - key: EMAIL_FROM
+        sync: false
+      - key: ADMIN_EMAILS
+        sync: false
+      - key: PRECO_ESSENCIAL_TEXTO
+        sync: false
+      - key: PRECO_KIT_TEXTO
+        sync: false
+      - key: PRECO_PRESENTE_TEXTO
+        sync: false

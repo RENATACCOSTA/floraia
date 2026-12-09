@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Checkout de TESTE · FloraIA</title><link rel="stylesheet" href="/plataforma/estilo.css"></head>
+<body><main class="wrap">
+  <div class="card teste">
+    <h1>Checkout de teste</h1>
+    <p>Esta página só existe com <code>CHECKOUT_PROVIDER=teste</code>. Nada é cobrado. Cada botão envia ao servidor o mesmo tipo de evento que o Stripe enviaria.</p>
+    <p class="muted" id="cid"></p>
+    <button id="pagar" type="button">Simular pagamento aprovado (cartão)</button>
+    <button id="pix" type="button" class="ghost">Simular Pix pendente</button>
+    <button id="pixok" type="button" class="ghost">Simular Pix confirmado depois</button>
+    <button id="dup" type="button" class="ghost">Reenviar o último evento (duplicado)</button>
+    <button id="reemb" type="button" class="ghost">Simular reembolso</button>
+    <pre id="log" class="muted" style="white-space:pre-wrap"></pre>
+    <a class="btn" id="seguir" href="#">Ir para a página de sucesso</a>
+  </div>
+</main>
+<script>
+  const id = new URLSearchParams(location.search).get('id'), log = document.getElementById('log'); let ultimo = null;
+  document.getElementById('cid').textContent = 'Compra de teste: ' + id;
+  document.getElementById('seguir').href = '/compra/sucesso?sid=' + encodeURIComponent(id);
+  async function ev(tipo, extra = {}) {
+    const r = await fetch('/api/teste/evento', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ compra: id, tipo, ...extra }) });
+    const j = await r.json(); if (!extra.repetirDe) ultimo = { tipo, evento: j.evento }; log.textContent += `${tipo} → ${j.resultado || j.erro}\n`;
+  }
+  document.getElementById('pagar').onclick = () => ev('checkout.session.completed');
+  document.getElementById('pix').onclick = () => ev('checkout.session.completed', { pendente: true });
+  document.getElementById('pixok').onclick = () => ev('checkout.session.async_payment_succeeded');
+  document.getElementById('dup').onclick = () => ultimo ? ev(ultimo.tipo, { repetirDe: ultimo.evento }) : null;
+  document.getElementById('reemb').onclick = () => ev('charge.refunded');
+</script></body></html>

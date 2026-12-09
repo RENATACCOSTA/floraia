@@ -1,1 +1,4033 @@
-{"versao": 2, "nota": "Prévias são simulações digitais, não fotos de peças bordadas.", "riscos": [{"id": "jdp", "n": 0, "titulo": "Jardim dos Pontos (mostruário)", "categoria": "Mostruário de pontos", "nivel": "Intermediário", "nivel_n": 2, "tempo": "cerca de 8 a 12 h (estimativa)", "tempo_estimado": true, "elementos": [{"nome": "Pétala 1", "ponto": "Ponto atrás", "cor": "grafite", "fios": "2 fios", "pag": ""}, {"nome": "Pétala 2", "ponto": "Ponto margarida (pontinho pétala)", "cor": "rosa-antigo", "fios": "2 fios", "pag": ""}, {"nome": "Pétala 3", "ponto": "Ponto haste", "cor": "verde-musgo", "fios": "2 fios", "pag": ""}, {"nome": "Pétala 4", "ponto": "Nó francês", "cor": "amarelo-manteiga", "fios": "2 fios", "pag": ""}, {"nome": "Pétala 5", "ponto": "Ponto paralelo (alinhavo)", "cor": "azul-céu", "fios": "2 fios", "pag": ""}, {"nome": "Pétala 6", "ponto": "Ponto pirulito", "cor": "verde-folha", "fios": "2 fios", "pag": ""}, {"nome": "Pétala 7", "ponto": "Ponto cheio", "cor": "lilás", "fios": "2 fios", "pag": ""}, {"nome": "Pétala 8", "ponto": "Ponto corrente", "cor": "terracota", "fios": "2 fios", "pag": ""}, {"nome": "Pétala 9", "ponto": "Tassel (franjinha)", "cor": "rosa-antigo", "fios": "2 fios", "pag": ""}, {"nome": "Pétala 10", "ponto": "Rosa tecida", "cor": "vermelho", "fios": "2 fios", "pag": ""}, {"nome": "Pétala 11", "ponto": "Folha (ponto espinha)", "cor": "verde-folha", "fios": "2 fios", "pag": ""}, {"nome": "Letreiro central", "ponto": "Ponto haste", "cor": "rosa-antigo", "fios": "2 fios", "pag": ""}, {"nome": "Contorno das pétalas", "ponto": "Ponto atrás", "cor": "marrom", "fios": "2 fios", "pag": ""}], "cores": [{"nome": "grafite", "hex": "#4b4b52"}, {"nome": "rosa-antigo", "hex": "#c4878d"}, {"nome": "verde-musgo", "hex": "#66773c"}, {"nome": "amarelo-manteiga", "hex": "#efcf6e"}, {"nome": "azul-céu", "hex": "#86b3d6"}, {"nome": "verde-folha", "hex": "#6f9a52"}, {"nome": "lilás", "hex": "#ab90c8"}, {"nome": "terracota", "hex": "#c26f4d"}, {"nome": "vermelho", "hex": "#b8353a"}, {"nome": "marrom", "hex": "#7b5135"}], "dica": "Borde uma pétala por vez, na ordem das vídeo-aulas: cada uma treina um ponto. Deixe o contorno por último.", "pagina_livro": null, "aula": "#aulas", "arquivos": {"pdf": "riscos/jardim-dos-pontos-A4.pdf", "previa": "riscos/jardim-dos-pontos-p.jpg", "simulacao": "riscos/jardim-dos-pontos-s.jpg", "risco": "riscos/jardim-dos-pontos.jpg", "cor": "riscos/jardim-dos-pontos-c.jpg"}, "origem": "Mostruário Jardim dos Pontos, de Renata Cerqueira da Costa"}, {"id": "jp-04", "n": 4, "titulo": "Tulipas", "categoria": "Flores e folhagens", "nivel": "Fácil", "nivel_n": 1, "tempo": "2 h", "elementos": [{"nome": "Flores", "ponto": "Ponto cheio", "cor": "rosa-antigo", "fios": "2 fios", "pag": "24"}, {"nome": "Caules", "ponto": "Ponto haste", "cor": "verde-folha", "fios": "2 fios", "pag": "22"}, {"nome": "Folhas", "ponto": "Ponto cheio", "cor": "verde-folha", "fios": "2 fios", "pag": "24"}], "cores": [{"nome": "rosa-antigo", "hex": "#c4878d"}, {"nome": "verde-folha", "hex": "#6f9a52"}], "dica": "Bordar primeiro a pétala do fundo, depois as da frente.", "pagina_livro": 46, "arquivos": {"pdf": "riscos/livro/04.pdf", "previa": "riscos/livro/04-p.jpg", "simulacao": "riscos/livro/04-s.jpg", "risco": "riscos/livro/04.svg", "cor": "riscos/livro/04-c.svg", "preenchido": "riscos/livro/04-f.jpg"}, "origem": "Livro Jardim de Pontos, de Renata Cerqueira da Costa (2026)"}, {"id": "jp-05", "n": 5, "titulo": "Cacto no vaso", "categoria": "Flores e folhagens", "nivel": "Fácil", "nivel_n": 1, "tempo": "2 h", "elementos": [{"nome": "Cacto", "ponto": "Ponto cheio", "cor": "verde-folha", "fios": "2 fios", "pag": "24"}, {"nome": "Vaso", "ponto": "Ponto atrás", "cor": "terracota", "fios": "2 fios", "pag": "20"}, {"nome": "Flor", "ponto": "Nó francês", "cor": "rosa-antigo", "fios": "3 fios", "pag": "26"}], "cores": [{"nome": "verde-folha", "hex": "#6f9a52"}, {"nome": "terracota", "hex": "#c26f4d"}, {"nome": "rosa-antigo", "hex": "#c4878d"}], "dica": "Use o ponto cheio sempre na mesma direção em cada parte.", "pagina_livro": 48, "arquivos": {"pdf": "riscos/livro/05.pdf", "previa": "riscos/livro/05-p.jpg", "simulacao": "riscos/livro/05-s.jpg", "risco": "riscos/livro/05.svg", "cor": "riscos/livro/05-c.svg", "preenchido": "riscos/livro/05-f.jpg"}, "origem": "Livro Jardim de Pontos, de Renata Cerqueira da Costa (2026)"}, {"id": "jp-18", "n": 18, "titulo": "Dente-de-leão", "categoria": "Flores e folhagens", "nivel": "Intermediário", "nivel_n": 2, "tempo": "2 a 3 h", "elementos": [{"nome": "Haste", "ponto": "Ponto haste", "cor": "verde-musgo", "fios": "2 fios", "pag": "22"}, {"nome": "Folhas", "ponto": "Ponto espinha de peixe", "cor": "verde-musgo", "fios": "2 fios", "pag": "28"}, {"nome": "Raios", "ponto": "Ponto atrás", "cor": "branco", "fios": "1 fio", "pag": "20"}, {"nome": "Miolo", "ponto": "Nó francês", "cor": "amarelo-manteiga", "fios": "3 fios", "pag": "26"}], "cores": [{"nome": "verde-musgo", "hex": "#66773c"}, {"nome": "branco", "hex": "#fdfcf8"}, {"nome": "amarelo-manteiga", "hex": "#efcf6e"}], "dica": "Em tecido transparente, use 1 fio e finalize o avesso com cuidado.", "pagina_livro": 74, "arquivos": {"pdf": "riscos/livro/18.pdf", "previa": "riscos/livro/18-p.jpg", "simulacao": "riscos/livro/18-s.jpg", "risco": "riscos/livro/18.svg", "cor": "riscos/livro/18-c.svg", "preenchido": "riscos/livro/18-f.jpg"}, "origem": "Livro Jardim de Pontos, de Renata Cerqueira da Costa (2026)"}, {"id": "jp-42", "n": 42, "titulo": "Árvore de Natal", "categoria": "Natal", "nivel": "Intermediário", "nivel_n": 2, "tempo": "3 h", "elementos": [{"nome": "Árvore", "ponto": "Ponto cheio", "cor": "verde-folha", "fios": "2 fios", "pag": "24"}, {"nome": "Estrela", "ponto": "Ponto cheio", "cor": "amarelo-manteiga", "fios": "2 fios", "pag": "24"}, {"nome": "Guirlanda", "ponto": "Ponto zigue-zague (chevron)", "cor": "branco", "fios": "2 fios", "pag": "33"}, {"nome": "Enfeites", "ponto": "Nó francês", "cor": "vermelho", "fios": "3 fios", "pag": "26"}], "cores": [{"nome": "verde-folha", "hex": "#6f9a52"}, {"nome": "amarelo-manteiga", "hex": "#efcf6e"}, {"nome": "branco", "hex": "#fdfcf8"}, {"nome": "vermelho", "hex": "#b8353a"}], "dica": "Bordar a árvore de cima para baixo, uma camada por vez.", "pagina_livro": 126, "arquivos": {"pdf": "riscos/livro/42.pdf", "previa": "riscos/livro/42-p.jpg", "simulacao": "riscos/livro/42-s.jpg", "risco": "riscos/livro/42.svg", "cor": "riscos/livro/42-c.svg", "preenchido": "riscos/livro/42-f.jpg"}, "origem": "Livro Jardim de Pontos, de Renata Cerqueira da Costa (2026)"}, {"id": "jp-44", "n": 44, "titulo": "Floco de neve", "categoria": "Natal", "nivel": "Intermediário", "nivel_n": 2, "tempo": "3 h", "elementos": [{"nome": "Braços", "ponto": "Ponto haste", "cor": "azul-céu", "fios": "2 fios", "pag": "22"}, {"nome": "Folhinhas", "ponto": "Ponto de mosca", "cor": "azul-céu", "fios": "2 fios", "pag": "32"}, {"nome": "Brilhos", "ponto": "Ponto atrás", "cor": "branco", "fios": "2 fios", "pag": "20"}], "cores": [{"nome": "azul-céu", "hex": "#86b3d6"}, {"nome": "branco", "hex": "#fdfcf8"}], "dica": "Borde um braço por vez, sempre do centro para a ponta.", "pagina_livro": 130, "arquivos": {"pdf": "riscos/livro/44.pdf", "previa": "riscos/livro/44-p.jpg", "simulacao": "riscos/livro/44-s.jpg", "risco": "riscos/livro/44.svg", "cor": "riscos/livro/44-c.svg", "preenchido": "riscos/livro/44-f.jpg"}, "origem": "Livro Jardim de Pontos, de Renata Cerqueira da Costa (2026)"}, {"id": "jp-52", "n": 52, "titulo": "Casinha com neve", "categoria": "Natal", "nivel": "Avançado", "nivel_n": 3, "tempo": "4 a 5 h", "elementos": [{"nome": "Casa", "ponto": "Ponto atrás", "cor": "grafite", "fios": "2 fios", "pag": "20"}, {"nome": "Telhado", "ponto": "Ponto cheio", "cor": "branco", "fios": "2 fios", "pag": "24"}, {"nome": "Janela", "ponto": "Ponto cheio", "cor": "amarelo-manteiga", "fios": "2 fios", "pag": "24"}], "cores": [{"nome": "grafite", "hex": "#4b4b52"}, {"nome": "branco", "hex": "#fdfcf8"}, {"nome": "amarelo-manteiga", "hex": "#efcf6e"}], "dica": "Linhas retas primeiro: telhado, parede e porta.", "pagina_livro": 146, "arquivos": {"pdf": "riscos/livro/52.pdf", "previa": "riscos/livro/52-p.jpg", "simulacao": "riscos/livro/52-s.jpg", "risco": "riscos/livro/52.svg", "cor": "riscos/livro/52-c.svg", "preenchido": "riscos/livro/52-f.jpg"}, "origem": "Livro Jardim de Pontos, de Renata Cerqueira da Costa (2026)"}, {"id": "jp-57", "n": 57, "titulo": "Passarinho no galho", "categoria": "Bichinhos, frutas e mais", "nivel": "Fácil", "nivel_n": 1, "tempo": "2 a 3 h", "elementos": [{"nome": "Passarinho", "ponto": "Ponto cheio", "cor": "azul-céu", "fios": "2 fios", "pag": "24"}, {"nome": "Asa", "ponto": "Ponto atrás", "cor": "grafite", "fios": "2 fios", "pag": "20"}, {"nome": "Galho", "ponto": "Ponto haste", "cor": "marrom", "fios": "2 fios", "pag": "22"}, {"nome": "Folhas", "ponto": "Pontinho pétala (margarida)", "cor": "verde-folha", "fios": "2 fios", "pag": "25"}], "cores": [{"nome": "azul-céu", "hex": "#86b3d6"}, {"nome": "grafite", "hex": "#4b4b52"}, {"nome": "marrom", "hex": "#7b5135"}, {"nome": "verde-folha", "hex": "#6f9a52"}], "dica": "Borde o galho por último: ele cobre as pontas dos fios.", "pagina_livro": 158, "arquivos": {"pdf": "riscos/livro/57.pdf", "previa": "riscos/livro/57-p.jpg", "simulacao": "riscos/livro/57-s.jpg", "risco": "riscos/livro/57.svg", "cor": "riscos/livro/57-c.svg", "preenchido": "riscos/livro/57-f.jpg"}, "origem": "Livro Jardim de Pontos, de Renata Cerqueira da Costa (2026)"}, {"id": "jp-63", "n": 63, "titulo": "Casal de passarinhos", "categoria": "Bichinhos, frutas e mais", "nivel": "Intermediário", "nivel_n": 2, "tempo": "4 h", "elementos": [{"nome": "Passarinhos", "ponto": "Ponto cheio", "cor": "azul-céu", "fios": "2 fios", "pag": "24"}, {"nome": "Asas", "ponto": "Ponto atrás", "cor": "grafite", "fios": "2 fios", "pag": "20"}, {"nome": "Galho", "ponto": "Ponto haste", "cor": "marrom", "fios": "2 fios", "pag": "22"}], "cores": [{"nome": "azul-céu", "hex": "#86b3d6"}, {"nome": "grafite", "hex": "#4b4b52"}, {"nome": "marrom", "hex": "#7b5135"}], "dica": "Use tons diferentes para cada passarinho.", "pagina_livro": 170, "arquivos": {"pdf": "riscos/livro/63.pdf", "previa": "riscos/livro/63-p.jpg", "simulacao": "riscos/livro/63-s.jpg", "risco": "riscos/livro/63.svg", "cor": "riscos/livro/63-c.svg", "preenchido": "riscos/livro/63-f.jpg"}, "origem": "Livro Jardim de Pontos, de Renata Cerqueira da Costa (2026)"}, {"id": "jp-66", "n": 66, "titulo": "Veleiro", "categoria": "Bichinhos, frutas e mais", "nivel": "Intermediário", "nivel_n": 2, "tempo": "3 a 4 h", "elementos": [{"nome": "Velas", "ponto": "Ponto cheio", "cor": "branco", "fios": "2 fios", "pag": "24"}, {"nome": "Casco", "ponto": "Ponto cheio", "cor": "azul-céu", "fios": "2 fios", "pag": "24"}, {"nome": "Ondas", "ponto": "Ponto corrente", "cor": "azul-céu", "fios": "2 fios", "pag": "27"}], "cores": [{"nome": "branco", "hex": "#fdfcf8"}, {"nome": "azul-céu", "hex": "#86b3d6"}], "dica": "Velas em ponto cheio na mesma direção, mastro em ponto haste.", "pagina_livro": 176, "arquivos": {"pdf": "riscos/livro/66.pdf", "previa": "riscos/livro/66-p.jpg", "simulacao": "riscos/livro/66-s.jpg", "risco": "riscos/livro/66.svg", "cor": "riscos/livro/66-c.svg", "preenchido": "riscos/livro/66-f.jpg"}, "origem": "Livro Jardim de Pontos, de Renata Cerqueira da Costa (2026)"}, {"id": "jp-70", "n": 70, "titulo": "Casinha no jardim", "categoria": "Bichinhos, frutas e mais", "nivel": "Avançado", "nivel_n": 3, "tempo": "5 h", "elementos": [{"nome": "Casa", "ponto": "Ponto atrás", "cor": "grafite", "fios": "2 fios", "pag": "20"}, {"nome": "Telhado", "ponto": "Ponto cheio", "cor": "terracota", "fios": "2 fios", "pag": "24"}, {"nome": "Flores", "ponto": "Pontinho pétala (margarida)", "cor": "rosa-antigo", "fios": "2 fios", "pag": "25"}, {"nome": "Grama", "ponto": "Ponto haste", "cor": "verde-folha", "fios": "2 fios", "pag": "22"}], "cores": [{"nome": "grafite", "hex": "#4b4b52"}, {"nome": "terracota", "hex": "#c26f4d"}, {"nome": "rosa-antigo", "hex": "#c4878d"}, {"nome": "verde-folha", "hex": "#6f9a52"}], "dica": "Defina primeiro as linhas retas do telhado e da porta.", "pagina_livro": 184, "arquivos": {"pdf": "riscos/livro/70.pdf", "previa": "riscos/livro/70-p.jpg", "simulacao": "riscos/livro/70-s.jpg", "risco": "riscos/livro/70.svg", "cor": "riscos/livro/70-c.svg", "preenchido": "riscos/livro/70-f.jpg"}, "origem": "Livro Jardim de Pontos, de Renata Cerqueira da Costa (2026)"}, {"id": "jp-72", "n": 72, "titulo": "Casinha de passarinho", "categoria": "Bichinhos, frutas e mais", "nivel": "Avançado", "nivel_n": 3, "tempo": "4 a 5 h", "elementos": [{"nome": "Casa", "ponto": "Ponto atrás", "cor": "marrom", "fios": "2 fios", "pag": "20"}, {"nome": "Telhado", "ponto": "Ponto cheio", "cor": "terracota", "fios": "2 fios", "pag": "24"}, {"nome": "Passarinho", "ponto": "Ponto cheio", "cor": "azul-céu", "fios": "2 fios", "pag": "24"}], "cores": [{"nome": "marrom", "hex": "#7b5135"}, {"nome": "terracota", "hex": "#c26f4d"}, {"nome": "azul-céu", "hex": "#86b3d6"}], "dica": "Linhas retas primeiro: parede, telhado e poste.", "pagina_livro": 188, "arquivos": {"pdf": "riscos/livro/72.pdf", "previa": "riscos/livro/72-p.jpg", "simulacao": "riscos/livro/72-s.jpg", "risco": "riscos/livro/72.svg", "cor": "riscos/livro/72-c.svg", "preenchido": "riscos/livro/72-f.jpg"}, "origem": "Livro Jardim de Pontos, de Renata Cerqueira da Costa (2026)"}], "nota_preenchido": "Versão preenchida: formas fechadas (pétalas, folhas, corpos) em ponto cheio; formas largas em cheio longo e curto; miolos em nós franceses; caules e linhas no ponto da ficha.", "selecao": "Seleção FloraIA, revisada pela Renata em 07/12/2026: Fácil 04, 05 e 57; Intermediário 18, 42, 44, 63 e 66; Avançado 52, 70 e 72; mais o mostruário Jardim dos Pontos. Os outros riscos do livro estão em acervo/riscos-fora-da-selecao."}
+{
+ "versao": 2,
+ "nota": "Prévias são simulações digitais, não fotos de peças bordadas.",
+ "riscos": [
+  {
+   "id": "jdp",
+   "n": 0,
+   "titulo": "Jardim dos Pontos (mostruário)",
+   "categoria": "Mostruário de pontos",
+   "nivel": "Intermediário",
+   "nivel_n": 2,
+   "tempo": "cerca de 8 a 12 h (estimativa)",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Pétala 1",
+     "ponto": "Ponto atrás",
+     "cor": "grafite",
+     "fios": "2 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Pétala 2",
+     "ponto": "Ponto margarida (pontinho pétala)",
+     "cor": "rosa-antigo",
+     "fios": "2 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Pétala 3",
+     "ponto": "Ponto haste",
+     "cor": "verde-musgo",
+     "fios": "2 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Pétala 4",
+     "ponto": "Nó francês",
+     "cor": "amarelo-manteiga",
+     "fios": "2 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Pétala 5",
+     "ponto": "Ponto paralelo (alinhavo)",
+     "cor": "azul-céu",
+     "fios": "2 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Pétala 6",
+     "ponto": "Ponto pirulito",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Pétala 7",
+     "ponto": "Ponto cheio",
+     "cor": "lilás",
+     "fios": "2 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Pétala 8",
+     "ponto": "Ponto corrente",
+     "cor": "terracota",
+     "fios": "2 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Pétala 9",
+     "ponto": "Tassel (franjinha)",
+     "cor": "rosa-antigo",
+     "fios": "2 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Pétala 10",
+     "ponto": "Rosa tecida",
+     "cor": "vermelho",
+     "fios": "2 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Pétala 11",
+     "ponto": "Folha (ponto espinha)",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Letreiro central",
+     "ponto": "Ponto haste",
+     "cor": "rosa-antigo",
+     "fios": "2 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Contorno das pétalas",
+     "ponto": "Ponto atrás",
+     "cor": "marrom",
+     "fios": "2 fios",
+     "pag": ""
+    }
+   ],
+   "cores": [
+    {
+     "nome": "grafite",
+     "hex": "#4b4b52"
+    },
+    {
+     "nome": "rosa-antigo",
+     "hex": "#c4878d"
+    },
+    {
+     "nome": "verde-musgo",
+     "hex": "#66773c"
+    },
+    {
+     "nome": "amarelo-manteiga",
+     "hex": "#efcf6e"
+    },
+    {
+     "nome": "azul-céu",
+     "hex": "#86b3d6"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    },
+    {
+     "nome": "lilás",
+     "hex": "#ab90c8"
+    },
+    {
+     "nome": "terracota",
+     "hex": "#c26f4d"
+    },
+    {
+     "nome": "vermelho",
+     "hex": "#b8353a"
+    },
+    {
+     "nome": "marrom",
+     "hex": "#7b5135"
+    }
+   ],
+   "dica": "Borde uma pétala por vez, na ordem das vídeo-aulas: cada uma treina um ponto. Deixe o contorno por último.",
+   "pagina_livro": null,
+   "aula": "#aulas",
+   "arquivos": {
+    "pdf": "riscos/jardim-dos-pontos-A4.pdf",
+    "previa": "riscos/jardim-dos-pontos-p.jpg",
+    "simulacao": "riscos/jardim-dos-pontos-s.jpg",
+    "risco": "riscos/jardim-dos-pontos.jpg",
+    "cor": "riscos/jardim-dos-pontos-c.jpg"
+   },
+   "origem": "Mostruário Jardim dos Pontos, de Renata Cerqueira da Costa"
+  },
+  {
+   "id": "af-tulipa",
+   "n": 0,
+   "titulo": "Tulipa delicada",
+   "categoria": "Ateliê Flora",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "tempo": "1 a 2 h (estimativa)",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Pétalas",
+     "ponto": "Ponto cheio",
+     "cor": "rosa",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Base da flor",
+     "ponto": "Ponto cheio",
+     "cor": "framboesa",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Caule",
+     "ponto": "Ponto haste",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Ponto cheio",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "24"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "rosa",
+     "hex": "#ec7fa3"
+    },
+    {
+     "nome": "rosa-claro",
+     "hex": "#f3b3cb"
+    },
+    {
+     "nome": "framboesa",
+     "hex": "#c2486e"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#86993f"
+    }
+   ],
+   "dica": "Borde primeiro a pétala do meio, depois as laterais e por último a base, que fica por cima.",
+   "arquivos": {
+    "pdf": "riscos/atelie/tulipa.pdf",
+    "previa": "riscos/atelie/tulipa-b.jpg",
+    "simulacao": "riscos/atelie/tulipa-s.jpg",
+    "risco": "riscos/atelie/tulipa-risco.png",
+    "cor_preenchido": "riscos/atelie/tulipa-s.jpg"
+   },
+   "rotulos": {
+    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   },
+   "selo": "Motor novo",
+   "origem": "Ateliê Flora (Renata Cerqueira da Costa). Risco gerado pelo motor de traço novo (TEED) a partir da ilustração; revise antes de vender",
+   "colecao": "Ateliê Flora"
+  },
+  {
+   "id": "af-trio-tulipas",
+   "n": 0,
+   "titulo": "Trio de tulipas",
+   "categoria": "Ateliê Flora",
+   "nivel": "Intermediário",
+   "nivel_n": 2,
+   "tempo": "6 a 8 h (estimativa)",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Pétalas",
+     "ponto": "Ponto cheio degradê (longo e curto)",
+     "cor": "coral",
+     "fios": "2 fios",
+     "pag": "31"
+    },
+    {
+     "nome": "Caules",
+     "ponto": "Ponto haste",
+     "cor": "verde-oliva",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Ponto cheio degradê (longo e curto)",
+     "cor": "verde-oliva",
+     "fios": "2 fios",
+     "pag": "31"
+    },
+    {
+     "nome": "Raminhos",
+     "ponto": "Ponto haste",
+     "cor": "verde-escuro",
+     "fios": "1 fio",
+     "pag": "22"
+    },
+    {
+     "nome": "Florzinhas brancas",
+     "ponto": "Nó francês",
+     "cor": "branco",
+     "fios": "3 fios",
+     "pag": "26"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "framboesa",
+     "hex": "#c44a5c"
+    },
+    {
+     "nome": "coral",
+     "hex": "#e8836f"
+    },
+    {
+     "nome": "amarelo",
+     "hex": "#e8b24c"
+    },
+    {
+     "nome": "verde-oliva",
+     "hex": "#7f9440"
+    },
+    {
+     "nome": "verde-escuro",
+     "hex": "#55692e"
+    },
+    {
+     "nome": "branco",
+     "hex": "#f5f1e8"
+    }
+   ],
+   "dica": "Trabalhe cada pétala do fundo para a frente e mude de cor aos poucos, do centro para as bordas.",
+   "arquivos": {
+    "pdf": "riscos/atelie/trio-tulipas.pdf",
+    "previa": "riscos/atelie/trio-tulipas-b.jpg",
+    "simulacao": "riscos/atelie/trio-tulipas-s.jpg",
+    "risco": "riscos/atelie/trio-tulipas-risco.png",
+    "cor_preenchido": "riscos/atelie/trio-tulipas-s.jpg"
+   },
+   "rotulos": {
+    "sim": "Imagem de referência bordada (ilustrativa, não é foto de peça do ateliê)",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   },
+   "selo": "Motor novo",
+   "origem": "Ateliê Flora (Renata Cerqueira da Costa). Risco gerado pelo motor de traço novo (TEED) a partir da ilustração; revise antes de vender; os raminhos pedem ajuste à mão",
+   "colecao": "Ateliê Flora"
+  },
+  {
+   "id": "af-girassol",
+   "n": 0,
+   "titulo": "Girassol com abelha",
+   "categoria": "Ateliê Flora",
+   "nivel": "Intermediário",
+   "nivel_n": 2,
+   "tempo": "4 a 6 h (estimativa)",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Pétalas",
+     "ponto": "Ponto cheio",
+     "cor": "amarelo",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Miolo",
+     "ponto": "Nó francês",
+     "cor": "marrom",
+     "fios": "3 fios",
+     "pag": "26"
+    },
+    {
+     "nome": "Caule",
+     "ponto": "Ponto haste",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Ponto cheio",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Corpo da abelha",
+     "ponto": "Ponto cheio",
+     "cor": "amarelo",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Listras, antenas e patas",
+     "ponto": "Ponto atrás",
+     "cor": "marrom",
+     "fios": "1 fio",
+     "pag": "20"
+    },
+    {
+     "nome": "Asas",
+     "ponto": "Ponto atrás",
+     "cor": "azul-claro",
+     "fios": "1 fio",
+     "pag": "20"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "amarelo",
+     "hex": "#f2b631"
+    },
+    {
+     "nome": "marrom",
+     "hex": "#7a3f1d"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#5f9a32"
+    },
+    {
+     "nome": "azul-claro",
+     "hex": "#b7d4ee"
+    }
+   ],
+   "dica": "Faça o miolo por último: os nós franceses cobrem as pontas internas das pétalas.",
+   "arquivos": {
+    "pdf": "riscos/atelie/girassol-abelha.pdf",
+    "previa": "riscos/atelie/girassol-abelha-b.jpg",
+    "simulacao": "riscos/atelie/girassol-abelha-s.jpg",
+    "risco": "riscos/atelie/girassol-abelha-risco.png",
+    "cor_preenchido": "riscos/atelie/girassol-abelha-s.jpg"
+   },
+   "rotulos": {
+    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   },
+   "selo": "Motor novo",
+   "origem": "Ateliê Flora (Renata Cerqueira da Costa). Risco gerado pelo motor de traço novo (TEED) a partir da ilustração; revise antes de vender",
+   "colecao": "Ateliê Flora"
+  },
+  {
+   "id": "af-mar-surf",
+   "n": 0,
+   "titulo": "Mar e surf",
+   "categoria": "Ateliê Flora",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "tempo": "4 a 6 h (estimativa)",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Ondas",
+     "ponto": "Ponto corrente",
+     "cor": "azul",
+     "fios": "2 fios",
+     "pag": "27"
+    },
+    {
+     "nome": "Espuma da onda",
+     "ponto": "Nó francês",
+     "cor": "branco",
+     "fios": "3 fios",
+     "pag": "26"
+    },
+    {
+     "nome": "Linhas do mar",
+     "ponto": "Ponto haste",
+     "cor": "azul-claro",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Sol",
+     "ponto": "Ponto corrente em espiral",
+     "cor": "amarelo",
+     "fios": "2 fios",
+     "pag": "27"
+    },
+    {
+     "nome": "Raios do sol",
+     "ponto": "Ponto reto",
+     "cor": "amarelo",
+     "fios": "2 fios",
+     "pag": "21"
+    },
+    {
+     "nome": "Prancha",
+     "ponto": "Ponto corrente",
+     "cor": "laranja",
+     "fios": "2 fios",
+     "pag": "27"
+    },
+    {
+     "nome": "Listra da prancha",
+     "ponto": "Ponto haste",
+     "cor": "azul",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Hibisco",
+     "ponto": "Ponto haste",
+     "cor": "vermelho",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Pistilo",
+     "ponto": "Nó francês",
+     "cor": "amarelo",
+     "fios": "3 fios",
+     "pag": "26"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Ponto espinha de peixe",
+     "cor": "verde",
+     "fios": "2 fios",
+     "pag": "28"
+    },
+    {
+     "nome": "Gaivotas",
+     "ponto": "Ponto atrás",
+     "cor": "marrom",
+     "fios": "2 fios",
+     "pag": "20"
+    },
+    {
+     "nome": "Areia",
+     "ponto": "Ponto haste e nós franceses",
+     "cor": "areia",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Coqueiro",
+     "ponto": "Ponto haste no tronco, ponto atrás nas folhas",
+     "cor": "marrom e verde",
+     "fios": "2 fios",
+     "pag": "22"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "azul",
+     "hex": "#1f6fa8"
+    },
+    {
+     "nome": "azul-claro",
+     "hex": "#5fb0d8"
+    },
+    {
+     "nome": "branco",
+     "hex": "#f5f1e8"
+    },
+    {
+     "nome": "amarelo",
+     "hex": "#f2b631"
+    },
+    {
+     "nome": "laranja",
+     "hex": "#e8742a"
+    },
+    {
+     "nome": "vermelho",
+     "hex": "#e0473c"
+    },
+    {
+     "nome": "verde",
+     "hex": "#4f8a3a"
+    },
+    {
+     "nome": "marrom",
+     "hex": "#6b3a22"
+    },
+    {
+     "nome": "areia",
+     "hex": "#d8b77c"
+    }
+   ],
+   "dica": "A imagem bordada mostra a versão sem o coqueiro: se quiser um risco mais rápido, pule o coqueiro.",
+   "arquivos": {
+    "pdf": "riscos/atelie/mar-e-surf.pdf",
+    "previa": "riscos/atelie/mar-e-surf-b.jpg",
+    "simulacao": "riscos/atelie/mar-e-surf-s.jpg",
+    "risco": "riscos/atelie/mar-e-surf-risco.png",
+    "cor_preenchido": "riscos/atelie/mar-e-surf-s.jpg"
+   },
+   "rotulos": {
+    "sim": "Imagem de referência bordada (ilustrativa) · versão sem o coqueiro",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   },
+   "origem": "Ateliê Flora (Renata Cerqueira da Costa). Risco do kit Jardim de Pontos",
+   "colecao": "Ateliê Flora"
+  },
+  {
+   "id": "af-jardim-petalas",
+   "n": 0,
+   "titulo": "Jardim dos Pontos · pétalas",
+   "categoria": "Ateliê Flora",
+   "nivel": "Intermediário",
+   "nivel_n": 2,
+   "tempo": "8 a 12 h (estimativa)",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Pétala: ponto atrás",
+     "ponto": "Ponto atrás",
+     "cor": "framboesa",
+     "fios": "2 fios",
+     "pag": "20"
+    },
+    {
+     "nome": "Pétala: ponto margarida",
+     "ponto": "Ponto margarida (pontinho pétala)",
+     "cor": "rosa",
+     "fios": "2 fios",
+     "pag": "25"
+    },
+    {
+     "nome": "Pétala: ponto haste",
+     "ponto": "Ponto haste",
+     "cor": "verde-escuro",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Pétala: nó francês",
+     "ponto": "Nó francês",
+     "cor": "mostarda",
+     "fios": "3 fios",
+     "pag": "26"
+    },
+    {
+     "nome": "Pétala: ponto paralelo",
+     "ponto": "Ponto paralelo (alinhavo)",
+     "cor": "azul-lavanda",
+     "fios": "2 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Pétala: ponto pirulito",
+     "ponto": "Ponto pirulito",
+     "cor": "framboesa",
+     "fios": "2 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Pétala: ponto cheio",
+     "ponto": "Ponto cheio",
+     "cor": "pêssego",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Pétala: ponto corrente",
+     "ponto": "Ponto corrente",
+     "cor": "azul-lavanda",
+     "fios": "2 fios",
+     "pag": "27"
+    },
+    {
+     "nome": "Pétala: ponto lança",
+     "ponto": "Ponto reto (lança)",
+     "cor": "mostarda",
+     "fios": "2 fios",
+     "pag": "21"
+    },
+    {
+     "nome": "Pétala: ponto rosa",
+     "ponto": "Rosa tecida (roda)",
+     "cor": "rosa",
+     "fios": "3 fios",
+     "pag": "34"
+    },
+    {
+     "nome": "Pétala: ponto folha",
+     "ponto": "Ponto espinha de peixe",
+     "cor": "verde-claro",
+     "fios": "2 fios",
+     "pag": "28"
+    },
+    {
+     "nome": "Letreiro central",
+     "ponto": "Ponto haste",
+     "cor": "framboesa",
+     "fios": "2 fios",
+     "pag": "22"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "framboesa",
+     "hex": "#b71f43"
+    },
+    {
+     "nome": "azul-lavanda",
+     "hex": "#6375cc"
+    },
+    {
+     "nome": "rosa",
+     "hex": "#f07f95"
+    },
+    {
+     "nome": "pêssego",
+     "hex": "#fbab8e"
+    },
+    {
+     "nome": "mostarda",
+     "hex": "#d48a1a"
+    },
+    {
+     "nome": "verde-claro",
+     "hex": "#9cbf3e"
+    },
+    {
+     "nome": "verde-escuro",
+     "hex": "#1f4f24"
+    }
+   ],
+   "dica": "Cada pétala treina um ponto: siga a ordem da trilha e borde uma pétala por aula.",
+   "arquivos": {
+    "pdf": "riscos/atelie/jardim-petalas.pdf",
+    "previa": "riscos/atelie/jardim-petalas-b.jpg",
+    "simulacao": "riscos/atelie/jardim-petalas-s.jpg",
+    "risco": "riscos/atelie/jardim-petalas-risco.png",
+    "cor_preenchido": "riscos/atelie/jardim-petalas-s.jpg"
+   },
+   "rotulos": {
+    "sim": "Risco (sem simulação colorida ainda)",
+    "cor": "Risco (sem mapa de cores ainda)",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   },
+   "origem": "Ateliê Flora (Renata Cerqueira da Costa). Nova versão do mostruário, com os nomes dos pontos nas pétalas",
+   "colecao": "Ateliê Flora"
+  },
+  {
+   "id": "af-prado-abelha",
+   "n": 0,
+   "titulo": "Prado com abelha",
+   "categoria": "Ateliê Flora",
+   "nivel": "Intermediário",
+   "nivel_n": 2,
+   "tempo": "5 a 7 h (estimativa)",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Flores redondas",
+     "ponto": "Ponto atrás no contorno e ponto reto nos raios",
+     "cor": "rosa",
+     "fios": "2 fios",
+     "pag": "20"
+    },
+    {
+     "nome": "Flores em botão",
+     "ponto": "Ponto margarida nas pétalas",
+     "cor": "pêssego",
+     "fios": "2 fios",
+     "pag": "25"
+    },
+    {
+     "nome": "Cálices",
+     "ponto": "Ponto cheio",
+     "cor": "verde-claro",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Ponto espinha de peixe",
+     "cor": "verde-claro",
+     "fios": "2 fios",
+     "pag": "28"
+    },
+    {
+     "nome": "Caules",
+     "ponto": "Ponto haste",
+     "cor": "verde-escuro",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Grama",
+     "ponto": "Ponto reto",
+     "cor": "verde-escuro",
+     "fios": "2 fios",
+     "pag": "21"
+    },
+    {
+     "nome": "Abelha",
+     "ponto": "Ponto cheio nas listras e ponto atrás no contorno",
+     "cor": "mostarda",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Voo da abelha",
+     "ponto": "Ponto paralelo (alinhavo)",
+     "cor": "azul-lavanda",
+     "fios": "1 fio",
+     "pag": ""
+    }
+   ],
+   "cores": [
+    {
+     "nome": "framboesa",
+     "hex": "#b71f43"
+    },
+    {
+     "nome": "azul-lavanda",
+     "hex": "#6375cc"
+    },
+    {
+     "nome": "rosa",
+     "hex": "#f07f95"
+    },
+    {
+     "nome": "pêssego",
+     "hex": "#fbab8e"
+    },
+    {
+     "nome": "mostarda",
+     "hex": "#d48a1a"
+    },
+    {
+     "nome": "verde-claro",
+     "hex": "#9cbf3e"
+    },
+    {
+     "nome": "verde-escuro",
+     "hex": "#1f4f24"
+    }
+   ],
+   "dica": "Comece pelos caules e folhas do fundo; as flores ficam por cima.",
+   "arquivos": {
+    "pdf": "riscos/atelie/prado-abelha.pdf",
+    "previa": "riscos/atelie/prado-abelha-b.jpg",
+    "simulacao": "riscos/atelie/prado-abelha-s.jpg",
+    "risco": "riscos/atelie/prado-abelha-risco.png",
+    "cor_preenchido": "riscos/atelie/prado-abelha-s.jpg"
+   },
+   "rotulos": {
+    "sim": "Risco (sem simulação colorida ainda)",
+    "cor": "Risco (sem mapa de cores ainda)",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   },
+   "origem": "Ateliê Flora (Renata Cerqueira da Costa)",
+   "colecao": "Ateliê Flora"
+  },
+  {
+   "id": "af-regador",
+   "n": 0,
+   "titulo": "Regador do jardim · mostruário de pontos",
+   "categoria": "Ateliê Flora",
+   "nivel": "Intermediário",
+   "nivel_n": 2,
+   "tempo": "8 a 10 h (estimativa)",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Miúdos e miolos",
+     "ponto": "Nó francês",
+     "cor": "mostarda",
+     "fios": "3 fios",
+     "pag": "26"
+    },
+    {
+     "nome": "Lavandas",
+     "ponto": "Ponto cheio",
+     "cor": "lilás",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Borboleta",
+     "ponto": "Ponto atrás",
+     "cor": "rosa",
+     "fios": "2 fios",
+     "pag": "20"
+    },
+    {
+     "nome": "Caules e ramos",
+     "ponto": "Ponto haste",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Rosa",
+     "ponto": "Ponto rococó (espiral)",
+     "cor": "rosa",
+     "fios": "3 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Flor branca",
+     "ponto": "Ponto margarida",
+     "cor": "branco",
+     "fios": "2 fios",
+     "pag": "25"
+    },
+    {
+     "nome": "Folhagem",
+     "ponto": "Ponto folha (espinha de peixe)",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "28"
+    },
+    {
+     "nome": "Coração e contorno do regador",
+     "ponto": "Ponto corrente",
+     "cor": "rosa e marrom",
+     "fios": "2 fios",
+     "pag": "27"
+    },
+    {
+     "nome": "Barrado do regador",
+     "ponto": "Ponto pesponto (alinhavo)",
+     "cor": "rosa",
+     "fios": "2 fios",
+     "pag": ""
+    }
+   ],
+   "cores": [
+    {
+     "nome": "mostarda",
+     "hex": "#e2b437"
+    },
+    {
+     "nome": "lilás",
+     "hex": "#9d7fc4"
+    },
+    {
+     "nome": "rosa",
+     "hex": "#e8789a"
+    },
+    {
+     "nome": "branco",
+     "hex": "#f5f1e8"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#8ab04a"
+    },
+    {
+     "nome": "marrom",
+     "hex": "#9a6a3e"
+    }
+   ],
+   "dica": "O PDF traz o risco com os nomes dos pontos e, na segunda página, a ficha do iniciante com o passo a passo. Transfira só o desenho, sem as legendas.",
+   "arquivos": {
+    "pdf": "riscos/atelie/regador-pontos.pdf",
+    "previa": "riscos/atelie/regador-pontos-b.jpg",
+    "simulacao": "riscos/atelie/regador-pontos-s.jpg",
+    "risco": "riscos/atelie/regador-pontos-risco.png",
+    "cor_preenchido": "riscos/atelie/regador-pontos-s.jpg"
+   },
+   "rotulos": {
+    "sim": "Imagem de referência bordada (ilustrativa), com os nomes dos pontos",
+    "risco": "Risco com os nomes dos pontos (transfira só o desenho)"
+   },
+   "origem": "Ateliê Flora (Renata Cerqueira da Costa). Risco do kit Jardim de Pontos",
+   "colecao": "Ateliê Flora"
+  },
+  {
+   "id": "af-gatinhos",
+   "n": 0,
+   "titulo": "Gatinhos e varal de peixinhos",
+   "categoria": "Ateliê Flora",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "tempo": "4 a 6 h (estimativa)",
+   "tempo_estimado": true,
+   "so_dona": true,
+   "elementos": [
+    {
+     "nome": "Varal",
+     "ponto": "Ponto atrás",
+     "cor": "marrom",
+     "fios": "2 fios",
+     "pag": "20"
+    },
+    {
+     "nome": "Peixinhos",
+     "ponto": "Ponto cheio",
+     "cor": "pêssego",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Gatinhos",
+     "ponto": "Ponto corrente no contorno",
+     "cor": "framboesa",
+     "fios": "2 fios",
+     "pag": "27"
+    },
+    {
+     "nome": "Roupinhas",
+     "ponto": "Ponto haste nas listras",
+     "cor": "azul-lavanda",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Bigodes",
+     "ponto": "Ponto reto",
+     "cor": "marrom",
+     "fios": "1 fio",
+     "pag": "21"
+    },
+    {
+     "nome": "Banco",
+     "ponto": "Ponto pesponto (alinhavo)",
+     "cor": "mostarda",
+     "fios": "2 fios",
+     "pag": ""
+    }
+   ],
+   "cores": [
+    {
+     "nome": "framboesa",
+     "hex": "#b71f43"
+    },
+    {
+     "nome": "azul-lavanda",
+     "hex": "#6375cc"
+    },
+    {
+     "nome": "rosa",
+     "hex": "#f07f95"
+    },
+    {
+     "nome": "pêssego",
+     "hex": "#fbab8e"
+    },
+    {
+     "nome": "mostarda",
+     "hex": "#d48a1a"
+    },
+    {
+     "nome": "verde-claro",
+     "hex": "#9cbf3e"
+    },
+    {
+     "nome": "verde-escuro",
+     "hex": "#1f4f24"
+    }
+   ],
+   "dica": "Antes de liberar: confirme que o desenho é autoral ou licenciado.",
+   "arquivos": {
+    "pdf": "riscos/atelie/gatinhos.pdf",
+    "previa": "riscos/atelie/gatinhos-b.jpg",
+    "simulacao": "riscos/atelie/gatinhos-s.jpg",
+    "risco": "riscos/atelie/gatinhos-risco.png",
+    "cor_preenchido": "riscos/atelie/gatinhos-s.jpg"
+   },
+   "rotulos": {
+    "sim": "Risco (sem simulação colorida)",
+    "cor": "Risco (sem mapa de cores)",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   },
+   "selo": "Só você vê",
+   "origem": "Ateliê Flora (Renata Cerqueira da Costa). Em revisão de direitos: a composição é muito parecida com um kit vendido por outra marca",
+   "colecao": "Ateliê Flora"
+  },
+  {
+   "id": "jp-04",
+   "n": 4,
+   "titulo": "Tulipas",
+   "categoria": "Flores e folhagens",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "tempo": "2 h",
+   "elementos": [
+    {
+     "nome": "Flores",
+     "ponto": "Ponto cheio",
+     "cor": "rosa-antigo",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Caules",
+     "ponto": "Ponto haste",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Ponto cheio",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "24"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "rosa-antigo",
+     "hex": "#c4878d"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    }
+   ],
+   "dica": "Bordar primeiro a pétala do fundo, depois as da frente.",
+   "pagina_livro": 46,
+   "arquivos": {
+    "pdf": "riscos/livro/04.pdf",
+    "previa": "riscos/livro/04-p.jpg",
+    "simulacao": "riscos/livro/04-s.jpg",
+    "risco": "riscos/livro/04.svg",
+    "cor": "riscos/livro/04-c.svg",
+    "preenchido": "riscos/livro/04-f.jpg"
+   },
+   "origem": "Livro Jardim de Pontos, de Renata Cerqueira da Costa (2026)",
+   "oculto": true
+  },
+  {
+   "id": "jp-05",
+   "n": 5,
+   "titulo": "Cacto no vaso",
+   "categoria": "Flores e folhagens",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "tempo": "2 h",
+   "elementos": [
+    {
+     "nome": "Cacto",
+     "ponto": "Ponto cheio",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Vaso",
+     "ponto": "Ponto atrás",
+     "cor": "terracota",
+     "fios": "2 fios",
+     "pag": "20"
+    },
+    {
+     "nome": "Flor",
+     "ponto": "Nó francês",
+     "cor": "rosa-antigo",
+     "fios": "3 fios",
+     "pag": "26"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    },
+    {
+     "nome": "terracota",
+     "hex": "#c26f4d"
+    },
+    {
+     "nome": "rosa-antigo",
+     "hex": "#c4878d"
+    }
+   ],
+   "dica": "Use o ponto cheio sempre na mesma direção em cada parte.",
+   "pagina_livro": 48,
+   "arquivos": {
+    "pdf": "riscos/livro/05.pdf",
+    "previa": "riscos/livro/05-p.jpg",
+    "simulacao": "riscos/livro/05-s.jpg",
+    "risco": "riscos/livro/05.svg",
+    "cor": "riscos/livro/05-c.svg",
+    "preenchido": "riscos/livro/05-f.jpg"
+   },
+   "origem": "Livro Jardim de Pontos, de Renata Cerqueira da Costa (2026)",
+   "oculto": true
+  },
+  {
+   "id": "jp-18",
+   "n": 18,
+   "titulo": "Dente-de-leão",
+   "categoria": "Flores e folhagens",
+   "nivel": "Intermediário",
+   "nivel_n": 2,
+   "tempo": "2 a 3 h",
+   "elementos": [
+    {
+     "nome": "Haste",
+     "ponto": "Ponto haste",
+     "cor": "verde-musgo",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Ponto espinha de peixe",
+     "cor": "verde-musgo",
+     "fios": "2 fios",
+     "pag": "28"
+    },
+    {
+     "nome": "Raios",
+     "ponto": "Ponto atrás",
+     "cor": "branco",
+     "fios": "1 fio",
+     "pag": "20"
+    },
+    {
+     "nome": "Miolo",
+     "ponto": "Nó francês",
+     "cor": "amarelo-manteiga",
+     "fios": "3 fios",
+     "pag": "26"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "verde-musgo",
+     "hex": "#66773c"
+    },
+    {
+     "nome": "branco",
+     "hex": "#fdfcf8"
+    },
+    {
+     "nome": "amarelo-manteiga",
+     "hex": "#efcf6e"
+    }
+   ],
+   "dica": "Em tecido transparente, use 1 fio e finalize o avesso com cuidado.",
+   "pagina_livro": 74,
+   "arquivos": {
+    "pdf": "riscos/livro/18.pdf",
+    "previa": "riscos/livro/18-p.jpg",
+    "simulacao": "riscos/livro/18-s.jpg",
+    "risco": "riscos/livro/18.svg",
+    "cor": "riscos/livro/18-c.svg",
+    "preenchido": "riscos/livro/18-f.jpg"
+   },
+   "origem": "Livro Jardim de Pontos, de Renata Cerqueira da Costa (2026)",
+   "oculto": true
+  },
+  {
+   "id": "jp-42",
+   "n": 42,
+   "titulo": "Árvore de Natal",
+   "categoria": "Natal",
+   "nivel": "Intermediário",
+   "nivel_n": 2,
+   "tempo": "3 h",
+   "elementos": [
+    {
+     "nome": "Árvore",
+     "ponto": "Ponto cheio",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Estrela",
+     "ponto": "Ponto cheio",
+     "cor": "amarelo-manteiga",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Guirlanda",
+     "ponto": "Ponto zigue-zague (chevron)",
+     "cor": "branco",
+     "fios": "2 fios",
+     "pag": "33"
+    },
+    {
+     "nome": "Enfeites",
+     "ponto": "Nó francês",
+     "cor": "vermelho",
+     "fios": "3 fios",
+     "pag": "26"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    },
+    {
+     "nome": "amarelo-manteiga",
+     "hex": "#efcf6e"
+    },
+    {
+     "nome": "branco",
+     "hex": "#fdfcf8"
+    },
+    {
+     "nome": "vermelho",
+     "hex": "#b8353a"
+    }
+   ],
+   "dica": "Bordar a árvore de cima para baixo, uma camada por vez.",
+   "pagina_livro": 126,
+   "arquivos": {
+    "pdf": "riscos/livro/42.pdf",
+    "previa": "riscos/livro/42-p.jpg",
+    "simulacao": "riscos/livro/42-s.jpg",
+    "risco": "riscos/livro/42.svg",
+    "cor": "riscos/livro/42-c.svg",
+    "preenchido": "riscos/livro/42-f.jpg"
+   },
+   "origem": "Livro Jardim de Pontos, de Renata Cerqueira da Costa (2026)",
+   "oculto": true
+  },
+  {
+   "id": "jp-44",
+   "n": 44,
+   "titulo": "Floco de neve",
+   "categoria": "Natal",
+   "nivel": "Intermediário",
+   "nivel_n": 2,
+   "tempo": "3 h",
+   "elementos": [
+    {
+     "nome": "Braços",
+     "ponto": "Ponto haste",
+     "cor": "azul-céu",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Folhinhas",
+     "ponto": "Ponto de mosca",
+     "cor": "azul-céu",
+     "fios": "2 fios",
+     "pag": "32"
+    },
+    {
+     "nome": "Brilhos",
+     "ponto": "Ponto atrás",
+     "cor": "branco",
+     "fios": "2 fios",
+     "pag": "20"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "azul-céu",
+     "hex": "#86b3d6"
+    },
+    {
+     "nome": "branco",
+     "hex": "#fdfcf8"
+    }
+   ],
+   "dica": "Borde um braço por vez, sempre do centro para a ponta.",
+   "pagina_livro": 130,
+   "arquivos": {
+    "pdf": "riscos/livro/44.pdf",
+    "previa": "riscos/livro/44-p.jpg",
+    "simulacao": "riscos/livro/44-s.jpg",
+    "risco": "riscos/livro/44.svg",
+    "cor": "riscos/livro/44-c.svg",
+    "preenchido": "riscos/livro/44-f.jpg"
+   },
+   "origem": "Livro Jardim de Pontos, de Renata Cerqueira da Costa (2026)",
+   "oculto": true
+  },
+  {
+   "id": "jp-52",
+   "n": 52,
+   "titulo": "Casinha com neve",
+   "categoria": "Natal",
+   "nivel": "Avançado",
+   "nivel_n": 3,
+   "tempo": "4 a 5 h",
+   "elementos": [
+    {
+     "nome": "Casa",
+     "ponto": "Ponto atrás",
+     "cor": "grafite",
+     "fios": "2 fios",
+     "pag": "20"
+    },
+    {
+     "nome": "Telhado",
+     "ponto": "Ponto cheio",
+     "cor": "branco",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Janela",
+     "ponto": "Ponto cheio",
+     "cor": "amarelo-manteiga",
+     "fios": "2 fios",
+     "pag": "24"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "grafite",
+     "hex": "#4b4b52"
+    },
+    {
+     "nome": "branco",
+     "hex": "#fdfcf8"
+    },
+    {
+     "nome": "amarelo-manteiga",
+     "hex": "#efcf6e"
+    }
+   ],
+   "dica": "Linhas retas primeiro: telhado, parede e porta.",
+   "pagina_livro": 146,
+   "arquivos": {
+    "pdf": "riscos/livro/52.pdf",
+    "previa": "riscos/livro/52-p.jpg",
+    "simulacao": "riscos/livro/52-s.jpg",
+    "risco": "riscos/livro/52.svg",
+    "cor": "riscos/livro/52-c.svg",
+    "preenchido": "riscos/livro/52-f.jpg"
+   },
+   "origem": "Livro Jardim de Pontos, de Renata Cerqueira da Costa (2026)",
+   "oculto": true
+  },
+  {
+   "id": "jp-57",
+   "n": 57,
+   "titulo": "Passarinho no galho",
+   "categoria": "Bichinhos, frutas e mais",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "tempo": "2 a 3 h",
+   "elementos": [
+    {
+     "nome": "Passarinho",
+     "ponto": "Ponto cheio",
+     "cor": "azul-céu",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Asa",
+     "ponto": "Ponto atrás",
+     "cor": "grafite",
+     "fios": "2 fios",
+     "pag": "20"
+    },
+    {
+     "nome": "Galho",
+     "ponto": "Ponto haste",
+     "cor": "marrom",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Pontinho pétala (margarida)",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "25"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "azul-céu",
+     "hex": "#86b3d6"
+    },
+    {
+     "nome": "grafite",
+     "hex": "#4b4b52"
+    },
+    {
+     "nome": "marrom",
+     "hex": "#7b5135"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    }
+   ],
+   "dica": "Borde o galho por último: ele cobre as pontas dos fios.",
+   "pagina_livro": 158,
+   "arquivos": {
+    "pdf": "riscos/livro/57.pdf",
+    "previa": "riscos/livro/57-p.jpg",
+    "simulacao": "riscos/livro/57-s.jpg",
+    "risco": "riscos/livro/57.svg",
+    "cor": "riscos/livro/57-c.svg",
+    "preenchido": "riscos/livro/57-f.jpg"
+   },
+   "origem": "Livro Jardim de Pontos, de Renata Cerqueira da Costa (2026)",
+   "oculto": true
+  },
+  {
+   "id": "jp-63",
+   "n": 63,
+   "titulo": "Casal de passarinhos",
+   "categoria": "Bichinhos, frutas e mais",
+   "nivel": "Intermediário",
+   "nivel_n": 2,
+   "tempo": "4 h",
+   "elementos": [
+    {
+     "nome": "Passarinhos",
+     "ponto": "Ponto cheio",
+     "cor": "azul-céu",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Asas",
+     "ponto": "Ponto atrás",
+     "cor": "grafite",
+     "fios": "2 fios",
+     "pag": "20"
+    },
+    {
+     "nome": "Galho",
+     "ponto": "Ponto haste",
+     "cor": "marrom",
+     "fios": "2 fios",
+     "pag": "22"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "azul-céu",
+     "hex": "#86b3d6"
+    },
+    {
+     "nome": "grafite",
+     "hex": "#4b4b52"
+    },
+    {
+     "nome": "marrom",
+     "hex": "#7b5135"
+    }
+   ],
+   "dica": "Use tons diferentes para cada passarinho.",
+   "pagina_livro": 170,
+   "arquivos": {
+    "pdf": "riscos/livro/63.pdf",
+    "previa": "riscos/livro/63-p.jpg",
+    "simulacao": "riscos/livro/63-s.jpg",
+    "risco": "riscos/livro/63.svg",
+    "cor": "riscos/livro/63-c.svg",
+    "preenchido": "riscos/livro/63-f.jpg"
+   },
+   "origem": "Livro Jardim de Pontos, de Renata Cerqueira da Costa (2026)",
+   "oculto": true
+  },
+  {
+   "id": "jp-66",
+   "n": 66,
+   "titulo": "Veleiro",
+   "categoria": "Bichinhos, frutas e mais",
+   "nivel": "Intermediário",
+   "nivel_n": 2,
+   "tempo": "3 a 4 h",
+   "elementos": [
+    {
+     "nome": "Velas",
+     "ponto": "Ponto cheio",
+     "cor": "branco",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Casco",
+     "ponto": "Ponto cheio",
+     "cor": "azul-céu",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Ondas",
+     "ponto": "Ponto corrente",
+     "cor": "azul-céu",
+     "fios": "2 fios",
+     "pag": "27"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "branco",
+     "hex": "#fdfcf8"
+    },
+    {
+     "nome": "azul-céu",
+     "hex": "#86b3d6"
+    }
+   ],
+   "dica": "Velas em ponto cheio na mesma direção, mastro em ponto haste.",
+   "pagina_livro": 176,
+   "arquivos": {
+    "pdf": "riscos/livro/66.pdf",
+    "previa": "riscos/livro/66-p.jpg",
+    "simulacao": "riscos/livro/66-s.jpg",
+    "risco": "riscos/livro/66.svg",
+    "cor": "riscos/livro/66-c.svg",
+    "preenchido": "riscos/livro/66-f.jpg"
+   },
+   "origem": "Livro Jardim de Pontos, de Renata Cerqueira da Costa (2026)",
+   "oculto": true
+  },
+  {
+   "id": "jp-70",
+   "n": 70,
+   "titulo": "Casinha no jardim",
+   "categoria": "Bichinhos, frutas e mais",
+   "nivel": "Avançado",
+   "nivel_n": 3,
+   "tempo": "5 h",
+   "elementos": [
+    {
+     "nome": "Casa",
+     "ponto": "Ponto atrás",
+     "cor": "grafite",
+     "fios": "2 fios",
+     "pag": "20"
+    },
+    {
+     "nome": "Telhado",
+     "ponto": "Ponto cheio",
+     "cor": "terracota",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Flores",
+     "ponto": "Pontinho pétala (margarida)",
+     "cor": "rosa-antigo",
+     "fios": "2 fios",
+     "pag": "25"
+    },
+    {
+     "nome": "Grama",
+     "ponto": "Ponto haste",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "22"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "grafite",
+     "hex": "#4b4b52"
+    },
+    {
+     "nome": "terracota",
+     "hex": "#c26f4d"
+    },
+    {
+     "nome": "rosa-antigo",
+     "hex": "#c4878d"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    }
+   ],
+   "dica": "Defina primeiro as linhas retas do telhado e da porta.",
+   "pagina_livro": 184,
+   "arquivos": {
+    "pdf": "riscos/livro/70.pdf",
+    "previa": "riscos/livro/70-p.jpg",
+    "simulacao": "riscos/livro/70-s.jpg",
+    "risco": "riscos/livro/70.svg",
+    "cor": "riscos/livro/70-c.svg",
+    "preenchido": "riscos/livro/70-f.jpg"
+   },
+   "origem": "Livro Jardim de Pontos, de Renata Cerqueira da Costa (2026)",
+   "oculto": true
+  },
+  {
+   "id": "jp-72",
+   "n": 72,
+   "titulo": "Casinha de passarinho",
+   "categoria": "Bichinhos, frutas e mais",
+   "nivel": "Avançado",
+   "nivel_n": 3,
+   "tempo": "4 a 5 h",
+   "elementos": [
+    {
+     "nome": "Casa",
+     "ponto": "Ponto atrás",
+     "cor": "marrom",
+     "fios": "2 fios",
+     "pag": "20"
+    },
+    {
+     "nome": "Telhado",
+     "ponto": "Ponto cheio",
+     "cor": "terracota",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Passarinho",
+     "ponto": "Ponto cheio",
+     "cor": "azul-céu",
+     "fios": "2 fios",
+     "pag": "24"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "marrom",
+     "hex": "#7b5135"
+    },
+    {
+     "nome": "terracota",
+     "hex": "#c26f4d"
+    },
+    {
+     "nome": "azul-céu",
+     "hex": "#86b3d6"
+    }
+   ],
+   "dica": "Linhas retas primeiro: parede, telhado e poste.",
+   "pagina_livro": 188,
+   "arquivos": {
+    "pdf": "riscos/livro/72.pdf",
+    "previa": "riscos/livro/72-p.jpg",
+    "simulacao": "riscos/livro/72-s.jpg",
+    "risco": "riscos/livro/72.svg",
+    "cor": "riscos/livro/72-c.svg",
+    "preenchido": "riscos/livro/72-f.jpg"
+   },
+   "origem": "Livro Jardim de Pontos, de Renata Cerqueira da Costa (2026)",
+   "oculto": true
+  },
+  {
+   "id": "cb-i01",
+   "n": 0,
+   "rotulo": "Iniciante 1",
+   "colecao": "Coleção Botânica",
+   "titulo": "Minha primeira margarida",
+   "categoria": "Coleção Botânica",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "nivel_prancha": "Iniciante",
+   "tempo": "1 a 2 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Pétalas",
+     "ponto": "Pontinho pétala (margarida)",
+     "cor": "branco",
+     "fios": "2 fios",
+     "pag": "25"
+    },
+    {
+     "nome": "Miolo",
+     "ponto": "Nó francês",
+     "cor": "amarelo-manteiga",
+     "fios": "2 fios",
+     "pag": "26"
+    },
+    {
+     "nome": "Caule",
+     "ponto": "Ponto haste",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Ponto cheio",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "24"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "branco",
+     "hex": "#fdfcf8"
+    },
+    {
+     "nome": "amarelo-manteiga",
+     "hex": "#efcf6e"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    }
+   ],
+   "dica": "Comece pelo caule e deixe o miolo de nós franceses por último, para não amassá-lo.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-i01.pdf",
+    "previa": "riscos/botanica/cb-i01-p.webp",
+    "simulacao": "riscos/botanica/cb-i01-s.jpg",
+    "risco": "riscos/botanica/cb-i01-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-i01-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-i02",
+   "n": 0,
+   "rotulo": "Iniciante 2",
+   "colecao": "Coleção Botânica",
+   "titulo": "Raminho de lavanda",
+   "categoria": "Coleção Botânica",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "nivel_prancha": "Iniciante",
+   "tempo": "1 a 2 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Hastes",
+     "ponto": "Ponto haste",
+     "cor": "verde-musgo",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Flores",
+     "ponto": "Pontinho pétala (margarida)",
+     "cor": "lilás",
+     "fios": "2 fios",
+     "pag": "25"
+    },
+    {
+     "nome": "Folhinhas",
+     "ponto": "Pontinho pétala (margarida)",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "25"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "verde-musgo",
+     "hex": "#66773c"
+    },
+    {
+     "nome": "lilás",
+     "hex": "#ab90c8"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    }
+   ],
+   "dica": "Borde as flores de baixo para cima, deixando os pontinhos menores perto da ponta.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-i02.pdf",
+    "previa": "riscos/botanica/cb-i02-p.webp",
+    "simulacao": "riscos/botanica/cb-i02-s.jpg",
+    "risco": "riscos/botanica/cb-i02-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-i02-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-i03",
+   "n": 0,
+   "rotulo": "Iniciante 3",
+   "colecao": "Coleção Botânica",
+   "titulo": "Coração botânico",
+   "categoria": "Coleção Botânica",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "nivel_prancha": "Iniciante",
+   "tempo": "2 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Ramo em coração",
+     "ponto": "Ponto haste",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Folhinhas",
+     "ponto": "Pontinho pétala (margarida)",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "25"
+    },
+    {
+     "nome": "Botões",
+     "ponto": "Nó francês",
+     "cor": "rosa-antigo",
+     "fios": "2 fios",
+     "pag": "26"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    },
+    {
+     "nome": "rosa-antigo",
+     "hex": "#c4878d"
+    }
+   ],
+   "dica": "Divida o coração em duas metades e borde cada uma a partir da ponta de baixo.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-i03.pdf",
+    "previa": "riscos/botanica/cb-i03-p.webp",
+    "simulacao": "riscos/botanica/cb-i03-s.jpg",
+    "risco": "riscos/botanica/cb-i03-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-i03-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-i04",
+   "n": 0,
+   "rotulo": "Iniciante 4",
+   "colecao": "Coleção Botânica",
+   "titulo": "Tulipa delicada",
+   "categoria": "Coleção Botânica",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "nivel_prancha": "Iniciante",
+   "tempo": "2 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Pétalas",
+     "ponto": "Ponto cheio",
+     "cor": "rosa-claro",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Caule",
+     "ponto": "Ponto haste",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Ponto cheio",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "24"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "rosa-claro",
+     "hex": "#ecaab6"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    }
+   ],
+   "dica": "Para começar, faça só o contorno em ponto haste; o preenchimento pode vir na segunda tentativa.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-i04.pdf",
+    "previa": "riscos/botanica/cb-i04-p.webp",
+    "simulacao": "riscos/botanica/cb-i04-s.jpg",
+    "risco": "riscos/botanica/cb-i04-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-i04-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-i05",
+   "n": 0,
+   "rotulo": "Iniciante 5",
+   "colecao": "Coleção Botânica",
+   "titulo": "Ramo de eucalipto",
+   "categoria": "Coleção Botânica",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "nivel_prancha": "Iniciante",
+   "tempo": "1 a 2 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Galho",
+     "ponto": "Ponto haste",
+     "cor": "marrom",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Ponto cheio",
+     "cor": "verde-sálvia",
+     "fios": "2 fios",
+     "pag": "24"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "marrom",
+     "hex": "#7b5135"
+    },
+    {
+     "nome": "verde-sálvia",
+     "hex": "#8fae8a"
+    }
+   ],
+   "dica": "Folhas redondas ficam melhores com pontos curtos, girando a direção aos poucos.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-i05.pdf",
+    "previa": "riscos/botanica/cb-i05-p.webp",
+    "simulacao": "riscos/botanica/cb-i05-s.jpg",
+    "risco": "riscos/botanica/cb-i05-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-i05-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-i06",
+   "n": 0,
+   "rotulo": "Iniciante 6",
+   "colecao": "Coleção Botânica",
+   "titulo": "Regador florido",
+   "categoria": "Coleção Botânica",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "nivel_prancha": "Iniciante",
+   "tempo": "2 a 3 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Regador",
+     "ponto": "Ponto atrás",
+     "cor": "azul-céu",
+     "fios": "2 fios",
+     "pag": "20"
+    },
+    {
+     "nome": "Coração",
+     "ponto": "Ponto cheio",
+     "cor": "rosa-antigo",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Flores",
+     "ponto": "Pontinho pétala (margarida)",
+     "cor": "rosa-antigo",
+     "fios": "2 fios",
+     "pag": "25"
+    },
+    {
+     "nome": "Miolos e botões",
+     "ponto": "Nó francês",
+     "cor": "amarelo-manteiga",
+     "fios": "2 fios",
+     "pag": "26"
+    },
+    {
+     "nome": "Caules e folhas",
+     "ponto": "Ponto haste",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "22"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "azul-céu",
+     "hex": "#86b3d6"
+    },
+    {
+     "nome": "rosa-antigo",
+     "hex": "#c4878d"
+    },
+    {
+     "nome": "amarelo-manteiga",
+     "hex": "#efcf6e"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    }
+   ],
+   "dica": "Borde o regador primeiro e só depois as flores que saem dele.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-i06.pdf",
+    "previa": "riscos/botanica/cb-i06-p.webp",
+    "simulacao": "riscos/botanica/cb-i06-s.jpg",
+    "risco": "riscos/botanica/cb-i06-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-i06-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-i07",
+   "n": 0,
+   "rotulo": "Iniciante 7",
+   "colecao": "Coleção Botânica",
+   "titulo": "Hibisco simples",
+   "categoria": "Coleção Botânica",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "nivel_prancha": "Iniciante",
+   "tempo": "2 a 3 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Pétalas",
+     "ponto": "Ponto cheio",
+     "cor": "coral",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Estame",
+     "ponto": "Ponto haste",
+     "cor": "amarelo-ouro",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Pólen",
+     "ponto": "Nó francês",
+     "cor": "amarelo-ouro",
+     "fios": "2 fios",
+     "pag": "26"
+    },
+    {
+     "nome": "Folha",
+     "ponto": "Ponto cheio",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "24"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "coral",
+     "hex": "#e5767a"
+    },
+    {
+     "nome": "amarelo-ouro",
+     "hex": "#e9b43a"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    }
+   ],
+   "dica": "Se o preenchimento das pétalas grandes parecer difícil, borde só o contorno em ponto haste.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-i07.pdf",
+    "previa": "riscos/botanica/cb-i07-p.webp",
+    "simulacao": "riscos/botanica/cb-i07-s.jpg",
+    "risco": "riscos/botanica/cb-i07-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-i07-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-i08",
+   "n": 0,
+   "rotulo": "Iniciante 8",
+   "colecao": "Coleção Botânica",
+   "titulo": "Cacto encantado",
+   "categoria": "Coleção Botânica",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "nivel_prancha": "Iniciante",
+   "tempo": "2 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Cacto",
+     "ponto": "Ponto cheio",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Espinhos",
+     "ponto": "Ponto preso",
+     "cor": "creme",
+     "fios": "2 fios",
+     "pag": "30"
+    },
+    {
+     "nome": "Flor",
+     "ponto": "Pontinho pétala (margarida)",
+     "cor": "rosa-antigo",
+     "fios": "2 fios",
+     "pag": "25"
+    },
+    {
+     "nome": "Vaso",
+     "ponto": "Ponto cheio",
+     "cor": "terracota",
+     "fios": "2 fios",
+     "pag": "24"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    },
+    {
+     "nome": "creme",
+     "hex": "#efe2c2"
+    },
+    {
+     "nome": "rosa-antigo",
+     "hex": "#c4878d"
+    },
+    {
+     "nome": "terracota",
+     "hex": "#c26f4d"
+    }
+   ],
+   "dica": "Os espinhos são pontos retos curtos; faça-os por cima do verde, no final.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-i08.pdf",
+    "previa": "riscos/botanica/cb-i08-p.webp",
+    "simulacao": "riscos/botanica/cb-i08-s.jpg",
+    "risco": "riscos/botanica/cb-i08-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-i08-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-i09",
+   "n": 0,
+   "rotulo": "Iniciante 9",
+   "colecao": "Coleção Botânica",
+   "titulo": "Florescer",
+   "categoria": "Coleção Botânica",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "nivel_prancha": "Iniciante",
+   "tempo": "2 a 3 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Letreiro",
+     "ponto": "Ponto haste",
+     "cor": "marrom",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Coração",
+     "ponto": "Ponto cheio",
+     "cor": "rosa-antigo",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Raminhos",
+     "ponto": "Ponto haste",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Folhinhas",
+     "ponto": "Pontinho pétala (margarida)",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "25"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "marrom",
+     "hex": "#7b5135"
+    },
+    {
+     "nome": "rosa-antigo",
+     "hex": "#c4878d"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    }
+   ],
+   "dica": "Nas curvas das letras, diminua o tamanho dos pontos para o traço ficar redondo.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-i09.pdf",
+    "previa": "riscos/botanica/cb-i09-p.webp",
+    "simulacao": "riscos/botanica/cb-i09-s.jpg",
+    "risco": "riscos/botanica/cb-i09-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-i09-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-i10",
+   "n": 0,
+   "rotulo": "Iniciante 10",
+   "colecao": "Coleção Botânica",
+   "titulo": "Broto de esperança",
+   "categoria": "Coleção Botânica",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "nivel_prancha": "Iniciante",
+   "tempo": "1 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Caule",
+     "ponto": "Ponto haste",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Ponto cheio",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Terra",
+     "ponto": "Ponto atrás",
+     "cor": "marrom",
+     "fios": "2 fios",
+     "pag": "20"
+    },
+    {
+     "nome": "Raios de sol",
+     "ponto": "Ponto preso",
+     "cor": "amarelo-ouro",
+     "fios": "2 fios",
+     "pag": "30"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    },
+    {
+     "nome": "marrom",
+     "hex": "#7b5135"
+    },
+    {
+     "nome": "amarelo-ouro",
+     "hex": "#e9b43a"
+    }
+   ],
+   "dica": "Um ótimo primeiro risco: poucas formas e linhas curtas.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-i10.pdf",
+    "previa": "riscos/botanica/cb-i10-p.webp",
+    "simulacao": "riscos/botanica/cb-i10-s.jpg",
+    "risco": "riscos/botanica/cb-i10-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-i10-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-t01",
+   "n": 0,
+   "rotulo": "Intermediário 1",
+   "colecao": "Coleção Botânica",
+   "titulo": "Buquê campestre",
+   "categoria": "Coleção Botânica",
+   "nivel": "Intermediário",
+   "nivel_n": 2,
+   "nivel_prancha": "Intermediário",
+   "tempo": "4 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Margaridas",
+     "ponto": "Pontinho pétala (margarida)",
+     "cor": "branco",
+     "fios": "2 fios",
+     "pag": "25"
+    },
+    {
+     "nome": "Flores amarelas",
+     "ponto": "Pontinho pétala (margarida)",
+     "cor": "amarelo-manteiga",
+     "fios": "2 fios",
+     "pag": "25"
+    },
+    {
+     "nome": "Lavandas",
+     "ponto": "Pontinho pétala (margarida)",
+     "cor": "lilás",
+     "fios": "2 fios",
+     "pag": "25"
+    },
+    {
+     "nome": "Miolos",
+     "ponto": "Nó francês",
+     "cor": "amarelo-ouro",
+     "fios": "2 fios",
+     "pag": "26"
+    },
+    {
+     "nome": "Caules",
+     "ponto": "Ponto haste",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Laço",
+     "ponto": "Ponto haste",
+     "cor": "caramelo",
+     "fios": "2 fios",
+     "pag": "22"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "branco",
+     "hex": "#fdfcf8"
+    },
+    {
+     "nome": "amarelo-manteiga",
+     "hex": "#efcf6e"
+    },
+    {
+     "nome": "lilás",
+     "hex": "#ab90c8"
+    },
+    {
+     "nome": "amarelo-ouro",
+     "hex": "#e9b43a"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    },
+    {
+     "nome": "caramelo",
+     "hex": "#c99a5b"
+    }
+   ],
+   "dica": "Borde as flores da frente primeiro; as de trás ficam mais simples.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-t01.pdf",
+    "previa": "riscos/botanica/cb-t01-p.webp",
+    "simulacao": "riscos/botanica/cb-t01-s.jpg",
+    "risco": "riscos/botanica/cb-t01-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-t01-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-t02",
+   "n": 0,
+   "rotulo": "Intermediário 2",
+   "colecao": "Coleção Botânica",
+   "titulo": "Planta pendente",
+   "categoria": "Coleção Botânica",
+   "nivel": "Intermediário",
+   "nivel_n": 2,
+   "nivel_prancha": "Intermediário",
+   "tempo": "3 a 4 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Cordas",
+     "ponto": "Ponto corrente",
+     "cor": "caramelo",
+     "fios": "2 fios",
+     "pag": "27"
+    },
+    {
+     "nome": "Vaso",
+     "ponto": "Ponto cheio",
+     "cor": "creme",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Ramos",
+     "ponto": "Ponto haste",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Ponto cheio",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "24"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "caramelo",
+     "hex": "#c99a5b"
+    },
+    {
+     "nome": "creme",
+     "hex": "#efe2c2"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    }
+   ],
+   "dica": "Varie levemente o verde das folhas para dar profundidade.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-t02.pdf",
+    "previa": "riscos/botanica/cb-t02-p.webp",
+    "simulacao": "riscos/botanica/cb-t02-s.jpg",
+    "risco": "riscos/botanica/cb-t02-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-t02-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-t03",
+   "n": 0,
+   "rotulo": "Intermediário 3",
+   "colecao": "Coleção Botânica",
+   "titulo": "Flores no pote",
+   "categoria": "Coleção Botânica",
+   "nivel": "Intermediário",
+   "nivel_n": 2,
+   "nivel_prancha": "Intermediário",
+   "tempo": "4 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Pote de vidro",
+     "ponto": "Ponto atrás",
+     "cor": "verde-água",
+     "fios": "1 fio",
+     "pag": "20"
+    },
+    {
+     "nome": "Laço",
+     "ponto": "Ponto haste",
+     "cor": "caramelo",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Flores",
+     "ponto": "Pontinho pétala (margarida)",
+     "cor": "rosa-claro",
+     "fios": "2 fios",
+     "pag": "25"
+    },
+    {
+     "nome": "Miolos",
+     "ponto": "Nó francês",
+     "cor": "amarelo-manteiga",
+     "fios": "2 fios",
+     "pag": "26"
+    },
+    {
+     "nome": "Caules e folhas",
+     "ponto": "Ponto haste",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "22"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "verde-água",
+     "hex": "#9cc9c1"
+    },
+    {
+     "nome": "caramelo",
+     "hex": "#c99a5b"
+    },
+    {
+     "nome": "rosa-claro",
+     "hex": "#ecaab6"
+    },
+    {
+     "nome": "amarelo-manteiga",
+     "hex": "#efcf6e"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    }
+   ],
+   "dica": "Use 1 fio no contorno do vidro para parecer transparente.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-t03.pdf",
+    "previa": "riscos/botanica/cb-t03-p.webp",
+    "simulacao": "riscos/botanica/cb-t03-s.jpg",
+    "risco": "riscos/botanica/cb-t03-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-t03-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-t04",
+   "n": 0,
+   "rotulo": "Intermediário 4",
+   "colecao": "Coleção Botânica",
+   "titulo": "Janela florida",
+   "categoria": "Coleção Botânica",
+   "nivel": "Intermediário",
+   "nivel_n": 2,
+   "nivel_prancha": "Intermediário",
+   "tempo": "4 a 5 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Janela e venezianas",
+     "ponto": "Ponto atrás",
+     "cor": "azul-céu",
+     "fios": "2 fios",
+     "pag": "20"
+    },
+    {
+     "nome": "Vidros",
+     "ponto": "Ponto atrás",
+     "cor": "branco",
+     "fios": "2 fios",
+     "pag": "20"
+    },
+    {
+     "nome": "Floreira",
+     "ponto": "Ponto cheio",
+     "cor": "terracota",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Flores",
+     "ponto": "Pontinho pétala (margarida)",
+     "cor": "rosa-antigo",
+     "fios": "2 fios",
+     "pag": "25"
+    },
+    {
+     "nome": "Miolos",
+     "ponto": "Nó francês",
+     "cor": "amarelo-manteiga",
+     "fios": "2 fios",
+     "pag": "26"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Ponto cheio",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "24"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "azul-céu",
+     "hex": "#86b3d6"
+    },
+    {
+     "nome": "branco",
+     "hex": "#fdfcf8"
+    },
+    {
+     "nome": "terracota",
+     "hex": "#c26f4d"
+    },
+    {
+     "nome": "rosa-antigo",
+     "hex": "#c4878d"
+    },
+    {
+     "nome": "amarelo-manteiga",
+     "hex": "#efcf6e"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    }
+   ],
+   "dica": "Linhas retas primeiro, com pontos do mesmo tamanho; as flores por último.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-t04.pdf",
+    "previa": "riscos/botanica/cb-t04-p.webp",
+    "simulacao": "riscos/botanica/cb-t04-s.jpg",
+    "risco": "riscos/botanica/cb-t04-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-t04-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-t05",
+   "n": 0,
+   "rotulo": "Intermediário 5",
+   "colecao": "Coleção Botânica",
+   "titulo": "Pássaro no galho",
+   "categoria": "Coleção Botânica",
+   "nivel": "Intermediário",
+   "nivel_n": 2,
+   "nivel_prancha": "Intermediário",
+   "tempo": "3 a 4 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Corpo do pássaro",
+     "ponto": "Ponto cheio",
+     "cor": "azul-céu",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Peito",
+     "ponto": "Ponto cheio",
+     "cor": "amarelo-manteiga",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Olho",
+     "ponto": "Nó francês",
+     "cor": "grafite",
+     "fios": "2 fios",
+     "pag": "26"
+    },
+    {
+     "nome": "Galho",
+     "ponto": "Ponto haste",
+     "cor": "marrom",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Ponto cheio",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "24"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "azul-céu",
+     "hex": "#86b3d6"
+    },
+    {
+     "nome": "amarelo-manteiga",
+     "hex": "#efcf6e"
+    },
+    {
+     "nome": "grafite",
+     "hex": "#4b4b52"
+    },
+    {
+     "nome": "marrom",
+     "hex": "#7b5135"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    }
+   ],
+   "dica": "No pássaro, acompanhe a direção das penas com os pontos.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-t05.pdf",
+    "previa": "riscos/botanica/cb-t05-p.webp",
+    "simulacao": "riscos/botanica/cb-t05-s.jpg",
+    "risco": "riscos/botanica/cb-t05-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-t05-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-t06",
+   "n": 0,
+   "rotulo": "Intermediário 6",
+   "colecao": "Coleção Botânica",
+   "titulo": "Bule com flores",
+   "categoria": "Coleção Botânica",
+   "nivel": "Intermediário",
+   "nivel_n": 2,
+   "nivel_prancha": "Intermediário",
+   "tempo": "4 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Bule",
+     "ponto": "Ponto atrás",
+     "cor": "caramelo",
+     "fios": "2 fios",
+     "pag": "20"
+    },
+    {
+     "nome": "Coração",
+     "ponto": "Ponto cheio",
+     "cor": "rosa-antigo",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Flores",
+     "ponto": "Pontinho pétala (margarida)",
+     "cor": "rosa-claro",
+     "fios": "2 fios",
+     "pag": "25"
+    },
+    {
+     "nome": "Miolos",
+     "ponto": "Nó francês",
+     "cor": "amarelo-manteiga",
+     "fios": "2 fios",
+     "pag": "26"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Pontinho pétala (margarida)",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "25"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "caramelo",
+     "hex": "#c99a5b"
+    },
+    {
+     "nome": "rosa-antigo",
+     "hex": "#c4878d"
+    },
+    {
+     "nome": "rosa-claro",
+     "hex": "#ecaab6"
+    },
+    {
+     "nome": "amarelo-manteiga",
+     "hex": "#efcf6e"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    }
+   ],
+   "dica": "Borde o bule em ponto atrás e só então as flores.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-t06.pdf",
+    "previa": "riscos/botanica/cb-t06-p.webp",
+    "simulacao": "riscos/botanica/cb-t06-s.jpg",
+    "risco": "riscos/botanica/cb-t06-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-t06-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-t07",
+   "n": 0,
+   "rotulo": "Intermediário 7",
+   "colecao": "Coleção Botânica",
+   "titulo": "Cogumelos do jardim",
+   "categoria": "Coleção Botânica",
+   "nivel": "Intermediário",
+   "nivel_n": 2,
+   "nivel_prancha": "Intermediário",
+   "tempo": "3 a 4 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Chapéus",
+     "ponto": "Ponto cheio",
+     "cor": "vermelho",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Pintinhas",
+     "ponto": "Nó francês",
+     "cor": "branco",
+     "fios": "2 fios",
+     "pag": "26"
+    },
+    {
+     "nome": "Talos",
+     "ponto": "Ponto cheio",
+     "cor": "creme",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Plantinhas",
+     "ponto": "Ponto haste",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Florzinhas",
+     "ponto": "Pontinho pétala (margarida)",
+     "cor": "rosa-antigo",
+     "fios": "2 fios",
+     "pag": "25"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "vermelho",
+     "hex": "#b8353a"
+    },
+    {
+     "nome": "branco",
+     "hex": "#fdfcf8"
+    },
+    {
+     "nome": "creme",
+     "hex": "#efe2c2"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    },
+    {
+     "nome": "rosa-antigo",
+     "hex": "#c4878d"
+    }
+   ],
+   "dica": "Faça as pintinhas brancas por último, por cima do vermelho.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-t07.pdf",
+    "previa": "riscos/botanica/cb-t07-p.webp",
+    "simulacao": "riscos/botanica/cb-t07-s.jpg",
+    "risco": "riscos/botanica/cb-t07-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-t07-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-t08",
+   "n": 0,
+   "rotulo": "Intermediário 8",
+   "colecao": "Coleção Botânica",
+   "titulo": "Coroa botânica",
+   "categoria": "Coleção Botânica",
+   "nivel": "Intermediário",
+   "nivel_n": 2,
+   "nivel_prancha": "Intermediário",
+   "tempo": "4 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Ramo circular",
+     "ponto": "Ponto haste",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Pontinho pétala (margarida)",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "25"
+    },
+    {
+     "nome": "Flores",
+     "ponto": "Pontinho pétala (margarida)",
+     "cor": "rosa-claro",
+     "fios": "2 fios",
+     "pag": "25"
+    },
+    {
+     "nome": "Miolos",
+     "ponto": "Nó francês",
+     "cor": "amarelo-manteiga",
+     "fios": "2 fios",
+     "pag": "26"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    },
+    {
+     "nome": "rosa-claro",
+     "hex": "#ecaab6"
+    },
+    {
+     "nome": "amarelo-manteiga",
+     "hex": "#efcf6e"
+    }
+   ],
+   "dica": "Gire o bastidor enquanto borda para manter o círculo uniforme.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-t08.pdf",
+    "previa": "riscos/botanica/cb-t08-p.webp",
+    "simulacao": "riscos/botanica/cb-t08-s.jpg",
+    "risco": "riscos/botanica/cb-t08-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-t08-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-t09",
+   "n": 0,
+   "rotulo": "Intermediário 9",
+   "colecao": "Coleção Botânica",
+   "titulo": "Abelha no jardim",
+   "categoria": "Coleção Botânica",
+   "nivel": "Intermediário",
+   "nivel_n": 2,
+   "nivel_prancha": "Intermediário",
+   "tempo": "2 a 3 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Listras",
+     "ponto": "Ponto cheio",
+     "cor": "amarelo-ouro",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Listras escuras",
+     "ponto": "Ponto cheio",
+     "cor": "grafite",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Asas",
+     "ponto": "Ponto atrás",
+     "cor": "grafite",
+     "fios": "2 fios",
+     "pag": "20"
+    },
+    {
+     "nome": "Caminho",
+     "ponto": "Ponto paralelo (alinhavo)",
+     "cor": "grafite",
+     "fios": "2 fios",
+     "pag": ""
+    }
+   ],
+   "cores": [
+    {
+     "nome": "amarelo-ouro",
+     "hex": "#e9b43a"
+    },
+    {
+     "nome": "grafite",
+     "hex": "#4b4b52"
+    }
+   ],
+   "dica": "O caminho tracejado é um ponto paralelo: mantenha o espaço entre os pontos igual.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-t09.pdf",
+    "previa": "riscos/botanica/cb-t09-p.webp",
+    "simulacao": "riscos/botanica/cb-t09-s.jpg",
+    "risco": "riscos/botanica/cb-t09-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-t09-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-t10",
+   "n": 0,
+   "rotulo": "Intermediário 10",
+   "colecao": "Coleção Botânica",
+   "titulo": "Folha costela-de-adão",
+   "categoria": "Coleção Botânica",
+   "nivel": "Intermediário",
+   "nivel_n": 2,
+   "nivel_prancha": "Intermediário",
+   "tempo": "5 a 6 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Folha",
+     "ponto": "Ponto cheio degradê (longo e curto)",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "31"
+    },
+    {
+     "nome": "Nervuras",
+     "ponto": "Ponto haste",
+     "cor": "verde-musgo",
+     "fios": "2 fios",
+     "pag": "22"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    },
+    {
+     "nome": "verde-musgo",
+     "hex": "#66773c"
+    }
+   ],
+   "dica": "Áreas grandes pedem pontos longos e curtos; não estique demais os fios.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-t10.pdf",
+    "previa": "riscos/botanica/cb-t10-p.webp",
+    "simulacao": "riscos/botanica/cb-t10-s.jpg",
+    "risco": "riscos/botanica/cb-t10-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-t10-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-a01",
+   "n": 0,
+   "rotulo": "Avançado 1",
+   "colecao": "Coleção Botânica",
+   "titulo": "Peônia clássica",
+   "categoria": "Coleção Botânica",
+   "nivel": "Avançado",
+   "nivel_n": 3,
+   "nivel_prancha": "Avançado",
+   "tempo": "6 a 8 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Pétalas",
+     "ponto": "Ponto cheio degradê (longo e curto)",
+     "cor": "rosa-claro",
+     "fios": "2 fios",
+     "pag": "31"
+    },
+    {
+     "nome": "Sombras das pétalas",
+     "ponto": "Ponto cheio degradê (longo e curto)",
+     "cor": "rosa-antigo",
+     "fios": "2 fios",
+     "pag": "31"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Ponto cheio",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Nervuras",
+     "ponto": "Ponto haste",
+     "cor": "verde-musgo",
+     "fios": "2 fios",
+     "pag": "22"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "rosa-claro",
+     "hex": "#ecaab6"
+    },
+    {
+     "nome": "rosa-antigo",
+     "hex": "#c4878d"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    },
+    {
+     "nome": "verde-musgo",
+     "hex": "#66773c"
+    }
+   ],
+   "dica": "Borde das pétalas de trás para as da frente, clareando aos poucos.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-a01.pdf",
+    "previa": "riscos/botanica/cb-a01-p.webp",
+    "simulacao": "riscos/botanica/cb-a01-s.jpg",
+    "risco": "riscos/botanica/cb-a01-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-a01-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-a02",
+   "n": 0,
+   "rotulo": "Avançado 2",
+   "colecao": "Coleção Botânica",
+   "titulo": "Hortênsia em flor",
+   "categoria": "Coleção Botânica",
+   "nivel": "Avançado",
+   "nivel_n": 3,
+   "nivel_prancha": "Avançado",
+   "tempo": "6 a 8 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Florzinhas",
+     "ponto": "Ponto cheio",
+     "cor": "azul-hortênsia",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Miolos",
+     "ponto": "Nó francês",
+     "cor": "branco",
+     "fios": "2 fios",
+     "pag": "26"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Ponto cheio",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Caule",
+     "ponto": "Ponto haste",
+     "cor": "verde-musgo",
+     "fios": "2 fios",
+     "pag": "22"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "azul-hortênsia",
+     "hex": "#7d9fd6"
+    },
+    {
+     "nome": "branco",
+     "hex": "#fdfcf8"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    },
+    {
+     "nome": "verde-musgo",
+     "hex": "#66773c"
+    }
+   ],
+   "dica": "Alterne dois tons de azul entre as florzinhas para dar volume.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-a02.pdf",
+    "previa": "riscos/botanica/cb-a02-p.webp",
+    "simulacao": "riscos/botanica/cb-a02-s.jpg",
+    "risco": "riscos/botanica/cb-a02-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-a02-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-a03",
+   "n": 0,
+   "rotulo": "Avançado 3",
+   "colecao": "Coleção Botânica",
+   "titulo": "Girassol detalhado",
+   "categoria": "Coleção Botânica",
+   "nivel": "Avançado",
+   "nivel_n": 3,
+   "nivel_prancha": "Avançado",
+   "tempo": "6 a 8 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Pétalas",
+     "ponto": "Ponto cheio degradê (longo e curto)",
+     "cor": "amarelo-ouro",
+     "fios": "2 fios",
+     "pag": "31"
+    },
+    {
+     "nome": "Miolo",
+     "ponto": "Nó francês",
+     "cor": "marrom",
+     "fios": "2 fios",
+     "pag": "26"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Ponto cheio",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Caule",
+     "ponto": "Ponto haste",
+     "cor": "verde-musgo",
+     "fios": "2 fios",
+     "pag": "22"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "amarelo-ouro",
+     "hex": "#e9b43a"
+    },
+    {
+     "nome": "marrom",
+     "hex": "#7b5135"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    },
+    {
+     "nome": "verde-musgo",
+     "hex": "#66773c"
+    }
+   ],
+   "dica": "O miolo leva muitos nós franceses: comece pelo centro e vá abrindo em espiral.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-a03.pdf",
+    "previa": "riscos/botanica/cb-a03-p.webp",
+    "simulacao": "riscos/botanica/cb-a03-s.jpg",
+    "risco": "riscos/botanica/cb-a03-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-a03-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-a04",
+   "n": 0,
+   "rotulo": "Avançado 4",
+   "colecao": "Coleção Botânica",
+   "titulo": "Terrário com suculentas",
+   "categoria": "Coleção Botânica",
+   "nivel": "Avançado",
+   "nivel_n": 3,
+   "nivel_prancha": "Avançado",
+   "tempo": "6 a 8 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Vidro",
+     "ponto": "Ponto atrás",
+     "cor": "grafite",
+     "fios": "2 fios",
+     "pag": "20"
+    },
+    {
+     "nome": "Suculentas",
+     "ponto": "Ponto cheio",
+     "cor": "verde-sálvia",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Ponto cheio",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Pedrinhas",
+     "ponto": "Nó francês",
+     "cor": "rosa-claro",
+     "fios": "2 fios",
+     "pag": "26"
+    },
+    {
+     "nome": "Terra",
+     "ponto": "Nó francês",
+     "cor": "marrom",
+     "fios": "2 fios",
+     "pag": "26"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "grafite",
+     "hex": "#4b4b52"
+    },
+    {
+     "nome": "verde-sálvia",
+     "hex": "#8fae8a"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    },
+    {
+     "nome": "rosa-claro",
+     "hex": "#ecaab6"
+    },
+    {
+     "nome": "marrom",
+     "hex": "#7b5135"
+    }
+   ],
+   "dica": "Borde as plantas antes do vidro, para o contorno ficar limpo por cima.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-a04.pdf",
+    "previa": "riscos/botanica/cb-a04-p.webp",
+    "simulacao": "riscos/botanica/cb-a04-s.jpg",
+    "risco": "riscos/botanica/cb-a04-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-a04-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-a05",
+   "n": 0,
+   "rotulo": "Avançado 5",
+   "colecao": "Coleção Botânica",
+   "titulo": "Estufa do jardim",
+   "categoria": "Coleção Botânica",
+   "nivel": "Avançado",
+   "nivel_n": 3,
+   "nivel_prancha": "Avançado",
+   "tempo": "8 a 10 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Estrutura",
+     "ponto": "Ponto atrás",
+     "cor": "verde-musgo",
+     "fios": "2 fios",
+     "pag": "20"
+    },
+    {
+     "nome": "Vasinhos",
+     "ponto": "Ponto cheio",
+     "cor": "terracota",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Plantas",
+     "ponto": "Ponto haste",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Flores",
+     "ponto": "Nó francês",
+     "cor": "rosa-antigo",
+     "fios": "2 fios",
+     "pag": "26"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "verde-musgo",
+     "hex": "#66773c"
+    },
+    {
+     "nome": "terracota",
+     "hex": "#c26f4d"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    },
+    {
+     "nome": "rosa-antigo",
+     "hex": "#c4878d"
+    }
+   ],
+   "dica": "Muitas linhas retas: marque bem o risco e use pontos curtos.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-a05.pdf",
+    "previa": "riscos/botanica/cb-a05-p.webp",
+    "simulacao": "riscos/botanica/cb-a05-s.jpg",
+    "risco": "riscos/botanica/cb-a05-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-a05-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-a06",
+   "n": 0,
+   "rotulo": "Avançado 6",
+   "colecao": "Coleção Botânica",
+   "titulo": "Beija-flor e hibisco",
+   "categoria": "Coleção Botânica",
+   "nivel": "Avançado",
+   "nivel_n": 3,
+   "nivel_prancha": "Avançado",
+   "tempo": "6 a 8 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Beija-flor",
+     "ponto": "Ponto cheio degradê (longo e curto)",
+     "cor": "verde-água",
+     "fios": "2 fios",
+     "pag": "31"
+    },
+    {
+     "nome": "Bico e olho",
+     "ponto": "Ponto preso",
+     "cor": "grafite",
+     "fios": "2 fios",
+     "pag": "30"
+    },
+    {
+     "nome": "Hibisco",
+     "ponto": "Ponto cheio degradê (longo e curto)",
+     "cor": "coral",
+     "fios": "2 fios",
+     "pag": "31"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Ponto cheio",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Ramos",
+     "ponto": "Ponto haste",
+     "cor": "verde-musgo",
+     "fios": "2 fios",
+     "pag": "22"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "verde-água",
+     "hex": "#9cc9c1"
+    },
+    {
+     "nome": "grafite",
+     "hex": "#4b4b52"
+    },
+    {
+     "nome": "coral",
+     "hex": "#e5767a"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    },
+    {
+     "nome": "verde-musgo",
+     "hex": "#66773c"
+    }
+   ],
+   "dica": "No beija-flor, siga a direção das penas, do bico para a cauda.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-a06.pdf",
+    "previa": "riscos/botanica/cb-a06-p.webp",
+    "simulacao": "riscos/botanica/cb-a06-s.jpg",
+    "risco": "riscos/botanica/cb-a06-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-a06-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-a07",
+   "n": 0,
+   "rotulo": "Avançado 7",
+   "colecao": "Coleção Botânica",
+   "titulo": "Bicicleta florida",
+   "categoria": "Coleção Botânica",
+   "nivel": "Avançado",
+   "nivel_n": 3,
+   "nivel_prancha": "Avançado",
+   "tempo": "6 a 8 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Quadro",
+     "ponto": "Ponto haste",
+     "cor": "verde-água",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Rodas e raios",
+     "ponto": "Ponto atrás",
+     "cor": "grafite",
+     "fios": "2 fios",
+     "pag": "20"
+    },
+    {
+     "nome": "Cesta",
+     "ponto": "Ponto cheio",
+     "cor": "caramelo",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Flores",
+     "ponto": "Pontinho pétala (margarida)",
+     "cor": "rosa-claro",
+     "fios": "2 fios",
+     "pag": "25"
+    },
+    {
+     "nome": "Miolos",
+     "ponto": "Nó francês",
+     "cor": "amarelo-manteiga",
+     "fios": "2 fios",
+     "pag": "26"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "verde-água",
+     "hex": "#9cc9c1"
+    },
+    {
+     "nome": "grafite",
+     "hex": "#4b4b52"
+    },
+    {
+     "nome": "caramelo",
+     "hex": "#c99a5b"
+    },
+    {
+     "nome": "rosa-claro",
+     "hex": "#ecaab6"
+    },
+    {
+     "nome": "amarelo-manteiga",
+     "hex": "#efcf6e"
+    }
+   ],
+   "dica": "Rodas pedem pontos atrás bem curtos para ficarem redondas.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-a07.pdf",
+    "previa": "riscos/botanica/cb-a07-p.webp",
+    "simulacao": "riscos/botanica/cb-a07-s.jpg",
+    "risco": "riscos/botanica/cb-a07-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-a07-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-a08",
+   "n": 0,
+   "rotulo": "Avançado 8",
+   "colecao": "Coleção Botânica",
+   "titulo": "Casinha de passarinho",
+   "categoria": "Coleção Botânica",
+   "nivel": "Avançado",
+   "nivel_n": 3,
+   "nivel_prancha": "Avançado",
+   "tempo": "6 a 8 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Casinha",
+     "ponto": "Ponto cheio",
+     "cor": "caramelo",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Telhado",
+     "ponto": "Ponto cheio",
+     "cor": "terracota",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Coração",
+     "ponto": "Ponto cheio",
+     "cor": "marrom",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Flores",
+     "ponto": "Pontinho pétala (margarida)",
+     "cor": "rosa-claro",
+     "fios": "2 fios",
+     "pag": "25"
+    },
+    {
+     "nome": "Ramos e folhas",
+     "ponto": "Ponto haste",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "22"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "caramelo",
+     "hex": "#c99a5b"
+    },
+    {
+     "nome": "terracota",
+     "hex": "#c26f4d"
+    },
+    {
+     "nome": "marrom",
+     "hex": "#7b5135"
+    },
+    {
+     "nome": "rosa-claro",
+     "hex": "#ecaab6"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    }
+   ],
+   "dica": "Borde a casinha primeiro e depois a moldura de flores ao redor.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-a08.pdf",
+    "previa": "riscos/botanica/cb-a08-p.webp",
+    "simulacao": "riscos/botanica/cb-a08-s.jpg",
+    "risco": "riscos/botanica/cb-a08-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-a08-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-a09",
+   "n": 0,
+   "rotulo": "Avançado 9",
+   "colecao": "Coleção Botânica",
+   "titulo": "Flor de cerejeira",
+   "categoria": "Coleção Botânica",
+   "nivel": "Avançado",
+   "nivel_n": 3,
+   "nivel_prancha": "Avançado",
+   "tempo": "5 a 6 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Galho",
+     "ponto": "Ponto haste",
+     "cor": "marrom",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Flores",
+     "ponto": "Ponto cheio",
+     "cor": "rosa-claro",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Miolos",
+     "ponto": "Nó francês",
+     "cor": "amarelo-manteiga",
+     "fios": "2 fios",
+     "pag": "26"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Ponto cheio",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "24"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "marrom",
+     "hex": "#7b5135"
+    },
+    {
+     "nome": "rosa-claro",
+     "hex": "#ecaab6"
+    },
+    {
+     "nome": "amarelo-manteiga",
+     "hex": "#efcf6e"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    }
+   ],
+   "dica": "Faça o galho em duas linhas de ponto haste lado a lado para ganhar espessura.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-a09.pdf",
+    "previa": "riscos/botanica/cb-a09-p.webp",
+    "simulacao": "riscos/botanica/cb-a09-s.jpg",
+    "risco": "riscos/botanica/cb-a09-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-a09-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  },
+  {
+   "id": "cb-a10",
+   "n": 0,
+   "rotulo": "Avançado 10",
+   "colecao": "Coleção Botânica",
+   "titulo": "Frase com moldura floral",
+   "categoria": "Coleção Botânica",
+   "nivel": "Avançado",
+   "nivel_n": 3,
+   "nivel_prancha": "Avançado",
+   "tempo": "6 a 8 h",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Letreiro",
+     "ponto": "Ponto haste",
+     "cor": "marrom",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Coração",
+     "ponto": "Ponto cheio",
+     "cor": "rosa-antigo",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Moldura",
+     "ponto": "Ponto haste",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Folhinhas",
+     "ponto": "Pontinho pétala (margarida)",
+     "cor": "verde-folha",
+     "fios": "2 fios",
+     "pag": "25"
+    },
+    {
+     "nome": "Flores",
+     "ponto": "Nó francês",
+     "cor": "rosa-claro",
+     "fios": "2 fios",
+     "pag": "26"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "marrom",
+     "hex": "#7b5135"
+    },
+    {
+     "nome": "rosa-antigo",
+     "hex": "#c4878d"
+    },
+    {
+     "nome": "verde-folha",
+     "hex": "#6f9a52"
+    },
+    {
+     "nome": "rosa-claro",
+     "hex": "#ecaab6"
+    }
+   ],
+   "dica": "Borde a frase antes da moldura e confira o espaçamento entre as letras.",
+   "validacao": "Pontos, cores e tempo são sugestões da Flora IA, ainda em validação pela Renata.",
+   "arquivos": {
+    "pdf": "riscos/botanica/cb-a10.pdf",
+    "previa": "riscos/botanica/cb-a10-p.webp",
+    "simulacao": "riscos/botanica/cb-a10-s.jpg",
+    "risco": "riscos/botanica/cb-a10-risco.png",
+    "cor_preenchido": "riscos/botanica/cb-a10-c.webp"
+   },
+   "origem": "Coleção Botânica do Jardim de Pontos, de Renata Cerqueira da Costa (2026). Risco vetorizado a partir da prancha; revise antes de vender",
+   "rotulos": {
+    "sim": "Simulação digital, não é foto de peça bordada · motor de pontos",
+    "cor": "Mapa de cores (plano) · cores tiradas da prancha colorida",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   }
+  }
+ ],
+ "nota_preenchido": "Versão preenchida: formas fechadas (pétalas, folhas, corpos) em ponto cheio; formas largas em cheio longo e curto; miolos em nós franceses; caules e linhas no ponto da ficha.",
+ "selecao": "Seleção FloraIA, revisada pela Renata em 07/12/2026: Fácil 04, 05 e 57; Intermediário 18, 42, 44, 63 e 66; Avançado 52, 70 e 72; mais o mostruário Jardim dos Pontos. Os outros riscos do livro estão em acervo/riscos-fora-da-selecao.",
+ "colecoes": {
+  "Coleção Botânica": {
+   "capa": "riscos/botanica/capa.webp",
+   "alt": "Os 30 riscos da Coleção Botânica bordados em bastidores, organizados por nível",
+   "texto": "30 riscos novos em três níveis. Imagem de vitrine: simulação digital, não é foto de peças bordadas."
+  },
+  "Ateliê Flora": {
+   "capa": "riscos/atelie/capa.webp",
+   "alt": "Prévias dos riscos do Ateliê Flora: tulipa, trio de tulipas, girassol, mar e surf e regador",
+   "texto": "Riscos do kit Jardim de Pontos e riscos criados com o motor de traço da FloraIA, com PDF em tamanho real. Imagens de referência ilustrativas."
+  }
+ },
+ "oculto_nota": "09/12/2026: a Renata pediu para retirar os riscos antigos. Os 12 riscos marcados \"oculto\" saem da biblioteca, mas continuam aqui (o mostruário jdp é usado pela trilha). Apague o campo para mostrar de novo. Em 09/12, mais tarde: o mostruário jdp volta a aparecer, a pedido da Renata; os 11 riscos do livro seguem guardados.",
+ "formato_nota": "09/12/2026: formato único da biblioteca. Todo risco visível tem card em bastidor (previa), Como pode ficar (simulacao), Cores (cor_preenchido, quando difere da simulação), Risco (PNG em alta) e PDF A4 1:1 com régua de 5 cm. Coleção Botânica: risco vetorizado da prancha de traço, cores tiradas da prancha colorida, prévia pelo motor de pontos. Ateliê Flora: card em bastidor montado a partir da imagem de referência."
+}

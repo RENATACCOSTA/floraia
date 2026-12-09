@@ -653,6 +653,7 @@ input[type=range]{accent-color:var(--rose);padding:0;border:0;background:none;mi
 .nv{display:inline-block;font-size:11px;border-radius:6px;padding:1px 6px;margin-right:4px;font-weight:600}
 .nv1{background:#e5f0dc;color:#3f6a2c}.nv2{background:#f8ebcd;color:#7a5a12}.nv3{background:#f4dcdc;color:#8a2f33}
 #v-riscos .rchips{display:flex;gap:3px;margin-top:5px}#v-riscos .rchips i{flex:none;width:14px;height:14px;border-radius:50%;border:1px solid #0002;display:inline-block}
+#v-riscos .rnovo{display:inline-block;margin-left:6px;padding:0 7px;border-radius:999px;background:#e7efe1;color:#4f6b3f;font-size:11px;font-weight:600}#rBox .rbaixa{background:#f6eef0;border-radius:10px;padding:8px 12px;margin-top:12px;font-size:13px;color:#6b4a52}
 #v-riscos .rnote{font-size:13px;color:#7a6654;background:#fbf6ee;border-radius:10px;padding:8px 12px}
 #rDet{position:fixed;inset:0;background:#2b1f1699;z-index:60;display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:24px 10px}
 #rDet.hide{display:none}
@@ -704,7 +705,7 @@ input[type=range]{accent-color:var(--rose);padding:0;border:0;background:none;mi
 
 <section id="v-riscos" class="view band hide"><div class="wrap">
   <h2>Biblioteca de riscos</h2>
-  <p>Os 72 riscos do livro <b>Jardim de Pontos</b> e o mostruário <b>Jardim dos Pontos</b>, por categoria, com nível, cores sugeridas e uma prévia de como pode ficar pronto, preenchida em ponto cheio.</p>
+  <p>Os 72 riscos do livro <b>Jardim de Pontos</b>, os 30 riscos novos da <b>Coleção Botânica</b> e o mostruário <b>Jardim dos Pontos</b>, por categoria, com nível, cores sugeridas e uma prévia de como pode ficar pronto, preenchida em ponto cheio.</p>
   <p class="rnote">As prévias são <b>simulações digitais, não fotos de peças bordadas</b>. Cores e pontos seguem a ficha de cada risco; elementos sem cor na ficha aparecem em verde-folha.</p>
   <div class="rfil" id="rCat"></div>
   <div class="rfil" id="rNiv"></div>
@@ -2799,7 +2800,7 @@ function RiscoExportFactory(Svg) {
 /* Biblioteca de riscos: dados em riscos/biblioteca.json */
 (()=>{
   const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const CATS=['Todas','Flores e folhagens','Natal','Bichinhos, frutas e mais','Mostruário de pontos','♥ Favoritos','🧵 Com minhas linhas'], NIVS=['Todos','Fácil','Intermediário','Avançado'];
+  const CATS=['Todas','Coleção Botânica','Flores e folhagens','Natal','Bichinhos, frutas e mais','Mostruário de pontos','♥ Favoritos','🧵 Com minhas linhas'], NIVS=['Todos','Fácil','Intermediário','Avançado'];
   const HEX={'verde-folha':'#6f9a52'};
   let LIB=[], cat='Todas', niv='Todos', q='', loaded=null;
   /* favoritos e histórico: neste aparelho e, quando há conta, também em data/users/{id}/biblioteca */
@@ -2821,10 +2822,10 @@ function RiscoExportFactory(Svg) {
   const nv=r=>`<span class="nv nv${r.nivel_n}">${esc(r.nivel)}</span>`;
   function draw(){
     pills($('#rCat'),CATS,()=>cat,v=>cat=v); pills($('#rNiv'),NIVS,()=>niv,v=>niv=v);
-    const L=LIB.filter(r=>(cat==='Todas'||r.categoria===cat||(cat==='♥ Favoritos'&&isFav(r.id))||(cat==='🧵 Com minhas linhas'&&r.n>0&&window.JP_MEADAS&&JP_MEADAS.canStitch(r.cores)))&&(niv==='Todos'||r.nivel===niv)&&(!q||norm(r.titulo).includes(norm(q))));
+    const L=LIB.filter(r=>(cat==='Todas'||r.categoria===cat||(cat==='♥ Favoritos'&&isFav(r.id))||(cat==='🧵 Com minhas linhas'&&(r.n>0||r.colecao)&&window.JP_MEADAS&&JP_MEADAS.canStitch(r.cores)))&&(niv==='Todos'||r.nivel===niv)&&(!q||norm(r.titulo).includes(norm(q))));
     $('#rCont').textContent=L.length+(L.length===1?' risco':' riscos');
     $('#rGrid').innerHTML=L.map(r=>`<div class="rcw"><button type="button" class="rfav" data-id="${esc(r.id)}" aria-pressed="${isFav(r.id)}" aria-label="Favoritar ${esc(r.titulo)}">${isFav(r.id)?'♥':'♡'}</button><button type="button" class="rcard" data-id="${esc(r.id)}"><img src="${esc(r.arquivos.previa_preenchido||r.arquivos.previa)}" alt="Prévia simulada de ${esc(r.titulo)}" loading="lazy" decoding="async">
-      <div><b>${r.n?esc(String(r.n).padStart(2,'0'))+' · ':''}${esc(r.titulo)}</b><small>${nv(r)}${esc(r.tempo)}${window.JP_MEADAS&&JP_MEADAS.count()&&r.n>0&&JP_MEADAS.canStitch(r.cores)?'<span class="rmd" title="Você tem linhas para este risco">✓ suas linhas</span>':''}</small>
+      <div><b>${r.n?esc(String(r.n).padStart(2,'0'))+' · ':''}${esc(r.titulo)}</b><small>${nv(r)}${esc(r.tempo)}${r.colecao?'<span class="rnovo">Novo</span>':''}${window.JP_MEADAS&&JP_MEADAS.count()&&(r.n>0||r.colecao)&&JP_MEADAS.canStitch(r.cores)?'<span class="rmd" title="Você tem linhas para este risco">✓ suas linhas</span>':''}</small>
       <span class="rchips">${r.cores.map(c=>`<i style="background:${esc(c.hex)}" title="${esc(c.nome)}"></i>`).join('')}</span></div></button></div>`).join('')||(cat==='♥ Favoritos'?'<p class="af-empty" style="grid-column:1/-1">Nenhum favorito ainda. Toque no coração ♡ de um risco para guardar aqui.</p>':cat==='🧵 Com minhas linhas'?'<p class="af-empty" style="grid-column:1/-1">Nenhum risco fecha com as linhas anotadas. <a href="#meadas">Abrir Minhas meadas</a></p>':'<p>Nenhum risco com esses filtros.</p>');
     $('#rGrid').querySelectorAll('.rfav').forEach(b=>b.onclick=()=>{const on=toggleFav(b.dataset.id);if(cat==='♥ Favoritos')draw();else{b.setAttribute('aria-pressed',on);b.textContent=on?'♥':'♡'}});
     $('#rGrid').querySelectorAll('.rcard').forEach(b=>b.onclick=()=>open(b.dataset.id));
@@ -2835,11 +2836,11 @@ function RiscoExportFactory(Svg) {
     HIST=[id,...HIST.filter(x=>x!==id)].slice(0,20); persist();
     const hex=c=>(r.cores.find(x=>x.nome===c)||{}).hex||HEX[c]||'#6f9a52';
     $('#rBox').innerHTML=`<button class="x" type="button" aria-label="Fechar">×</button>
-      <small style="color:#8a7563">${esc(r.categoria)}${r.n?' · Risco '+String(r.n).padStart(2,'0'):''}</small>
+      <small style="color:#8a7563">${esc(r.categoria)}${r.n?' · Risco '+String(r.n).padStart(2,'0'):''}${r.rotulo?' · '+esc(r.rotulo):''}</small>
       <h2 style="margin:2px 0 6px">${esc(r.titulo)}</h2>
       <p style="margin:0 0 8px">${nv(r)} <b>Tempo:</b> ${esc(r.tempo)}</p>
       <div class="cols"><div>
-        <div class="tabs">${Object.entries(r.arquivos.preenchido?{fill:'Como pode ficar',sim:'Pontos do livro',cor:'Cores',risco:'Risco'}:{sim:'Como pode ficar',cor:'Cores',risco:'Risco'}).map(([k,t],i)=>`<button type="button" data-v="${k}" class="${i?'':'on'}">${t}</button>`).join('')}</div>
+        <div class="tabs">${Object.entries(r.arquivos.preenchido?{fill:'Como pode ficar',sim:'Pontos do livro',cor:'Cores',risco:'Risco'}:r.colecao?{sim:'Como pode ficar',risco:'Risco'}:{sim:'Como pode ficar',cor:'Cores',risco:'Risco'}).map(([k,t],i)=>`<button type="button" data-v="${k}" class="${i?'':'on'}">${t}</button>`).join('')}</div>
         <div class="vis"><img id="rImg" alt=""><span class="lbl" id="rLbl"></span></div>
       </div><div>
         <h3 style="margin:4px 0">Combinação de cores</h3>
@@ -2850,14 +2851,15 @@ function RiscoExportFactory(Svg) {
         ${r.arquivos.preenchido?`<p style="font-size:12.5px;color:#7a6654;margin:8px 0 0"><b>Como pode ficar</b> mostra a versão preenchida: pétalas, folhas e corpos em ponto cheio (formas largas em cheio longo e curto) e miolos em nós franceses; caules e linhas seguem o ponto da ficha. A aba <b>Pontos do livro</b> mostra exatamente os pontos da tabela.</p>`:''}
         ${r.versao_enriquecida?`<div style="background:#f3eefa;border-radius:10px;padding:10px 12px;margin-top:12px"><b>✨ Versão enriquecida</b><p style="margin:4px 0 8px;font-size:13.5px">${esc(r.versao_enriquecida.nota)}</p><table>${r.versao_enriquecida.elementos.map(e=>`<tr><td>${esc(e.nome)}</td><td>${esc(e.ponto)}${e.pag?` <small style="color:#8a7563">(pág. ${esc(e.pag)})</small>`:''}</td><td>${esc(e.cor)}</td><td>${esc(e.fios)}</td></tr>`).join('')}</table><div class="acts"><button class="btn" type="button" id="rPdf2">Baixar versão enriquecida (PDF)</button></div></div>`:''}
         ${r.dica?`<p style="background:#fbf6ee;border-radius:10px;padding:8px 12px;margin-top:12px"><b>Dica:</b> ${esc(r.dica)}</p>`:''}
-        <div class="acts"><button class="btn" type="button" id="rPdf">Baixar risco (PDF)</button><button class="btn ghost" type="button" id="rLab">Colorir no Laboratório</button><button class="btn ghost" type="button" id="rFav" aria-pressed="${isFav(r.id)}">${isFav(r.id)?'♥ Nos favoritos':'♡ Favoritar'}</button>${r.aula?`<a class="btn ghost" href="${esc(r.aula)}">Ver vídeo-aulas</a>`:''}</div>
+        ${r.baixa_res?`<p class="rbaixa"><b>Risco novo da Coleção Botânica.</b> Por enquanto há só a prévia em tamanho de miniatura, que ainda não serve para imprimir. O PDF para transferir (A4 e bastidores de 15 e 20 cm) chega quando o arquivo em alta resolução estiver pronto. ${esc(r.validacao||'')}</p>`:''}
+        <div class="acts">${r.arquivos.pdf?'<button class="btn" type="button" id="rPdf">Baixar risco (PDF)</button>':''}<button class="btn ghost" type="button" id="rLab">Colorir no Laboratório</button><button class="btn ghost" type="button" id="rFav" aria-pressed="${isFav(r.id)}">${isFav(r.id)?'♥ Nos favoritos':'♡ Favoritar'}</button>${r.aula?`<a class="btn ghost" href="${esc(r.aula)}">Ver vídeo-aulas</a>`:''}</div>
         <p style="font-size:12px;color:#8a7563;margin-top:10px">${r.pagina_livro?`Ficha completa na pág. ${esc(r.pagina_livro)} do livro. Imprima o PDF em escala 100% e confira a régua de 5 cm. `:''}${esc(r.origem)}.</p>
       </div></div>`;
     const VE=r.versao_enriquecida;
-    const set=k=>{const [f,l0]=VIEWS[k];const l=VE&&k==='fill'?'Simulação digital, não é foto de peça bordada · versão enriquecida':VE&&k==='risco'?'Risco para transferir · versão enriquecida':l0;$('#rImg').src=(VE&&k==='risco')?VE.risco:(r.arquivos[f]||r.arquivos[k==='cor'?'cor':f]);$('#rImg').alt=l+': '+r.titulo;$('#rLbl').textContent=l;
+    const set=k=>{const [f,l0]=VIEWS[k];const l=r.colecao&&k==='sim'?'Simulação digital, não é foto de peça bordada':r.colecao&&k==='risco'?'Risco · prévia em miniatura, não serve para imprimir':VE&&k==='fill'?'Simulação digital, não é foto de peça bordada · versão enriquecida':VE&&k==='risco'?'Risco para transferir · versão enriquecida':l0;$('#rImg').src=(VE&&k==='risco')?VE.risco:(r.arquivos[f]||r.arquivos[k==='cor'?'cor':f]||(k==='sim'?r.arquivos.previa:''));$('#rImg').alt=l+': '+r.titulo;$('#rLbl').textContent=l;
       $('#rBox').querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.v===k))};
     $('#rBox').querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>set(b.dataset.v)); set(r.arquivos.preenchido?'fill':'sim');
-    $('#rBox .x').onclick=close; $('#rPdf').onclick=()=>baixar(r); const mdBox=()=>{const el=$('#rMd');if(!el||!window.JP_MEADAS)return;const M=JP_MEADAS;
+    $('#rBox .x').onclick=close; if($('#rPdf'))$('#rPdf').onclick=()=>baixar(r); const mdBox=()=>{const el=$('#rMd');if(!el||!window.JP_MEADAS)return;const M=JP_MEADAS;
       if(!M.count()){el.innerHTML=`<p style="font-size:13px;color:#7a6654;margin:0 0 8px">Anote suas linhas em <a href="#meadas">Minhas meadas</a> para saber o que falta para este risco.</p>`;return}
       const miss=M.missing(r.cores);el.innerHTML=miss.length?`<p style="font-size:13.5px;margin:0 0 6px"><b>Faltam ${miss.length} de ${r.cores.length} cores nas suas meadas:</b></p><div class="acts" style="margin:0 0 10px">${miss.map(c=>`<button type="button" class="btn ghost" data-mdadd="${esc(c.hex)}" data-mdn="${esc(c.nome)}" style="min-height:38px;font-size:13px"><i style="width:16px;height:16px;border-radius:50%;background:${esc(c.hex)};display:inline-block;border:1px solid #0002"></i>Já tenho ${esc(c.nome)}</button>`).join('')}</div>`:
         `<p style="font-size:13.5px;margin:0 0 10px;color:#3f6a2c"><b>✓ Você tem linhas parecidas com todas as cores deste risco.</b></p>`;
@@ -2934,8 +2936,8 @@ function RiscoExportFactory(Svg) {
     $('#hiSug').querySelectorAll('button').forEach(b=>b.onclick=()=>SUG[+b.dataset.i][1]());
     renderOnb(); renderCont();
     const lib=L()?await L().load():[]; if(!lib.length) return;
-    const book=lib.filter(r=>r.n>0), d=new Date(), day=Math.floor((d-new Date(d.getFullYear(),0,0))/864e5), r=book[day%book.length];
-    $('#hiInspImg').src=r.arquivos.preenchido||r.arquivos.simulacao; $('#hiInspImg').alt='Prévia simulada de '+r.titulo;
+    const book=lib.filter(r=>r.n>0||r.colecao), d=new Date(), day=Math.floor((d-new Date(d.getFullYear(),0,0))/864e5), r=book[day%book.length];
+    $('#hiInspImg').src=r.arquivos.preenchido||r.arquivos.simulacao||r.arquivos.previa; $('#hiInspImg').alt='Prévia simulada de '+r.titulo;
     $('#hiInspT').textContent=r.titulo; $('#hiInspM').textContent=`${r.nivel} · ${r.tempo} · ${r.categoria}`; $('#hiInsp').onclick=()=>{location.hash='riscos';setTimeout(()=>L().open(r.id),80)};
     const niv=levelFor(), cats=(p.estilos||[]).map(s=>({'Flores delicadas':'Flores e folhagens','Natal':'Natal','Bichinhos':'Bichinhos, frutas e mais'})[s]).filter(Boolean);
     let pool=book.filter(x=>(niv==='Todos'||x.nivel===niv)&&(!cats.length||cats.includes(x.categoria))&&x.id!==r.id); if(pool.length<4) pool=book.filter(x=>niv==='Todos'||x.nivel===niv);

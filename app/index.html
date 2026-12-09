@@ -669,6 +669,13 @@ input[type=range]{accent-color:var(--rose);padding:0;border:0;background:none;mi
 .pt-ex input{width:22px;height:22px;accent-color:var(--green)}
 .pt-sim-big{border-radius:14px;border:1px solid var(--line);max-width:240px}
 .pt-rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:10px}
+.pt-pr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(14px,3vw,24px);align-items:start}
+.pt-pr svg{display:block;width:100%;height:auto;max-width:420px;margin:0 auto}
+.pt-vid{border:1.5px dashed var(--line);border-radius:16px;padding:14px;display:flex;gap:12px;align-items:center;color:var(--soft);font-size:14px;margin-top:12px}
+.pt-vid i{flex:none;width:44px;height:44px;border-radius:50%;background:var(--rose2);color:var(--rose);display:flex;align-items:center;justify-content:center;font-style:normal;font-size:18px}
+.pt-vid video{width:100%;border-radius:12px}
+.pt-parts{margin:8px 0 0;padding-left:20px;font-size:14px;columns:2;column-gap:18px}
+@media(max-width:860px){.pt-pr{grid-template-columns:1fr}.pt-parts{columns:1}}
 .pt-all{margin:0;padding-left:22px;display:grid;gap:6px;font-size:15px}
 @media(max-width:860px){.pt-det,.pt-intro{grid-template-columns:1fr}}
 @media(max-width:560px){.pt-nav{flex-wrap:wrap}.pt-dots{order:-1;width:100%;margin-bottom:4px}.pt-nav>button{flex:1;justify-content:center}}
@@ -3885,10 +3892,12 @@ Responda SOMENTE com JSON: {"nome":"até 3 palavras","porque":"1 ou 2 frases cur
         <div class="acts">${p.vid?`<button type="button" class="ghost" id="ptVid">▶ ${esc(p.vidT)}</button>`:'<span class="pt-tags" style="margin:0"><span>Vídeo deste ponto em produção</span></span>'}
           <button type="button" class="ghost" id="ptAsk">Perguntar à Flora</button><button type="button" class="ghost" id="ptSay">Ouvir</button></div>
       </div></div>
-      <div class="af-sec"><h2>Riscos para praticar</h2><span class="muted" id="ptRn"></span></div>
+      <div id="ptPr"></div>
+      <div class="af-sec"><h2>Mais riscos com este ponto</h2><span class="muted" id="ptRn"></span></div>
       <div class="pt-rgrid" id="ptR"><p class="muted">Procurando na biblioteca…</p></div>
       ${nx?`<p style="margin-top:22px"><button type="button" id="ptNx">Próximo ponto: ${esc(nx.nome)} →</button></p>`:''}`;
     bind(p);if(scroll)window.scrollTo({top:0,behavior:'smooth'});
+    pratica(p);
     const R=await riscosCom(p.id);if(cur!==p.id)return;
     $('#ptRn').textContent=R.length?`${R.length} ${R.length===1?'risco usa':'riscos usam'} este ponto`:'';
     $('#ptR').innerHTML=R.slice(0,6).map(r=>`<button type="button" class="af-tile" data-r="${esc(r.id)}"><img src="${esc(r.arquivos.previa_preenchido||r.arquivos.previa)}" alt="" loading="lazy"><span>${esc(r.titulo)}<small>${esc(r.nivel)}</small></span></button>`).join('')||'<p class="muted">Nenhum risco da biblioteca usa este ponto ainda.</p>';
@@ -3907,6 +3916,40 @@ Responda SOMENTE com JSON: {"nome":"até 3 palavras","porque":"1 ou 2 frases cur
     $('#ptSay').onclick=()=>{try{speak(`${p.nome}. ${p.serve} ${p.passos.map((s,i)=>'Passo '+(i+1)+'. '+s).join(' ')}`)}catch(e){}};
     const nb=$('#ptNx');if(nb)nb.onclick=()=>open(P[P.indexOf(p)+1].id,true);
   }
+
+  /* ---------- risco da aula: riscos autorais da Coleção FloraIA (riscos/colecao) com as partes do ponto em destaque ---------- */
+  const PRAT=[{cod:'INI-11',nome:'regador-florido',ok:true},{cod:'INI-12',nome:'praia-tropical',ok:false}];
+  /* vídeos das aulas de risco: preencher quando existirem, ex.: 'haste:INI-11':{src:'videos/...mp4',poster:'videos/...jpg'} */
+  const VID_RISCO={};
+  const ID_FICHA={'no-frances':'no_frances','longo-e-curto':'longo_curto','espinha-de-peixe':'espinha'};
+  const fid=x=>ID_FICHA[x]||x;
+  const RC={};const getR=cod=>RC[cod]||(RC[cod]=fetch('riscos/colecao/'+cod+'.json').then(r=>r.ok?r.json():null).catch(()=>null));
+  const usa=(pc,id)=>fid(pc.contorno)===id||fid(pc.cheio)===id;
+  const parte=n=>String(n).split(':')[0].replace(/\s*\d+$/,'').trim();
+  function desenhoRisco(d,id){const [x0,y0,w,h]=d.viewBox||[0,0,1000,1000],R=(d.areaUtil&&d.areaUtil.raio)||480;
+    const base=d.pecas.map(pc=>`<path d="${esc(pc.risco||pc.d)}" fill="none" stroke="#b9aa98" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>`).join('');
+    const on=d.pecas.filter(pc=>usa(pc,id)).map(pc=>{const fill=pc.tipo==='regiao'&&fid(pc.cheio)===id;
+      return fill?`<path d="${esc(pc.d)}" fill="${esc(pc.cor)}" fill-opacity=".85" stroke="${esc(pc.cor)}" stroke-width="5" stroke-linejoin="round"/>`:`<path d="${esc(pc.risco||pc.d)}" fill="none" stroke="${esc(pc.cor)}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>`}).join('');
+    return `<svg viewBox="${x0} ${y0} ${w} ${h}" role="img" aria-label="Risco ${esc(d.titulo)} com as partes deste ponto em destaque"><circle cx="${x0+w/2}" cy="${y0+h/2}" r="${R+10}" fill="#f6f0e5" stroke="#c9b69d" stroke-width="6"/>${base}${on}</svg>`}
+  async function pratica(p){const box=$('#ptPr');if(!box)return;box.innerHTML='';
+    const L=[];for(const r of PRAT){const d=await getR(r.cod);if(d&&d.pecas&&d.pecas.some(pc=>usa(pc,p.id)))L.push([r,d])}
+    if(cur!==p.id)return;
+    const jdp=`<p class="muted" style="margin:12px 0 0">Também dá para treinar este ponto na pétala dele, no mostruário <a href="#aulas">Jardim dos Pontos</a>.</p>`;
+    if(!L.length){box.innerHTML=`<div class="af-sec"><h2>Risco da aula</h2></div><div class="af-card"><p style="margin:0">Este ponto ainda não aparece nos riscos das aulas. Treine no retalho, com o exercício acima.</p>${jdp}</div>`;return}
+    let k=0;const paint=()=>{const [r,d]=L[k],pcs=d.pecas.filter(pc=>usa(pc,p.id)),nomes=[...new Set(pcs.map(pc=>parte(pc.nome)))];
+      const v=VID_RISCO[p.id+':'+r.cod];
+      box.innerHTML=`<div class="af-sec"><h2>Risco da aula</h2>${L.length>1?`<span class="af-chips">${L.map(([x,y],i)=>`<button type="button" class="af-chip" data-k="${i}" aria-pressed="${i===k}">${esc(y.titulo)}</button>`).join('')}</span>`:''}</div>
+        <div class="af-card pt-pr"><div>${desenhoRisco(d,p.id)}<p class="muted" style="text-align:center;margin:6px 0 0;font-size:13px">Em cor: as partes que usam o ${esc(p.nome.toLowerCase())}. Em cinza: o resto do risco.</p></div>
+        <div><h3 style="margin:0 0 4px">${esc(d.titulo)}</h3><p class="muted" style="margin:0">${esc(d.nivel)} · bastidor de ${esc(d.diametroCm||15)} cm${r.ok?'':' · <b>em aprovação</b>'}</p>
+          <p style="margin:10px 0 0">Borde com o ${esc(p.nome.toLowerCase())}:</p><ul class="pt-parts">${nomes.slice(0,10).map(n=>`<li>${esc(n)}</li>`).join('')}${nomes.length>10?`<li>e mais ${nomes.length-10}</li>`:''}</ul>
+          ${(d.ordem||[]).length?`<details style="margin-top:10px"><summary style="cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center">Ordem de trabalho do risco inteiro</summary><ol class="pt-all">${d.ordem.map(o=>`<li>${esc(o)}</li>`).join('')}</ol></details>`:''}
+          <div class="pt-vid">${v&&v.src?`<video controls playsinline preload="metadata" src="${esc(v.src)}"${v.poster?` poster="${esc(v.poster)}"`:''}></video>`:`<i aria-hidden="true">▶</i><span><b style="color:var(--ink)">Vídeo-aula deste ponto no ${esc(d.titulo)}</b><br>Em produção. Enquanto isso, siga os desenhos do passo a passo.</span>`}</div>
+          <div class="acts" style="margin-top:12px"><button type="button" id="ptPdf">Baixar o risco (PDF A4)</button></div>
+          <p class="muted" style="margin:6px 0 0;font-size:13px">Imprima em escala 100% para o risco sair no tamanho do bastidor.</p>${jdp}</div></div>`;
+      box.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{k=+b.dataset.k;paint()});
+      $('#ptPdf').onclick=async()=>{try{const b=await (await fetch('riscos/colecao/'+r.cod+'.pdf')).blob();const nome=r.nome+'.pdf';
+        if(A().downloads)await A().downloads.save({filename:nome,data:b});else{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=nome;a.click()}toast('PDF pronto: imprima em escala 100%.')}catch(e){toast('Não consegui baixar o PDF agora.')}};
+    };paint()}
   window.JP_PONTOS={list:()=>P.map(p=>({id:p.id,nome:p.nome,ok:!!ST.ok[p.id]})),open:id=>{location.hash='pontos';setTimeout(()=>open(id,true),30)}};
   const chk=()=>{if(location.hash==='#pontos'){if(!cur){$('#ptDet').classList.add('hide');$('#ptList').classList.remove('hide');list()}}};
   addEventListener('hashchange',chk);chk();

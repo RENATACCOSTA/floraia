@@ -711,7 +711,7 @@ input[type=range]{accent-color:var(--rose);padding:0;border:0;background:none;mi
       </div>
     </div>
     <div class="af-sec"><h2>Comece por aqui: riscos para aprender os pontos</h2></div>
-    <p class="muted" style="margin-top:-6px">Dois mostruários para treinar enquanto aprende: cada parte do desenho pede um ponto. Abra a aula do ponto e veja onde ele entra em cada risco.</p>
+    <p class="muted" style="margin-top:-6px">Três mostruários para treinar enquanto aprende, na ordem da Trilha inicial: cada parte do desenho pede um ponto. Abra a aula do ponto e veja onde ele entra em cada risco.</p>
     <div class="pt-rgrid pt-cp" id="ptRiscos"></div>
     <div class="af-sec"><h2>Primeiros pontos</h2><span class="muted" id="ptCount"></span></div>
     <div class="pt-grid" id="ptGrid1"></div>
@@ -3926,7 +3926,7 @@ Responda SOMENTE com JSON: {"nome":"até 3 palavras","porque":"1 ou 2 frases cur
 
   /* ---------- risco da aula: riscos autorais da Coleção FloraIA (riscos/colecao) com as partes do ponto em destaque ---------- */
   /* "Comece por aqui": riscos-mostruário da biblioteca usados nas aulas de pontos (pedido da Renata, 10/12) */
-  const COMECE=[{id:'af-jardim-petalas',k:'Uma pétala para cada ponto'},{id:'af-regador',k:'Mostruário em forma de regador'}];
+  const COMECE=[{id:'jdp',k:'Projeto 1 · mostruário do kit'},{id:'af-jardim-petalas',k:'Projeto 2 · uma pétala para cada ponto'},{id:'af-regador',k:'Projeto 3 · mostruário em forma de regador'}];
   async function comece(){try{const L=window.JP_LIB?await (JP_LIB.todos||JP_LIB.load)():[];return COMECE.map(c=>[c,L.find(r=>r.id===c.id)]).filter(x=>x[1])}catch(e){return []}}
   const PRAT=[{cod:'INI-11',nome:'regador-florido',ok:true},{cod:'INI-12',nome:'praia-tropical',ok:false}];
   /* vídeos das aulas de risco: preencher quando existirem, ex.: 'haste:INI-11':{src:'videos/...mp4',poster:'videos/...jpg'} */

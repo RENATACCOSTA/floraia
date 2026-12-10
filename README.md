@@ -6,7 +6,8 @@ Aplicativo de bordado livre de Renata Cerqueira da Costa, baseado no livro Jardi
 
 | Pasta | O que tem |
 |---|---|
-| `plataforma/` | Servidor de venda: compra (Stripe), login por link, acesso aos arquivos, dados das alunas. Veja `plataforma/README.md`. |
+| `plataforma/` | Servidor de venda: compra (Stripe), login por link, acesso aos arquivos, dados das alunas e conteúdo editado pela dona. Veja `plataforma/README.md` e `plataforma/ROTEIRO-DE-TESTES.md`. |
+| `AUDITORIA.md` | O que roda fora do Claude, o que depende dele, o que é simulado, o que persiste e o que falta. |
 | `app/` | O aplicativo publicado, igual ao artefato no Claude. A biblioteca mostra a seleção FloraIA: 10 riscos por nível e o mostruário. Abra `app/index.html` em um servidor local. |
 | `acervo/riscos-fora-da-selecao/` | Os 42 riscos do livro que ficaram fora da seleção, com todos os arquivos e a ficha. Para trazer um de volta, veja `biblioteca-fora.json`. |
 | `ferramentas/motor-de-pontos/` | Motor de pontos dos pilotos (Python): simulação, risco em PDF A4, mapa de pontos e testes de qualidade. |

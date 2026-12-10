@@ -317,7 +317,9 @@
    },
    "selo": "Motor novo",
    "origem": "Ateliê Flora (Renata Cerqueira da Costa). Risco gerado pelo motor de traço novo (TEED) a partir da ilustração; revise antes de vender; os raminhos pedem ajuste à mão",
-   "colecao": "Ateliê Flora"
+   "colecao": "Ateliê Flora",
+   "oculto": true,
+   "oculto_motivo": "10/12/2026: a Renata pediu para remover do FloraIA. Arquivos guardados."
   },
   {
    "id": "af-girassol",

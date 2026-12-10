@@ -1012,6 +1012,8 @@ input[type=range]{accent-color:var(--rose);padding:0;border:0;background:none;mi
 .pt-vid video{width:100%;border-radius:12px}
 .pt-parts{margin:8px 0 0;padding-left:20px;font-size:14px;columns:2;column-gap:18px}
 @media(max-width:860px){.pt-pr{grid-template-columns:1fr}.pt-parts{columns:1}}
+.pt-cp{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}.pt-cp .af-tile img{aspect-ratio:1}
+.pt-lib img{display:block;width:100%;max-width:420px;margin:0 auto;border-radius:14px;border:1px solid var(--line)}
 .pt-all{margin:0;padding-left:22px;display:grid;gap:6px;font-size:15px}
 @media(max-width:860px){.pt-det,.pt-intro{grid-template-columns:1fr}}
 @media(max-width:560px){.pt-nav{flex-wrap:wrap}.pt-dots{order:-1;width:100%;margin-bottom:4px}.pt-nav>button{flex:1;justify-content:center}}
@@ -1044,6 +1046,9 @@ input[type=range]{accent-color:var(--rose);padding:0;border:0;background:none;mi
         <small>Desenhos para quem borda com a mão direita, da esquerda para a direita. Canhota: faça espelhado.</small>
       </div>
     </div>
+    <div class="af-sec"><h2>Comece por aqui: riscos para aprender os pontos</h2></div>
+    <p class="muted" style="margin-top:-6px">Dois mostruários para treinar enquanto aprende: cada parte do desenho pede um ponto. Abra a aula do ponto e veja onde ele entra em cada risco.</p>
+    <div class="pt-rgrid pt-cp" id="ptRiscos"></div>
     <div class="af-sec"><h2>Primeiros pontos</h2><span class="muted" id="ptCount"></span></div>
     <div class="pt-grid" id="ptGrid1"></div>
     <div class="af-sec"><h2>Próximos pontos</h2></div>
@@ -1070,7 +1075,7 @@ input[type=range]{accent-color:var(--rose);padding:0;border:0;background:none;mi
 .nv{display:inline-block;font-size:11px;border-radius:6px;padding:1px 6px;margin-right:4px;font-weight:600}
 .nv1{background:#e5f0dc;color:#3f6a2c}.nv2{background:#f8ebcd;color:#7a5a12}.nv3{background:#f4dcdc;color:#8a2f33}
 #v-riscos .rchips{display:flex;gap:3px;margin-top:5px}#v-riscos .rchips i{flex:none;width:14px;height:14px;border-radius:50%;border:1px solid #0002;display:inline-block}
-#v-riscos .rcapa{margin:12px 0 0}#v-riscos .rcapa img{width:100%;max-height:300px;object-fit:cover;object-position:50% 0;display:block;border-radius:14px;border:1px solid #eadfce}#v-riscos .rcapa figcaption{font-size:12.5px;color:#7a6654;margin-top:6px}#v-riscos .rnovo{display:inline-block;margin-left:6px;padding:0 7px;border-radius:999px;background:#e7efe1;color:#4f6b3f;font-size:11px;font-weight:600}#rBox .rbaixa{background:#f6eef0;border-radius:10px;padding:8px 12px;margin-top:12px;font-size:13px;color:#6b4a52}
+#v-riscos .rcapa{margin:12px 0 0}#v-riscos .rcapa img{width:100%;max-height:300px;object-fit:cover;object-position:50% 0;display:block;border-radius:14px;border:1px solid #eadfce}#v-riscos .rcapa .rmos{display:grid;grid-template-columns:repeat(auto-fill,minmax(90px,1fr));gap:6px;max-height:300px;overflow:hidden;border-radius:14px;border:1px solid #eadfce;padding:6px;background:#fbf6ee}#v-riscos .rcapa .rmos img{width:100%;max-height:none;aspect-ratio:1;object-fit:cover;border:0;border-radius:8px}#v-riscos .rcapa figcaption{font-size:12.5px;color:#7a6654;margin-top:6px}#v-riscos .rnovo{display:inline-block;margin-left:6px;padding:0 7px;border-radius:999px;background:#e7efe1;color:#4f6b3f;font-size:11px;font-weight:600}#v-riscos .rcomece{margin:14px 0 4px;background:#fbf6ee;border:1px solid #eadfce;border-radius:16px;padding:14px 16px}#v-riscos .rcomece h3{margin:0;font-size:19px}#v-riscos .rcomece>p{margin:4px 0 10px;font-size:13.5px;color:#7a6654}#v-riscos .rcomece .rcg{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}#v-riscos .rcomece button{display:flex;gap:10px;align-items:center;text-align:left;background:#fff;color:inherit;border:1px solid #eadfce;border-radius:14px;padding:8px;font:inherit;cursor:pointer}#v-riscos .rcomece button img{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none}#v-riscos .rcomece small{display:block;color:#7a6654;font-size:12.5px;margin-top:2px}#v-riscos .rtri{display:inline-block;margin-left:6px;padding:0 7px;border-radius:999px;background:#f6e6ea;color:#9a3d5a;font-size:11px;font-weight:600}#rBox .rbaixa{background:#f6eef0;border-radius:10px;padding:8px 12px;margin-top:12px;font-size:13px;color:#6b4a52}
 #v-riscos .rnote{font-size:13px;color:#7a6654;background:#fbf6ee;border-radius:10px;padding:8px 12px}
 #rDet{position:fixed;inset:0;background:#2b1f1699;z-index:60;display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:24px 10px}
 #rDet.hide{display:none}
@@ -1099,6 +1104,7 @@ input[type=range]{accent-color:var(--rose);padding:0;border:0;background:none;mi
   <div class="rfil" id="rNiv"></div>
   <input id="rBusca" type="search" aria-label="Buscar risco pelo nome" placeholder="Buscar pelo nome (ex.: rosa, guirlanda, gato)" style="width:100%;max-width:420px;padding:9px 12px;border:1px solid #d9cbb8;border-radius:10px;font:inherit">
   <p id="rCont" style="font-size:13px;color:#8a7563;margin:8px 0 0"></p>
+  <div id="rComece"></div>
   <div id="rCapa"></div>
   <div class="rgrid" id="rGrid"></div>
 </div></section>
@@ -3442,14 +3448,22 @@ window.JP_REND = { renderizarRisco };
     el.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>{set(list[i]);draw()})};
   const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
   const nv=r=>`<span class="nv nv${r.nivel_n}">${esc(r.nivel)}</span>`;
+  /* Comece por aqui na biblioteca: os mesmos mostruários dos projetos 5 e 6 da Trilha e de Pontos passo a passo (pedido da Renata, 10/12) */
+  const COMECE_LIB=[{id:'af-jardim-petalas',etapa:'p-jardim',t:'Projeto 5 · Jardim dos Pontos',sub:'Uma pétala para cada ponto'},
+                    {id:'af-regador',etapa:'p-regador',t:'Projeto 6 · Regador do jardim',sub:'O regador mostra qual ponto vai em cada parte'}];
+  const TRI=Object.fromEntries(COMECE_LIB.map(c=>[c.id,c.etapa]));
+  const irTrilha=et=>{if(window.JP_TRILHA)JP_TRILHA.abrir(et);else location.hash='trilha'};
   function draw(){
     pills($('#rCat'),CATS,()=>cat,v=>cat=v); pills($('#rNiv'),NIVS,()=>niv,v=>niv=v);
     const L=LIB.filter(r=>(cat==='Todas'||r.categoria===cat||(cat==='♥ Favoritos'&&isFav(r.id))||(cat==='🧵 Com minhas linhas'&&(r.n>0||r.colecao)&&window.JP_MEADAS&&JP_MEADAS.canStitch(r.cores)))&&(niv==='Todos'||r.nivel===niv)&&(!q||norm(r.titulo).includes(norm(q))));
     $('#rCont').textContent=L.length+(L.length===1?' risco':' riscos');
     mostrarCol();
-    const cp=CAPAS[cat]||(cat==='Todas'&&!q&&Object.keys(CAPAS).length===1?Object.values(CAPAS)[0]:null);$('#rCapa').innerHTML=cp?`<figure class="rcapa"><img src="${esc(cp.capa)}" alt="${esc(cp.alt)}"><figcaption>${esc(cp.texto)}</figcaption></figure>`:'';
+    const CO=COMECE_LIB.map(c=>({...c,r:LIB.find(x=>x.id===c.id)})).filter(c=>c.r);
+    $('#rComece').innerHTML=cat==='Todas'&&niv==='Todos'&&!q&&CO.length?`<section class="rcomece" aria-label="Comece por aqui"><h3>Comece por aqui · aprendendo os pontos</h3><p>Os dois mostruários da Trilha inicial: cada parte do desenho treina um ponto, com aula, ordem de execução e PDF.</p><div class="rcg">${CO.map(c=>`<button type="button" data-trilha="${c.etapa}"><img src="${esc(c.r.arquivos.previa_preenchido||c.r.arquivos.previa)}" alt="" loading="lazy"><span><b>${esc(c.t)}</b><small>${esc(c.sub)}</small></span></button>`).join('')}</div></section>`:'';
+    $('#rComece').querySelectorAll('[data-trilha]').forEach(b=>b.onclick=()=>irTrilha(b.dataset.trilha));
+    const cp=CAPAS[cat]||(cat==='Todas'&&!q&&Object.keys(CAPAS).length===1?Object.values(CAPAS)[0]:null);const sub=cp&&niv!=='Todos'&&L.length?L.slice(0,12):null;$('#rCapa').innerHTML=!cp?'':sub?`<figure class="rcapa"><div class="rmos">${sub.map(r=>`<img src="${esc(r.arquivos.previa_preenchido||r.arquivos.previa)}" alt="" loading="lazy" decoding="async">`).join('')}</div><figcaption>Nível ${esc(niv)}: ${L.length} ${L.length===1?'risco':'riscos'}. Imagem de vitrine: simulação digital, não é foto.</figcaption></figure>`:`<figure class="rcapa"><img src="${esc(cp.capa)}" alt="${esc(cp.alt)}"><figcaption>${esc(cp.texto)}</figcaption></figure>`;
     $('#rGrid').innerHTML=L.map(r=>`<div class="rcw"><button type="button" class="rfav" data-id="${esc(r.id)}" aria-pressed="${isFav(r.id)}" aria-label="Favoritar ${esc(r.titulo)}">${isFav(r.id)?'♥':'♡'}</button><button type="button" class="rcard" data-id="${esc(r.id)}"><img src="${esc(r.arquivos.previa_preenchido||r.arquivos.previa)}" alt="Prévia simulada de ${esc(r.titulo)}" loading="lazy" decoding="async">
-      <div><b>${r.n?esc(String(r.n).padStart(2,'0'))+' · ':''}${esc(r.titulo)}</b><small>${nv(r)}${esc(r.tempo)}${r.colecao?`<span class="rnovo"${r.so_dona?' style="background:#fbe9d0;color:#8a5a1c"':''}>${esc(r.selo||'Novo')}</span>`:''}${window.JP_MEADAS&&JP_MEADAS.count()&&(r.n>0||r.colecao)&&JP_MEADAS.canStitch(r.cores)?'<span class="rmd" title="Você tem linhas para este risco">✓ suas linhas</span>':''}</small>
+      <div><b>${r.n?esc(String(r.n).padStart(2,'0'))+' · ':''}${esc(r.titulo)}</b><small>${nv(r)}${esc(r.tempo)}${r.colecao?`<span class="rnovo"${r.so_dona?' style="background:#fbe9d0;color:#8a5a1c"':''}>${esc(r.selo||'Novo')}</span>`:''}${TRI[r.id]?'<span class="rtri">Comece por aqui</span>':''}${window.JP_MEADAS&&JP_MEADAS.count()&&(r.n>0||r.colecao)&&JP_MEADAS.canStitch(r.cores)?'<span class="rmd" title="Você tem linhas para este risco">✓ suas linhas</span>':''}</small>
       <span class="rchips">${r.cores.map(c=>`<i style="background:${esc(c.hex)}" title="${esc(c.nome)}"></i>`).join('')}</span></div></button></div>`).join('')||(cat==='♥ Favoritos'?'<p class="af-empty" style="grid-column:1/-1">Nenhum favorito ainda. Toque no coração ♡ de um risco para guardar aqui.</p>':cat==='🧵 Com minhas linhas'?'<p class="af-empty" style="grid-column:1/-1">Nenhum risco fecha com as linhas anotadas. <a href="#meadas">Abrir Minhas meadas</a></p>':'<p>Nenhum risco com esses filtros.</p>');
     $('#rGrid').querySelectorAll('.rfav').forEach(b=>b.onclick=()=>{const on=toggleFav(b.dataset.id);if(cat==='♥ Favoritos')draw();else{b.setAttribute('aria-pressed',on);b.textContent=on?'♥':'♡'}});
     $('#rGrid').querySelectorAll('.rcard').forEach(b=>b.onclick=()=>open(b.dataset.id));
@@ -3483,7 +3497,7 @@ window.JP_REND = { renderizarRisco };
         ${r.versao_enriquecida?`<div style="background:#f3eefa;border-radius:10px;padding:10px 12px;margin-top:12px"><b>✨ Versão enriquecida</b><p style="margin:4px 0 8px;font-size:13.5px">${esc(r.versao_enriquecida.nota)}</p><table>${r.versao_enriquecida.elementos.map(e=>`<tr><td>${esc(e.nome)}</td><td>${esc(e.ponto)}${e.pag?` <small style="color:#8a7563">(pág. ${esc(e.pag)})</small>`:''}</td><td>${esc(e.cor)}</td><td>${esc(e.fios)}</td></tr>`).join('')}</table><div class="acts"><button class="btn" type="button" id="rPdf2">Baixar versão enriquecida (PDF)</button></div></div>`:''}
         ${r.dica?`<p style="background:#fbf6ee;border-radius:10px;padding:8px 12px;margin-top:12px"><b>Dica:</b> ${esc(r.dica)}</p>`:''}
         ${r.validacao?`<p class="rbaixa">${esc(r.validacao)}</p>`:''}
-        <div class="acts">${r.arquivos.pdf?'<button class="btn" type="button" id="rPdf">Baixar risco (PDF)</button>':''}<button class="btn ghost" type="button" id="rLab">Colorir no Laboratório</button><button class="btn ghost" type="button" id="rFav" aria-pressed="${isFav(r.id)}">${isFav(r.id)?'♥ Nos favoritos':'♡ Favoritar'}</button>${r.aula?`<a class="btn ghost" href="${esc(r.aula)}">Ver vídeo-aulas</a>`:''}</div>
+        <div class="acts">${r.arquivos.pdf?'<button class="btn" type="button" id="rPdf">Baixar risco (PDF)</button>':''}${TRI[r.id]?'<button class="btn" type="button" id="rTri">Aprender os pontos na Trilha inicial</button>':''}<button class="btn ghost" type="button" id="rLab">Colorir no Laboratório</button><button class="btn ghost" type="button" id="rFav" aria-pressed="${isFav(r.id)}">${isFav(r.id)?'♥ Nos favoritos':'♡ Favoritar'}</button>${r.aula?`<a class="btn ghost" href="${esc(r.aula)}">Ver vídeo-aulas</a>`:''}</div>
         <p style="font-size:12px;color:#8a7563;margin-top:10px">${r.pagina_livro?`Ficha completa na pág. ${esc(r.pagina_livro)} do livro. Imprima o PDF em escala 100% e confira a régua de 5 cm. `:''}${esc(r.origem)}.</p>
       </div></div>`;
     const VE=r.versao_enriquecida;
@@ -3498,6 +3512,7 @@ window.JP_REND = { renderizarRisco };
         `<p style="font-size:13.5px;margin:0 0 10px;color:#3f6a2c"><b>✓ Você tem linhas parecidas com todas as cores deste risco.</b></p>`;
       el.querySelectorAll('[data-mdadd]').forEach(b=>b.onclick=()=>{M.addColor(b.dataset.mdadd,b.dataset.mdn);mdBox();draw()})};
     mdBox();
+    if($('#rTri'))$('#rTri').onclick=()=>{close();irTrilha(TRI[r.id])};
     $('#rLab').onclick=()=>{close();if(r.n>0&&window.JP_LAB)JP_LAB.openLib(r.n);else if(window.JP_LAB)JP_LAB.openImage(r.arquivos.risco,r.titulo)};$('#rFav').onclick=()=>{const on=toggleFav(r.id);$('#rFav').setAttribute('aria-pressed',on);$('#rFav').textContent=on?'♥ Nos favoritos':'♡ Favoritar';draw()}; if(VE) $('#rPdf2').onclick=()=>baixar({...r,titulo:r.titulo+' versao enriquecida',arquivos:{...r.arquivos,pdf:VE.pdf}});
     $('#rDet').classList.remove('hide'); document.body.style.overflow='hidden'; $('#rBox .x').focus();
   }
@@ -4343,8 +4358,8 @@ const ETAPAS=[
  {id:'cheio',tipo:'ponto',t:'Ponto cheio',sub:'Aula 2 · cobrir pétalas e folhas pequenas',btn:'Praticar ponto cheio'},
  {id:'haste',tipo:'ponto',t:'Ponto haste',sub:'Aula 3 · caules, ramos e letras',btn:'Praticar ponto haste'},
  {id:'atras',tipo:'ponto',t:'Ponto atrás',sub:'Aula 4 · contornos e detalhes',btn:'Praticar ponto atrás'},
- {id:'p-jardim',tipo:'projeto',t:'Projeto guiado: Jardim de Pontos',sub:'Projeto 5 · mostruário Jardim dos Pontos',btn:'Começar o Jardim de Pontos'},
- {id:'p-regador',tipo:'projeto',t:'Projeto guiado: Regador florido',sub:'Projeto 6 · regador com flores e miúdos',btn:'Começar o Regador florido'}];
+ {id:'p-jardim',tipo:'projeto',t:'Projeto guiado: Jardim dos Pontos',sub:'Projeto 5 · mostruário: uma pétala para cada ponto',btn:'Começar o Jardim de Pontos'},
+ {id:'p-regador',tipo:'projeto',t:'Projeto guiado: Regador do jardim',sub:'Projeto 6 · mostruário de pontos em forma de regador',btn:'Começar o Regador do jardim'}];
 const PONTO_ETAPA=t=>{t=(t||'').toLowerCase();return /nó franc|no-frances/.test(t)?'no':/cheio|cheia/.test(t)&&!/longo/.test(t)?'cheio':/haste/.test(t)?'haste':/atrás|atras/.test(t)?'atras':null};
 const NOME_ETAPA=id=>(ETAPAS.find(e=>e.id===id)||{}).t||'';
 const feito=()=>A().TRILHA||new Set();
@@ -4624,14 +4639,28 @@ function linkPonto(nome){const e=PONTO_ETAPA(nome);if(e)return `<button type="bu
   if(/espinha/.test(t))return '<a class="tr-link" href="#aulas">Vídeo-aula: folhas</a>';
   return k?`<span class="tr-novo">Ponto novo · e-book, ${PG_EXTRA[k]}</span>`:'<span class="tr-novo">Ponto novo · pergunte à Flora</span>'}
 let JD=null,RG=null;
-async function dadosJardim(){if(JD)return JD;const L=window.JP_LIB?await (JP_LIB.todos||JP_LIB.load)():[];JD=L.find(r=>r.id==='jdp')||null;return JD}
+async function dadosJardim(){if(JD)return JD;const L=window.JP_LIB?await (JP_LIB.todos||JP_LIB.load)():[];JD=L.find(r=>r.id==='af-jardim-petalas')||L.find(r=>r.id==='jdp')||null;return JD}
+let RGL=null;async function dadosRegadorLib(){if(RGL)return RGL;const L=window.JP_LIB?await (JP_LIB.todos||JP_LIB.load)():[];RGL=L.find(r=>r.id==='af-regador')||null;return RGL}
+/* projetos 5 e 6 do "Comece por aqui": mostruários da biblioteca (af-jardim-petalas e af-regador), pedido da Renata em 10/12 */
+function htmlMostruario(r,nomePdf){const el=r.elementos||[],et=e=>PONTO_ETAPA(e.ponto);
+  const grupo=(f,t,ir)=>{const x=el.filter(f);return x.length?[[t+': '+x.map(e=>e.nome.replace(/^Pétala: /,'pétala do ')).join(', '),ir]]:[]};
+  const ORDEM=[['Transfira o risco e monte o bastidor','materiais'],...grupo(e=>et(e)==='haste','Ponto haste','haste'),...grupo(e=>et(e)==='atras','Ponto atrás','atras'),...grupo(e=>et(e)==='cheio','Ponto cheio','cheio'),
+    ...grupo(e=>!et(e),'Pontos novos (um de cada vez, veja a tabela)',null),...grupo(e=>et(e)==='no','Por último, nó francês','no')];
+  const tabs=[['risco','Risco'],...(r.arquivos.cor?[['cor','Cores']]:[]),['sim','Prévia bordada']];
+  return `<p>${esc(r.dica||'')}</p>
+   <div class="tabs tr-tabs">${tabs.map(([k,t],i)=>`<button type="button" data-img="${k}" class="${i?'':'on'}">${t}</button>`).join('')}</div>
+   <div class="vis tr-vis"><img id="trImg" src="${esc(r.arquivos.risco)}" alt="Risco do ${esc(r.titulo)}"><span class="lbl" id="trLbl">Risco para transferir</span></div>
+   <div class="acts"><button type="button" class="btn" data-pdf="${esc(r.arquivos.pdf)}" data-nome="${nomePdf}">Baixar o risco (PDF A4)</button><button type="button" class="btn ghost" data-matp>Materiais deste projeto</button><button type="button" class="btn ghost" onclick="location.hash='pontos'">Pontos passo a passo</button></div>
+   <div class="tr-pmatbox hide">${materiaisProjeto(r.cores)}</div>
+   <h3>Ordem de execução</h3><ol class="tr-ordem">${ORDEM.map(([t,e])=>`<li>${esc(t)} ${e?`<button type="button" class="tr-link" data-ir="${e}">${e==='materiais'?'Ver Materiais':'Aula: '+esc(NOME_ETAPA(e))}</button>`:''}</li>`).join('')}</ol>
+   <h3>Ponto por área</h3><table class="tr-tab"><tr><th>Área</th><th>Ponto</th><th>Cor</th><th>Aula</th></tr>${el.map(e=>`<tr><td>${esc(e.nome)}</td><td>${esc(e.ponto)} <small>(${esc(e.fios)})</small></td><td>${esc(e.cor)}</td><td>${linkPonto(e.ponto)}</td></tr>`).join('')}</table>`}
 async function dadosRegador(){if(RG)return RG;try{RG=await (await fetch('riscos/colecao/INI-11.json')).json()}catch(e){RG=null}return RG}
 async function baixarPdf(url,nome){if(!await PLANO.gate('risco',url))return;const D=A().downloads;try{const res=await fetch(url);if(!res.ok)throw 0;const blob=await res.blob();
   if(D)await D.save({filename:nome,data:blob});else{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=nome;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
   toast('PDF pronto: imprima em escala 100% e confira a régua de 5 cm.')}catch(e){toast('Não consegui baixar o PDF agora. Tente de novo.')}}
 function materiaisProjeto(cores,extra){return `<ul class="tr-pmat"><li>Bastidor de 15 cm, tecido de algodão cru 30 × 30 cm e agulha nº 6</li><li>Risco impresso em A4, escala 100% (botão acima)</li><li>Caneta para tecido, fita adesiva e luz para copiar</li>${extra||''}
   <li><b>Linhas:</b> <span class="tr-meadas">${cores.map(c=>`<i title="${esc(c.nome)}" style="background:${esc(c.hex)}"></i>`).join('')}</span> ${cores.map(c=>esc(c.nome)).join(', ')}</li></ul>`}
-async function htmlJardim(){const r=await dadosJardim();if(!r)return '<p>Não consegui carregar o risco agora. Recarregue a página.</p>';
+async function htmlJardim(){const r=await dadosJardim();if(!r)return '<p>Não consegui carregar o risco agora. Recarregue a página.</p>';if(r.id!=='jdp')return htmlMostruario(r,'jardim-dos-pontos.pdf');
   const el=r.elementos, ach=n=>el.find(e=>e.nome===n)||{};
   const ORDEM=[['Transfira o risco e monte o bastidor','materiais'],['Pétala 1 em ponto atrás',PONTO_ETAPA(ach('Pétala 1').ponto)],['Pétala 3 e letreiro central em ponto haste','haste'],['Pétala 7 em ponto cheio','cheio'],['Pétala 4 em nós franceses','no'],
     ['Pétalas 2, 5, 6, 8, 9, 10 e 11: cada uma apresenta um ponto novo (veja a tabela)',null],['Por último, o contorno das pétalas em ponto atrás','atras']];
@@ -4642,7 +4671,7 @@ async function htmlJardim(){const r=await dadosJardim();if(!r)return '<p>Não co
    <div class="tr-pmatbox hide">${materiaisProjeto(r.cores)}</div>
    <h3>Ordem de execução</h3><ol class="tr-ordem">${ORDEM.map(([t,e])=>`<li>${esc(t)} ${e?`<button type="button" class="tr-link" data-ir="${e}">${e==='materiais'?'Ver Materiais':'Aula: '+esc(NOME_ETAPA(e))}</button>`:''}</li>`).join('')}</ol>
    <h3>Ponto por área</h3><table class="tr-tab"><tr><th>Área</th><th>Ponto</th><th>Cor</th><th>Aula</th></tr>${el.map(e=>`<tr><td>${esc(e.nome)}</td><td>${esc(e.ponto)} <small>(${esc(e.fios)})</small></td><td>${esc(e.cor)}</td><td>${linkPonto(e.ponto)}</td></tr>`).join('')}</table>`}
-async function htmlRegador(){const d=await dadosRegador();if(!d)return '<p>Não consegui carregar o risco agora. Recarregue a página.</p>';
+async function htmlRegador(){const rl=await dadosRegadorLib();if(rl)return htmlMostruario(rl,'regador-do-jardim.pdf');const d=await dadosRegador();if(!d)return '<p>Não consegui carregar o risco agora. Recarregue a página.</p>';
   const vistos=new Set(),fic=d.ficha.filter(f=>{const k=f.parte+f.contorno;if(vistos.has(k))return false;vistos.add(k);return true});
   return `<p>${esc(d.nota)}</p>
    <div class="tabs tr-tabs">${[['risco','Risco'],['cores','Cores'],['preenchido','Prévia bordada']].map(([k,t],i)=>`<button type="button" data-svg="${k}" class="${i?'':'on'}">${t}</button>`).join('')}</div>
@@ -4674,9 +4703,10 @@ async function abrir(id,rolar){
   bind(det); posAbrir(e,det); if(rolar!==false) det.scrollIntoView({behavior:'smooth',block:'start'});
 }
 function posAbrir(e,det){
-  if(e.id==='p-jardim'&&JD){const L={risco:['risco','Risco para transferir'],cor:['cor','Cores sugeridas (mapa plano)'],sim:['simulacao','Simulação digital, não é foto de peça bordada']};
-    det.querySelectorAll('[data-img]').forEach(b=>b.onclick=()=>{const [k,t]=L[b.dataset.img];$('#trImg').src=JD.arquivos[k];$('#trLbl').textContent=t;det.querySelectorAll('[data-img]').forEach(x=>x.classList.toggle('on',x===b))})}
-  if(e.id==='p-regador'&&RG&&window.JP_REND){const L={risco:'Risco para transferir',cores:'Cores sugeridas (mapa plano)',preenchido:'Simulação digital, não é foto de peça bordada'};
+  const LD=e.id==='p-jardim'?JD:e.id==='p-regador'?RGL:null;
+  if(LD){const L={risco:['risco','Risco para transferir'],cor:['cor','Cores sugeridas (mapa plano)'],sim:['simulacao','Simulação digital, não é foto de peça bordada']};
+    det.querySelectorAll('[data-img]').forEach(b=>b.onclick=()=>{const [k,t]=L[b.dataset.img];$('#trImg').src=LD.arquivos[k];$('#trLbl').textContent=t;det.querySelectorAll('[data-img]').forEach(x=>x.classList.toggle('on',x===b))})}
+  if(e.id==='p-regador'&&!RGL&&RG&&window.JP_REND){const L={risco:'Risco para transferir',cores:'Cores sugeridas (mapa plano)',preenchido:'Simulação digital, não é foto de peça bordada'};
     const set=m=>{const sv=$('#trSvg');try{JP_REND.renderizarRisco(sv,RG,m)}catch(err){}sv.querySelectorAll('text').forEach(t=>t.remove());$('#trLbl').textContent=L[m];det.querySelectorAll('[data-svg]').forEach(x=>x.classList.toggle('on',x.dataset.svg===m))};
     det.querySelectorAll('[data-svg]').forEach(b=>b.onclick=()=>set(b.dataset.svg));set('risco')}
   det.querySelectorAll('[data-pdf]').forEach(b=>b.onclick=()=>baixarPdf(b.dataset.pdf,b.dataset.nome));
@@ -4944,6 +4974,8 @@ if(!location.hash||location.hash==='#inicio')homeRender();
     $('#ptGrid2').innerHTML=P.filter(p=>p.grp===2).map(card).join('');
     const n=P.filter(p=>p.grp===1&&ST.ok[p.id]).length;$('#ptCount').textContent=`${n} de 4 praticados`;
     document.querySelectorAll('#ptList [data-pt]').forEach(b=>b.onclick=()=>open(b.dataset.pt,true));
+    comece().then(C=>{const g=$('#ptRiscos');if(!g)return;g.innerHTML=C.map(([c,r])=>`<button type="button" class="af-tile" data-r="${esc(r.id)}"><img src="${esc(r.arquivos.simulacao||r.arquivos.previa)}" alt="" loading="lazy"><span>${esc(r.titulo)}<small>${esc(c.k)} · ${esc(r.nivel)}</small></span></button>`).join('')||'';
+      g.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>JP_LIB.open(b.dataset.r))});
   }
   function stepHTML(p){const F=DRAW[p.id](),n=p.passos.length;
     return `<div class="pt-fig">${svg(F[step],`Passo ${step+1}: ${p.passos[step]}`)}
@@ -4994,6 +5026,9 @@ if(!location.hash||location.hash==='#inicio')homeRender();
   }
 
   /* ---------- risco da aula: riscos autorais da Coleção FloraIA (riscos/colecao) com as partes do ponto em destaque ---------- */
+  /* "Comece por aqui": riscos-mostruário da biblioteca usados nas aulas de pontos (pedido da Renata, 10/12) */
+  const COMECE=[{id:'af-jardim-petalas',k:'Uma pétala para cada ponto'},{id:'af-regador',k:'Mostruário em forma de regador'}];
+  async function comece(){try{const L=window.JP_LIB?await (JP_LIB.todos||JP_LIB.load)():[];return COMECE.map(c=>[c,L.find(r=>r.id===c.id)]).filter(x=>x[1])}catch(e){return []}}
   const PRAT=[{cod:'INI-11',nome:'regador-florido',ok:true},{cod:'INI-12',nome:'praia-tropical',ok:false}];
   /* vídeos das aulas de risco: preencher quando existirem, ex.: 'haste:INI-11':{src:'videos/...mp4',poster:'videos/...jpg'} */
   const VID_RISCO={};
@@ -5008,11 +5043,26 @@ if(!location.hash||location.hash==='#inicio')homeRender();
       return fill?`<path d="${esc(pc.d)}" fill="${esc(pc.cor)}" fill-opacity=".85" stroke="${esc(pc.cor)}" stroke-width="5" stroke-linejoin="round"/>`:`<path d="${esc(pc.risco||pc.d)}" fill="none" stroke="${esc(pc.cor)}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>`}).join('');
     return `<svg viewBox="${x0} ${y0} ${w} ${h}" role="img" aria-label="Risco ${esc(d.titulo)} com as partes deste ponto em destaque"><circle cx="${x0+w/2}" cy="${y0+h/2}" r="${R+10}" fill="#f6f0e5" stroke="#c9b69d" stroke-width="6"/>${base}${on}</svg>`}
   async function pratica(p){const box=$('#ptPr');if(!box)return;box.innerHTML='';
-    const L=[];for(const r of PRAT){const d=await getR(r.cod);if(d&&d.pecas&&d.pecas.some(pc=>usa(pc,p.id)))L.push([r,d])}
+    const L=[];for(const [c,r] of await comece()){const el=(r.elementos||[]).filter(e=>ptOf(e.ponto)===p.id);if(el.length)L.push([{lib:true,c,el},r])}
+    for(const r of PRAT){const d=await getR(r.cod);if(d&&d.pecas&&d.pecas.some(pc=>usa(pc,p.id)))L.push([r,d])}
     if(cur!==p.id)return;
     const jdp=`<p class="muted" style="margin:12px 0 0">Também dá para treinar este ponto na pétala dele, no mostruário <a href="#aulas">Jardim dos Pontos</a>.</p>`;
     if(!L.length){box.innerHTML=`<div class="af-sec"><h2>Risco da aula</h2></div><div class="af-card"><p style="margin:0">Este ponto ainda não aparece nos riscos das aulas. Treine no retalho, com o exercício acima.</p>${jdp}</div>`;return}
-    let k=0;const paint=()=>{const [r,d]=L[k],pcs=d.pecas.filter(pc=>usa(pc,p.id)),nomes=[...new Set(pcs.map(pc=>parte(pc.nome)))];
+    let k=0;const chips=()=>L.length>1?`<span class="af-chips">${L.map(([x,y],i)=>`<button type="button" class="af-chip" data-k="${i}" aria-pressed="${i===k}">${esc(y.titulo)}</button>`).join('')}</span>`:'';
+    const vslot=(v,t)=>`<div class="pt-vid">${v&&v.src?`<video controls playsinline preload="metadata" src="${esc(v.src)}"${v.poster?` poster="${esc(v.poster)}"`:''}></video>`:`<i aria-hidden="true">▶</i><span><b style="color:var(--ink)">Vídeo-aula deste ponto no ${esc(t)}</b><br>Em produção. Enquanto isso, siga os desenhos do passo a passo.</span>`}</div>`;
+    const baixar=async(url,nome)=>{try{const b=await (await fetch(url)).blob();if(A().downloads)await A().downloads.save({filename:nome,data:b});else{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=nome;a.click()}toast('PDF pronto: imprima em escala 100%.')}catch(e){toast('Não consegui baixar o PDF agora.')}};
+    const paintLib=()=>{const [x,r]=L[k];
+      box.innerHTML=`<div class="af-sec"><h2>Risco da aula</h2>${chips()}</div>
+        <div class="af-card pt-pr"><div class="pt-lib"><img src="${esc(r.arquivos.simulacao||r.arquivos.previa)}" alt="${esc(r.titulo)}"><p class="muted" style="text-align:center;margin:6px 0 0;font-size:13px">Imagem ilustrativa do risco pronto.</p></div>
+        <div><p class="muted" style="margin:0;font-weight:700;color:var(--rose)">Comece por aqui</p><h3 style="margin:2px 0 4px">${esc(r.titulo)}</h3><p class="muted" style="margin:0">${esc(x.c.k)} · ${esc(r.nivel)} · ${esc(r.tempo)}</p>
+          <p style="margin:10px 0 0">Borde com o ${esc(p.nome.toLowerCase())}:</p><ul class="pt-parts">${x.el.map(e=>`<li>${esc(e.nome.replace(/^Pétala: .*/,'a pétala deste ponto'))} <span class="muted">(${esc(e.cor)}, ${esc(e.fios)})</span></li>`).join('')}</ul>
+          ${vslot(VID_RISCO[p.id+':'+r.id],r.titulo)}
+          <div class="acts" style="margin-top:12px">${r.arquivos.pdf?'<button type="button" id="ptPdf">Baixar o risco (PDF A4)</button>':''}<button type="button" class="ghost" id="ptFicha">Ver a ficha completa</button></div>
+          <p class="muted" style="margin:6px 0 0;font-size:13px">Imprima em escala 100% para o risco sair no tamanho do bastidor.</p></div></div>`;
+      box.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{k=+b.dataset.k;paint()});
+      const pb=$('#ptPdf');if(pb)pb.onclick=()=>baixar(r.arquivos.pdf,r.id.replace(/^af-/,'')+'.pdf');
+      $('#ptFicha').onclick=()=>JP_LIB.open(r.id)};
+    const paint=()=>{if(L[k][0].lib)return paintLib();const [r,d]=L[k],pcs=d.pecas.filter(pc=>usa(pc,p.id)),nomes=[...new Set(pcs.map(pc=>parte(pc.nome)))];
       const v=VID_RISCO[p.id+':'+r.cod];
       box.innerHTML=`<div class="af-sec"><h2>Risco da aula</h2>${L.length>1?`<span class="af-chips">${L.map(([x,y],i)=>`<button type="button" class="af-chip" data-k="${i}" aria-pressed="${i===k}">${esc(y.titulo)}</button>`).join('')}</span>`:''}</div>
         <div class="af-card pt-pr"><div>${desenhoRisco(d,p.id)}<p class="muted" style="text-align:center;margin:6px 0 0;font-size:13px">Em cor: as partes que usam o ${esc(p.nome.toLowerCase())}. Em cinza: o resto do risco.</p></div>

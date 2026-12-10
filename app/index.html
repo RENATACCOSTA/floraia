@@ -3726,7 +3726,7 @@ window.JP_REND = { renderizarRisco };
   }
   $('#rBusca').addEventListener('input',e=>{q=e.target.value.trim();draw()});
   function load(){ if(loaded) return loaded;
-    loaded=(async()=>{try{const d=await (await fetch('riscos/biblioteca.json?v=20261209b',{cache:'no-cache'})).json(); ALL=d.riscos; LIB=ALL.filter(r=>!r.oculto&&!r.so_dona); CAPAS=d.colecoes||{}; draw(); colecao();
+    loaded=(async()=>{try{const d=await (await fetch('riscos/biblioteca.json?v=20261210a',{cache:'no-cache'})).json(); ALL=d.riscos; LIB=ALL.filter(r=>!r.oculto&&!r.so_dona); CAPAS=d.colecoes||{}; draw(); colecao();
       (async()=>{try{if(window.claude&&claude.use){const u=await claude.use('user');if(u&&u.isOwner&&await u.isOwner()){LIB=ALL.filter(r=>!r.oculto);draw()}}}catch(e){}})(); return LIB}
     catch(e){loaded=null;$('#rGrid').innerHTML='<p>Não consegui carregar a biblioteca. Recarregue a página.</p>';return []}})();
     return loaded}

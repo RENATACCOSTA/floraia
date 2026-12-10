@@ -5627,6 +5627,116 @@
    "selo": "Novo",
    "origem": "Composições do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
    "colecao": "Composições"
+  },
+  {
+   "id": "cf-arvore",
+   "n": 0,
+   "titulo": "Árvore da vida",
+   "categoria": "Composições",
+   "nivel": "Intermediário",
+   "nivel_n": 2,
+   "tempo": "10 a 14 h (estimativa)",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Tronco e galhos",
+     "ponto": "Ponto cheio",
+     "cor": "marrom quente",
+     "fios": "2 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Raízes e detalhes do tronco",
+     "ponto": "Ponto cheio",
+     "cor": "terracota",
+     "fios": "2 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Ponto cheio",
+     "cor": "verde folha e verde claro",
+     "fios": "2 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Flores",
+     "ponto": "Ponto cheio nas pétalas; nó francês ou ponto margarida no miolo",
+     "cor": "rosa antigo e ocre",
+     "fios": "2 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Pássaros",
+     "ponto": "Ponto cheio",
+     "cor": "azul suave",
+     "fios": "2 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Frutinhas, botões e coração",
+     "ponto": "Nó francês e ponto cheio",
+     "cor": "rosa queimado e ocre",
+     "fios": "3 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Contornos (opcional)",
+     "ponto": "Ponto atrás",
+     "cor": "marrom escuro",
+     "fios": "1 fio",
+     "pag": ""
+    }
+   ],
+   "cores": [
+    {
+     "nome": "marrom quente",
+     "hex": "#8a4526"
+    },
+    {
+     "nome": "terracota",
+     "hex": "#c0612f"
+    },
+    {
+     "nome": "verde folha",
+     "hex": "#5a7f3a"
+    },
+    {
+     "nome": "verde claro",
+     "hex": "#9cbf6a"
+    },
+    {
+     "nome": "rosa antigo",
+     "hex": "#f2a7a2"
+    },
+    {
+     "nome": "ocre",
+     "hex": "#f0b23c"
+    },
+    {
+     "nome": "azul suave",
+     "hex": "#7f9cc9"
+    },
+    {
+     "nome": "rosa queimado",
+     "hex": "#e07b7b"
+    }
+   ],
+   "dica": "Comece pelo tronco e pelos galhos grossos, que dão o movimento da árvore. Depois borde as folhas, as flores e os pássaros, e deixe os nós franceses das frutinhas para o fim.",
+   "arquivos": {
+    "pdf": "riscos/composicoes/f-arvore.pdf",
+    "previa": "riscos/composicoes/f-arvore-b.jpg",
+    "simulacao": "riscos/composicoes/f-arvore-s.jpg",
+    "risco": "riscos/composicoes/f-arvore-risco.png",
+    "cor_preenchido": "riscos/composicoes/f-arvore-s.jpg"
+   },
+   "rotulos": {
+    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   },
+   "selo": "Novo",
+   "origem": "Composições do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
+   "colecao": "Composições"
   }
  ],
  "nota_preenchido": "Versão preenchida: formas fechadas (pétalas, folhas, corpos) em ponto cheio; formas largas em cheio longo e curto; miolos em nós franceses; caules e linhas no ponto da ficha.",
@@ -5639,7 +5749,7 @@
   },
   "Composições": {
    "capa": "riscos/composicoes/capa.webp",
-   "alt": "Os riscos da seção Composições em bastidores: broto, margarida, tulipa, lavanda, eucalipto, coração botânico, hibisco, Florescer, cacto e regador florido",
+   "alt": "Os riscos da seção Composições em bastidores: broto, margarida, tulipa, lavanda, eucalipto, coração botânico, hibisco, Florescer, cacto e regador florido. No intermediário: árvore da vida",
    "texto": "Riscos com mais elementos e movimento, ilustrados pela Renata, com PDF em tamanho real. Imagens de referência ilustrativas, não são fotos de peças bordadas."
   }
  },

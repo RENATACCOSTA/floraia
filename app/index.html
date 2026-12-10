@@ -1047,7 +1047,7 @@ input[type=range]{accent-color:var(--rose);padding:0;border:0;background:none;mi
       </div>
     </div>
     <div class="af-sec"><h2>Comece por aqui: riscos para aprender os pontos</h2></div>
-    <p class="muted" style="margin-top:-6px">Dois mostruários para treinar enquanto aprende: cada parte do desenho pede um ponto. Abra a aula do ponto e veja onde ele entra em cada risco.</p>
+    <p class="muted" style="margin-top:-6px">Três mostruários para treinar enquanto aprende: cada parte do desenho pede um ponto. Abra a aula do ponto e veja onde ele entra em cada risco.</p>
     <div class="pt-rgrid pt-cp" id="ptRiscos"></div>
     <div class="af-sec"><h2>Primeiros pontos</h2><span class="muted" id="ptCount"></span></div>
     <div class="pt-grid" id="ptGrid1"></div>
@@ -3449,9 +3449,12 @@ window.JP_REND = { renderizarRisco };
   const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
   const nv=r=>`<span class="nv nv${r.nivel_n}">${esc(r.nivel)}</span>`;
   /* Comece por aqui na biblioteca: os mesmos mostruários dos projetos 5 e 6 da Trilha e de Pontos passo a passo (pedido da Renata, 10/12) */
-  const COMECE_LIB=[{id:'af-jardim-petalas',etapa:'p-jardim',t:'Projeto 5 · Jardim dos Pontos',sub:'Uma pétala para cada ponto'},
-                    {id:'af-regador',etapa:'p-regador',t:'Projeto 6 · Regador do jardim',sub:'O regador mostra qual ponto vai em cada parte'}];
-  const TRI=Object.fromEntries(COMECE_LIB.map(c=>[c.id,c.etapa]));
+  /* Projeto 1 = mostruário Jardim dos Pontos, com as vídeo-aulas gravadas (pedido da Renata, 10/12) */
+  const COMECE_LIB=[{id:'jdp',etapa:null,t:'Projeto 1 · Jardim dos Pontos',sub:'11 pétalas, um ponto em cada, com vídeo-aulas'},
+                    {id:'af-jardim-petalas',etapa:'p-jardim',t:'Projeto 2 · Jardim dos Pontos · pétalas',sub:'Uma pétala para cada ponto · projeto 5 da Trilha'},
+                    {id:'af-regador',etapa:'p-regador',t:'Projeto 3 · Regador do jardim',sub:'O regador mostra qual ponto vai em cada parte · projeto 6 da Trilha'}];
+  const TRI=Object.fromEntries(COMECE_LIB.filter(c=>c.etapa).map(c=>[c.id,c.etapa]));
+  const COM=new Set(COMECE_LIB.map(c=>c.id));
   const irTrilha=et=>{if(window.JP_TRILHA)JP_TRILHA.abrir(et);else location.hash='trilha'};
   function draw(){
     pills($('#rCat'),CATS,()=>cat,v=>cat=v); pills($('#rNiv'),NIVS,()=>niv,v=>niv=v);
@@ -3459,11 +3462,11 @@ window.JP_REND = { renderizarRisco };
     $('#rCont').textContent=L.length+(L.length===1?' risco':' riscos');
     mostrarCol();
     const CO=COMECE_LIB.map(c=>({...c,r:LIB.find(x=>x.id===c.id)})).filter(c=>c.r);
-    $('#rComece').innerHTML=cat==='Todas'&&niv==='Todos'&&!q&&CO.length?`<section class="rcomece" aria-label="Comece por aqui"><h3>Comece por aqui · aprendendo os pontos</h3><p>Os dois mostruários da Trilha inicial: cada parte do desenho treina um ponto, com aula, ordem de execução e PDF.</p><div class="rcg">${CO.map(c=>`<button type="button" data-trilha="${c.etapa}"><img src="${esc(c.r.arquivos.previa_preenchido||c.r.arquivos.previa)}" alt="" loading="lazy"><span><b>${esc(c.t)}</b><small>${esc(c.sub)}</small></span></button>`).join('')}</div></section>`:'';
-    $('#rComece').querySelectorAll('[data-trilha]').forEach(b=>b.onclick=()=>irTrilha(b.dataset.trilha));
+    $('#rComece').innerHTML=cat==='Todas'&&niv==='Todos'&&!q&&CO.length?`<section class="rcomece" aria-label="Comece por aqui"><h3>Comece por aqui · aprendendo os pontos</h3><p>Três mostruários, nesta ordem: cada parte do desenho treina um ponto, com aula, ordem de execução e PDF.</p><div class="rcg">${CO.map(c=>`<button type="button" data-trilha="${c.etapa||''}" data-rid="${esc(c.id)}"><img src="${esc(c.r.arquivos.previa_preenchido||c.r.arquivos.previa)}" alt="" loading="lazy"><span><b>${esc(c.t)}</b><small>${esc(c.sub)}</small></span></button>`).join('')}</div></section>`:'';
+    $('#rComece').querySelectorAll('[data-rid]').forEach(b=>b.onclick=()=>b.dataset.trilha?irTrilha(b.dataset.trilha):open(b.dataset.rid));
     const cp=CAPAS[cat]||(cat==='Todas'&&!q&&Object.keys(CAPAS).length===1?Object.values(CAPAS)[0]:null);const sub=cp&&niv!=='Todos'&&L.length?L.slice(0,12):null;$('#rCapa').innerHTML=!cp?'':sub?`<figure class="rcapa"><div class="rmos">${sub.map(r=>`<img src="${esc(r.arquivos.previa_preenchido||r.arquivos.previa)}" alt="" loading="lazy" decoding="async">`).join('')}</div><figcaption>Nível ${esc(niv)}: ${L.length} ${L.length===1?'risco':'riscos'}. Imagem de vitrine: simulação digital, não é foto.</figcaption></figure>`:`<figure class="rcapa"><img src="${esc(cp.capa)}" alt="${esc(cp.alt)}"><figcaption>${esc(cp.texto)}</figcaption></figure>`;
     $('#rGrid').innerHTML=L.map(r=>`<div class="rcw"><button type="button" class="rfav" data-id="${esc(r.id)}" aria-pressed="${isFav(r.id)}" aria-label="Favoritar ${esc(r.titulo)}">${isFav(r.id)?'♥':'♡'}</button><button type="button" class="rcard" data-id="${esc(r.id)}"><img src="${esc(r.arquivos.previa_preenchido||r.arquivos.previa)}" alt="Prévia simulada de ${esc(r.titulo)}" loading="lazy" decoding="async">
-      <div><b>${r.n?esc(String(r.n).padStart(2,'0'))+' · ':''}${esc(r.titulo)}</b><small>${nv(r)}${esc(r.tempo)}${r.colecao?`<span class="rnovo"${r.so_dona?' style="background:#fbe9d0;color:#8a5a1c"':''}>${esc(r.selo||'Novo')}</span>`:''}${TRI[r.id]?'<span class="rtri">Comece por aqui</span>':''}${window.JP_MEADAS&&JP_MEADAS.count()&&(r.n>0||r.colecao)&&JP_MEADAS.canStitch(r.cores)?'<span class="rmd" title="Você tem linhas para este risco">✓ suas linhas</span>':''}</small>
+      <div><b>${r.n?esc(String(r.n).padStart(2,'0'))+' · ':''}${esc(r.titulo)}</b><small>${nv(r)}${esc(r.tempo)}${r.colecao?`<span class="rnovo"${r.so_dona?' style="background:#fbe9d0;color:#8a5a1c"':''}>${esc(r.selo||'Novo')}</span>`:''}${COM.has(r.id)?'<span class="rtri">Comece por aqui</span>':''}${window.JP_MEADAS&&JP_MEADAS.count()&&(r.n>0||r.colecao)&&JP_MEADAS.canStitch(r.cores)?'<span class="rmd" title="Você tem linhas para este risco">✓ suas linhas</span>':''}</small>
       <span class="rchips">${r.cores.map(c=>`<i style="background:${esc(c.hex)}" title="${esc(c.nome)}"></i>`).join('')}</span></div></button></div>`).join('')||(cat==='♥ Favoritos'?'<p class="af-empty" style="grid-column:1/-1">Nenhum favorito ainda. Toque no coração ♡ de um risco para guardar aqui.</p>':cat==='🧵 Com minhas linhas'?'<p class="af-empty" style="grid-column:1/-1">Nenhum risco fecha com as linhas anotadas. <a href="#meadas">Abrir Minhas meadas</a></p>':'<p>Nenhum risco com esses filtros.</p>');
     $('#rGrid').querySelectorAll('.rfav').forEach(b=>b.onclick=()=>{const on=toggleFav(b.dataset.id);if(cat==='♥ Favoritos')draw();else{b.setAttribute('aria-pressed',on);b.textContent=on?'♥':'♡'}});
     $('#rGrid').querySelectorAll('.rcard').forEach(b=>b.onclick=()=>open(b.dataset.id));
@@ -5027,7 +5030,7 @@ if(!location.hash||location.hash==='#inicio')homeRender();
 
   /* ---------- risco da aula: riscos autorais da Coleção FloraIA (riscos/colecao) com as partes do ponto em destaque ---------- */
   /* "Comece por aqui": riscos-mostruário da biblioteca usados nas aulas de pontos (pedido da Renata, 10/12) */
-  const COMECE=[{id:'af-jardim-petalas',k:'Uma pétala para cada ponto'},{id:'af-regador',k:'Mostruário em forma de regador'}];
+  const COMECE=[{id:'jdp',k:'Projeto 1 · 11 pétalas, um ponto em cada'},{id:'af-jardim-petalas',k:'Projeto 2 · Uma pétala para cada ponto'},{id:'af-regador',k:'Projeto 3 · Mostruário em forma de regador'}];
   async function comece(){try{const L=window.JP_LIB?await (JP_LIB.todos||JP_LIB.load)():[];return COMECE.map(c=>[c,L.find(r=>r.id===c.id)]).filter(x=>x[1])}catch(e){return []}}
   const PRAT=[{cod:'INI-11',nome:'regador-florido',ok:true},{cod:'INI-12',nome:'praia-tropical',ok:false}];
   /* vídeos das aulas de risco: preencher quando existirem, ex.: 'haste:INI-11':{src:'videos/...mp4',poster:'videos/...jpg'} */

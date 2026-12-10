@@ -1218,7 +1218,7 @@ input[type=range]{accent-color:var(--rose);padding:0;border:0;background:none;mi
 
 <section id="v-riscos" class="view band hide"><div class="wrap">
   <h2>Biblioteca de riscos</h2>
-  <p>Os riscos do <b>Ateliê Flora</b> (kit e motor de traço novo, com PDF em tamanho real), a seção <b>Flores</b> e o mostruário <b>Jardim dos Pontos</b>, do fácil ao intermediário, com nível, cores sugeridas e uma prévia de como pode ficar pronto.</p>
+  <p>Os riscos do <b>Ateliê Flora</b> (kit e motor de traço novo, com PDF em tamanho real), a seção <b>Flores</b>, as <b>Composições</b> para praticar o intermediário e o mostruário <b>Jardim dos Pontos</b>, do fácil ao intermediário, com nível, cores sugeridas e uma prévia de como pode ficar pronto.</p>
   <p class="rnote">As prévias são <b>simulações digitais, não fotos de peças bordadas</b>. Cores e pontos seguem a ficha de cada risco; elementos sem cor na ficha aparecem em verde-folha.</p>
   <div id="colBox" class="hide" style="margin:14px 0 18px"></div>
   <div class="rfil" id="rCat"></div>
@@ -3549,7 +3549,7 @@ window.JP_REND = { renderizarRisco };
 /* Biblioteca de riscos: dados em riscos/biblioteca.json */
 (()=>{
   const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const CATS=['Todas','Ateliê Flora','Flores','♥ Favoritos','🧵 Com minhas linhas'], NIVS=['Todos','Fácil','Intermediário','Avançado'];
+  const CATS=['Todas','Ateliê Flora','Flores','Composições','♥ Favoritos','🧵 Com minhas linhas'], NIVS=['Todos','Fácil','Intermediário','Avançado'];
   const HEX={'verde-folha':'#6f9a52'};
   let LIB=[], ALL=[], CAPAS={}, cat='Todas', niv='Todos', q='', loaded=null;
   /* favoritos e histórico: neste aparelho e, quando há conta, também em data/users/{id}/biblioteca */

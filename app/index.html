@@ -3639,6 +3639,7 @@ window.JP_REND = { renderizarRisco };
     mdBox();
     if($('#rTri'))$('#rTri').onclick=()=>{close();irTrilha(TRI[r.id])};
     $('#rLab').onclick=()=>{close();if(r.n>0&&window.JP_LAB)JP_LAB.openLib(r.n);else if(window.JP_LAB)JP_LAB.openImage(r.arquivos.risco,r.titulo)};$('#rFav').onclick=()=>{const on=toggleFav(r.id);$('#rFav').setAttribute('aria-pressed',on);$('#rFav').textContent=on?'♥ Nos favoritos':'♡ Favoritar';draw()}; if(VE) $('#rPdf2').onclick=()=>baixar({...r,titulo:r.titulo+' versao enriquecida',arquivos:{...r.arquivos,pdf:VE.pdf}});
+    if(window.JP_EDIT&&JP_EDIT.noCard)JP_EDIT.noCard(r,$('#rBox'));
     $('#rDet').classList.remove('hide'); document.body.style.overflow='hidden'; $('#rBox .x').focus();
   }
   function close(){$('#rDet').classList.add('hide');document.body.style.overflow=''}
@@ -3745,7 +3746,9 @@ window.JP_REND = { renderizarRisco };
     let L=BASE.map(r=>{const o=it[r.id];if(!o||typeof o!=='object')return r;const x={...r};
       if(typeof o.oculto==='boolean')x.oculto=o.oculto;if(o.excluido===true)x.oculto=true;if(NIVN[o.nivel]){x.nivel=o.nivel;x.nivel_n=NIVN[o.nivel]}
       for(const [k,n] of [['titulo',80],['categoria',40],['tempo',60],['dica',600]])if(typeof o[k]==='string'&&o[k].trim())x[k]=o[k].slice(0,n);
-      if(o.categoria&&x.colecao)x.colecao=x.categoria;return x});
+      if(o.categoria&&x.colecao)x.colecao=x.categoria;
+      if(o.arquivos&&typeof o.arquivos==='object'){const a={...x.arquivos};for(const k of ['pdf','previa','simulacao','risco','cor_preenchido','previa_preenchido','preenchido'])if(okUrl(o.arquivos[k]))a[k]=o.arquivos[k];x.arquivos=a}
+      return x});
     for(const o of ((ED&&ED.novos)||[]).slice(0,120)){const r=novoOk(o);if(r&&!L.some(x=>x.id===r.id))L.push(r)}
     const ord=Array.isArray(ED&&ED.ordem)?ED.ordem:[];if(ord.length){const pos=new Map(ord.map((id,i)=>[id,i]));L=L.map((r,i)=>[r,pos.has(r.id)?pos.get(r.id):1e4+i]).sort((a,b)=>a[1]-b[1]).map(x=>x[0])}
     const catEd=new Set([...Object.values(it).map(o=>o&&o.categoria),...((ED&&ED.novos)||[]).map(o=>o&&o.categoria)].filter(c=>typeof c==='string'));
@@ -5287,6 +5290,7 @@ body.ed-txt [data-ed-ok]{outline:2px dashed rgba(180,84,122,.55);outline-offset:
 .edCores input[type=text]{width:110px;border:0;font:13px inherit}
 #edTxtEd{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom));width:min(560px,94vw);z-index:9003;background:#fff;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.25);padding:12px}
 #edTxtEd.hide,#edImgEd.hide{display:none}
+.edCardBar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:#f6eefa;border-radius:10px;padding:8px 10px;margin-top:12px;font-size:13px;color:#5b3b6e}
 #edImgEd{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom));width:min(560px,94vw);z-index:9003;background:#fff;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.25);padding:12px;color:#3b2a20}
 #edImgEd .edF{justify-content:flex-end;margin-top:8px}
 body.ed-txt img{outline:2px dashed rgba(91,59,110,.6);outline-offset:-2px;cursor:pointer}
@@ -5399,7 +5403,8 @@ body.ed-txt img{outline:2px dashed rgba(91,59,110,.6);outline-offset:-2px;cursor
           ${exc(r)?`<div class="edF" style="margin-top:6px"><small style="color:#a2402a">Excluído</small><button type="button" class="edMini" data-a="restaura">Restaurar</button></div>`:`<div class="edF" style="margin-top:6px"><label class="edChk"><input type="checkbox" data-k="mostra" ${oc?'':'checked'}> Na biblioteca</label>
           <small style="color:#7a6654">nº ${posDe(r.id)}</small><button type="button" class="edMini" data-a="topo" aria-label="Mover para o topo">⤒</button><button type="button" class="edMini" data-a="sobe" aria-label="Subir">↑</button><button type="button" class="edMini" data-a="desce" aria-label="Descer">↓</button><button type="button" class="edMini" data-a="fim" aria-label="Mover para o fim">⤓</button><button type="button" class="edMini" data-a="pos">Posição</button>
           <button type="button" class="edMini" data-a="mais">Mais</button><button type="button" class="edMini" data-a="apaga" style="color:#a2402a">Excluir</button>`}${(C.comece||[]).some(c=>c.id===r.id)?'<small style="color:#5b3b6e">· Comece por aqui</small>':''}</div>
-          <div class="edMais hide"><input class="edIn" data-k="tempo" placeholder="Tempo (ex.: 2 a 3 h)" value="${esc(val(r,'tempo')||'')}"><textarea class="edTa" data-k="dica" placeholder="Dica">${esc(val(r,'dica')||'')}</textarea></div></div></div>`}).join('')||'<p>Nenhum risco encontrado.</p>'}</div>`;
+          <div class="edMais hide"><input class="edIn" data-k="tempo" placeholder="Tempo (ex.: 2 a 3 h)" value="${esc(val(r,'tempo')||'')}"><textarea class="edTa" data-k="dica" placeholder="Dica">${esc(val(r,'dica')||'')}</textarea>
+            <div class="edF"><button type="button" class="edMini" data-up="foto">Trocar foto</button><button type="button" class="edMini" data-up="risco">Trocar risco</button><button type="button" class="edMini" data-up="pdf">Trocar PDF</button></div></div></div></div>`}).join('')||'<p>Nenhum risco encontrado.</p>'}</div>`;
     $('#edBusca').oninput=e=>{busca=e.target.value;const p=e.target.selectionStart;desLib(B);const n=$('#edBusca');n.focus();n.setSelectionRange(p,p)};
     $('#edSoOc').onchange=e=>{filtroOcultos=e.target.checked;desLib(B)};
     const ve=$('#edVerEx');if(ve)ve.onchange=e=>{verExcluidos=e.target.checked;desLib(B)};
@@ -5413,6 +5418,7 @@ body.ed-txt img{outline:2px dashed rgba(91,59,110,.6);outline-offset:-2px;cursor
         setv(r,k,el.value.trim())});
       const on=(a,f)=>{const b=row.querySelector('[data-a='+a+']');if(b)b.onclick=f};
       on('mais',()=>row.querySelector('.edMais').classList.toggle('hide'));
+      row.querySelectorAll('[data-up]').forEach(b=>b.onclick=()=>{if(sujo){msg('Salve as outras mudanças antes de trocar arquivos.',1);return}const t=b.dataset.up;seletor(t==='pdf'?'application/pdf':'image/png,image/jpeg,image/webp',async f=>{b.disabled=true;try{if(await trocaArq(r.id,t==='pdf'?'risco':t,f)){BASE=await JP_LIB.base();desLib(B)}}catch(x){msg('Não consegui enviar.',1)}b.disabled=false})});
       const p0=posDe(r.id)-1;
       on('sobe',()=>{if(p0>0)mover(r.id,p0-1)});on('desce',()=>{if(p0<total-1)mover(r.id,p0+1)});
       on('topo',()=>mover(r.id,0));on('fim',()=>mover(r.id,1e6));
@@ -5607,6 +5613,25 @@ body.ed-txt img{outline:2px dashed rgba(91,59,110,.6);outline-offset:-2px;cursor
   $('#edTxtVolta').onclick=async()=>{const t={...TX};delete t[alvoOrig];if(await salvaTextos(t))desfazTela(alvoOrig);$('#edTxtEd').classList.add('hide')};
   $('#edTxtOk').onclick=async()=>{const v=norm($('#edTxtVal').value);if(!v){toast('O texto não pode ficar vazio.');return}const t={...TX};if(v===alvoOrig)delete t[alvoOrig];else t[alvoOrig]=v;
     if(alvo&&await salvaTextos(t)){for(const n of alvo.childNodes)if(n.nodeType===3&&norm(n.nodeValue)){n.nodeValue=v;break}}$('#edTxtEd').classList.add('hide')};
+
+  /* Trocar a foto ou o risco de um risco já publicado (botões no cartão aberto e em Mais) */
+  const lerUrl=f=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;r.readAsDataURL(f)});
+  async function trocaArq(id,tipo,file){if(!ASSETS||!DB){toast('O envio não está disponível nesta tela.');return false}
+    const base=await JP_LIB.base(),e=JSON.parse(JSON.stringify(JP_LIB.edicoes()||{}));e.itens=e.itens||{};e.novos=e.novos||[];
+    const novo=e.novos.find(x=>x.id===id),orig=base.find(x=>x.id===id);if(!novo&&!orig)return false;
+    const arq={};toast(tipo==='foto'?'Enviando a foto…':'Enviando o risco…');
+    if(tipo==='foto'){const im=await carrega(file);const prev=await sobe(await blobDe(card(im))),sim=await sobe(await blobDe(quadrado(im,1000,40).toDataURL('image/jpeg',.88)));
+      Object.assign(arq,{previa:prev,simulacao:sim,cor_preenchido:sim});if(orig&&orig.arquivos.previa_preenchido)arq.previa_preenchido=prev;if(orig&&orig.arquivos.preenchido)arq.preenchido=sim}
+    else if(/pdf/.test(file.type))arq.pdf=await sobe(file);
+    else{const u=await lerUrl(file);arq.risco=await sobe(file);const tit=(novo||orig).titulo;arq.pdf=await sobe(await pdfDe(u,tit))}
+    if(novo)novo.arquivos={...novo.arquivos,...arq};else{const o=e.itens[id]=e.itens[id]||{};o.arquivos={...(o.arquivos||{}),...arq}}
+    e.atualizado=new Date().toISOString();await DB.doc('conteudo/biblioteca').set(e);JP_LIB.reaplicar(e);
+    if(C){C.itens=e.itens;C.novos=e.novos}toast(tipo==='foto'?'Foto trocada para todas as alunas.':'Risco trocado para todas as alunas.');return true}
+  function seletor(accept,fn){const i=document.createElement('input');i.type='file';i.accept=accept;i.onchange=()=>{const f=i.files[0];if(f)fn(f)};i.click()}
+  window.JP_EDIT={noCard(r,box){if(!DONA||!box)return;const d=document.createElement('div');d.className='edCardBar';
+    d.innerHTML='<b>Só você vê:</b><button type="button" class="edMini" data-t="foto">Trocar foto</button><button type="button" class="edMini" data-t="risco">Trocar risco</button><button type="button" class="edMini" data-t="pdf">Trocar PDF</button>';
+    const acts=box.querySelector('.acts');(acts||box).insertAdjacentElement(acts?'beforebegin':'beforeend',d);
+    d.querySelectorAll('button').forEach(b=>b.onclick=()=>seletor(b.dataset.t==='pdf'?'application/pdf':'image/png,image/jpeg,image/webp',async f=>{b.disabled=true;try{if(await trocaArq(r.id,b.dataset.t==='pdf'?'risco':b.dataset.t,f))JP_LIB.open(r.id)}catch(x){toast('Não consegui enviar. Tente de novo.')}b.disabled=false}))}};
 
   /* Salvar biblioteca / comece / novo */
   $('#edSalvar').onclick=async()=>{const b=$('#edSalvar');b.disabled=true;

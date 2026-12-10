@@ -1097,7 +1097,7 @@ input[type=range]{accent-color:var(--rose);padding:0;border:0;background:none;mi
 
 <section id="v-riscos" class="view band hide"><div class="wrap">
   <h2>Biblioteca de riscos</h2>
-  <p>Os 30 riscos da <b>Coleção Botânica</b> do Jardim de Pontos, os riscos do <b>Ateliê Flora</b> (kit e motor de traço novo, com PDF em tamanho real) e o mostruário <b>Jardim dos Pontos</b>, do iniciante ao avançado, com nível, cores sugeridas e uma prévia de como pode ficar pronto.</p>
+  <p>Os 30 riscos da <b>Coleção Botânica</b> do Jardim de Pontos, os riscos do <b>Ateliê Flora</b> (kit e motor de traço novo, com PDF em tamanho real), a seção <b>Flores</b> e o mostruário <b>Jardim dos Pontos</b>, do iniciante ao avançado, com nível, cores sugeridas e uma prévia de como pode ficar pronto.</p>
   <p class="rnote">As prévias são <b>simulações digitais, não fotos de peças bordadas</b>. Cores e pontos seguem a ficha de cada risco; elementos sem cor na ficha aparecem em verde-folha.</p>
   <div id="colBox" class="hide" style="margin:14px 0 18px"></div>
   <div class="rfil" id="rCat"></div>
@@ -3428,7 +3428,7 @@ window.JP_REND = { renderizarRisco };
 /* Biblioteca de riscos: dados em riscos/biblioteca.json */
 (()=>{
   const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const CATS=['Todas','Coleção Botânica','Ateliê Flora','♥ Favoritos','🧵 Com minhas linhas'], NIVS=['Todos','Fácil','Intermediário','Avançado'];
+  const CATS=['Todas','Coleção Botânica','Ateliê Flora','Flores','♥ Favoritos','🧵 Com minhas linhas'], NIVS=['Todos','Fácil','Intermediário','Avançado'];
   const HEX={'verde-folha':'#6f9a52'};
   let LIB=[], ALL=[], CAPAS={}, cat='Todas', niv='Todos', q='', loaded=null;
   /* favoritos e histórico: neste aparelho e, quando há conta, também em data/users/{id}/biblioteca */
@@ -3450,19 +3450,19 @@ window.JP_REND = { renderizarRisco };
   const nv=r=>`<span class="nv nv${r.nivel_n}">${esc(r.nivel)}</span>`;
   /* Comece por aqui na biblioteca: os mesmos mostruários dos projetos 5 e 6 da Trilha e de Pontos passo a passo (pedido da Renata, 10/12) */
   /* Projeto 1 = mostruário Jardim dos Pontos, com as vídeo-aulas gravadas (pedido da Renata, 10/12) */
-  const COMECE_LIB=[{id:'jdp',etapa:null,t:'Projeto 1 · Jardim dos Pontos',sub:'11 pétalas, um ponto em cada, com vídeo-aulas'},
-                    {id:'af-regador',etapa:'p-regador',t:'Projeto 2 · Regador do jardim',sub:'O regador mostra qual ponto vai em cada parte · projeto 6 da Trilha'},
-                    {id:'af-jardim-petalas',etapa:'p-jardim',t:'Projeto 3 · Jardim dos Pontos · pétalas',sub:'Uma pétala para cada ponto · projeto 5 da Trilha'}];
+  const COMECE_LIB=[{id:'jdp',etapa:'p-jdp',t:'Projeto 1 · Jardim dos Pontos',sub:'11 pétalas, um ponto em cada, com vídeo-aulas'},
+                    {id:'af-regador',etapa:'p-regador',t:'Projeto 2 · Regador do jardim',sub:'O regador mostra qual ponto vai em cada parte'},
+                    {id:'af-jardim-petalas',etapa:'p-jardim',t:'Projeto 3 · Jardim dos Pontos · pétalas',sub:'Uma pétala para cada ponto',fora:true}]; /* fora: saiu do Comece por aqui (pedido da Renata, 09/12), mantém o atalho para a Trilha */
   const TRI=Object.fromEntries(COMECE_LIB.filter(c=>c.etapa).map(c=>[c.id,c.etapa]));
-  const COM=new Set(COMECE_LIB.map(c=>c.id));
+  const COM=new Set(COMECE_LIB.filter(c=>!c.fora).map(c=>c.id));
   const irTrilha=et=>{if(window.JP_TRILHA)JP_TRILHA.abrir(et);else location.hash='trilha'};
   function draw(){
     pills($('#rCat'),CATS,()=>cat,v=>cat=v); pills($('#rNiv'),NIVS,()=>niv,v=>niv=v);
     const L=LIB.filter(r=>(cat==='Todas'||r.categoria===cat||(cat==='♥ Favoritos'&&isFav(r.id))||(cat==='🧵 Com minhas linhas'&&(r.n>0||r.colecao)&&window.JP_MEADAS&&JP_MEADAS.canStitch(r.cores)))&&(niv==='Todos'||r.nivel===niv)&&(!q||norm(r.titulo).includes(norm(q))));
     $('#rCont').textContent=L.length+(L.length===1?' risco':' riscos');
     mostrarCol();
-    const CO=COMECE_LIB.map(c=>({...c,r:LIB.find(x=>x.id===c.id)})).filter(c=>c.r);
-    $('#rComece').innerHTML=cat==='Todas'&&niv==='Todos'&&!q&&CO.length?`<section class="rcomece" aria-label="Comece por aqui"><h3>Comece por aqui · aprendendo os pontos</h3><p>Três mostruários, nesta ordem: cada parte do desenho treina um ponto, com aula, ordem de execução e PDF.</p><div class="rcg">${CO.map(c=>`<button type="button" data-trilha="${c.etapa||''}" data-rid="${esc(c.id)}"><img src="${esc(c.r.arquivos.previa_preenchido||c.r.arquivos.previa)}" alt="" loading="lazy"><span><b>${esc(c.t)}</b><small>${esc(c.sub)}</small></span></button>`).join('')}</div></section>`:'';
+    const CO=COMECE_LIB.filter(c=>!c.fora).map(c=>({...c,r:LIB.find(x=>x.id===c.id)})).filter(c=>c.r);
+    $('#rComece').innerHTML=cat==='Todas'&&niv==='Todos'&&!q&&CO.length?`<section class="rcomece" aria-label="Comece por aqui"><h3>Comece por aqui · aprendendo os pontos</h3><p>Dois mostruários, nesta ordem: cada parte do desenho treina um ponto, com aula, ordem de execução e PDF.</p><div class="rcg">${CO.map(c=>`<button type="button" data-trilha="${c.etapa||''}" data-rid="${esc(c.id)}"><img src="${esc(c.r.arquivos.previa_preenchido||c.r.arquivos.previa)}" alt="" loading="lazy"><span><b>${esc(c.t)}</b><small>${esc(c.sub)}</small></span></button>`).join('')}</div></section>`:'';
     $('#rComece').querySelectorAll('[data-rid]').forEach(b=>b.onclick=()=>b.dataset.trilha?irTrilha(b.dataset.trilha):open(b.dataset.rid));
     const cp=CAPAS[cat]||(cat==='Todas'&&!q&&Object.keys(CAPAS).length===1?Object.values(CAPAS)[0]:null);const sub=cp&&niv!=='Todos'&&L.length?L.slice(0,12):null;$('#rCapa').innerHTML=!cp?'':sub?`<figure class="rcapa"><div class="rmos">${sub.map(r=>`<img src="${esc(r.arquivos.previa_preenchido||r.arquivos.previa)}" alt="" loading="lazy" decoding="async">`).join('')}</div><figcaption>Nível ${esc(niv)}: ${L.length} ${L.length===1?'risco':'riscos'}. Imagem de vitrine: simulação digital, não é foto.</figcaption></figure>`:`<figure class="rcapa"><img src="${esc(cp.capa)}" alt="${esc(cp.alt)}"><figcaption>${esc(cp.texto)}</figcaption></figure>`;
     $('#rGrid').innerHTML=L.map(r=>`<div class="rcw"><button type="button" class="rfav" data-id="${esc(r.id)}" aria-pressed="${isFav(r.id)}" aria-label="Favoritar ${esc(r.titulo)}">${isFav(r.id)?'♥':'♡'}</button><button type="button" class="rcard" data-id="${esc(r.id)}"><img src="${esc(r.arquivos.previa_preenchido||r.arquivos.previa)}" alt="Prévia simulada de ${esc(r.titulo)}" loading="lazy" decoding="async">
@@ -4361,8 +4361,9 @@ const ETAPAS=[
  {id:'cheio',tipo:'ponto',t:'Ponto cheio',sub:'Aula 2 · cobrir pétalas e folhas pequenas',btn:'Praticar ponto cheio'},
  {id:'haste',tipo:'ponto',t:'Ponto haste',sub:'Aula 3 · caules, ramos e letras',btn:'Praticar ponto haste'},
  {id:'atras',tipo:'ponto',t:'Ponto atrás',sub:'Aula 4 · contornos e detalhes',btn:'Praticar ponto atrás'},
- {id:'p-jardim',tipo:'projeto',t:'Projeto guiado: Jardim dos Pontos',sub:'Projeto 5 · mostruário: uma pétala para cada ponto',btn:'Começar o Jardim de Pontos'},
- {id:'p-regador',tipo:'projeto',t:'Projeto guiado: Regador do jardim',sub:'Projeto 6 · mostruário de pontos em forma de regador',btn:'Começar o Regador do jardim'}];
+ {id:'p-jdp',tipo:'projeto',t:'Projeto guiado: Jardim dos Pontos',sub:'Projeto 1 · mostruário do kit, com vídeo-aulas de preparação',btn:'Começar o Jardim dos Pontos'},
+ {id:'p-regador',tipo:'projeto',t:'Projeto guiado: Regador do jardim',sub:'Projeto 2 · mostruário de pontos em forma de regador',btn:'Começar o Regador do jardim'},
+ {id:'p-jardim',tipo:'projeto',t:'Projeto guiado: Jardim dos Pontos · pétalas',sub:'Projeto 3 · mostruário: uma pétala para cada ponto',btn:'Começar o Jardim · pétalas'}];
 const PONTO_ETAPA=t=>{t=(t||'').toLowerCase();return /nó franc|no-frances/.test(t)?'no':/cheio|cheia/.test(t)&&!/longo/.test(t)?'cheio':/haste/.test(t)?'haste':/atrás|atras/.test(t)?'atras':null};
 const NOME_ETAPA=id=>(ETAPAS.find(e=>e.id===id)||{}).t||'';
 const feito=()=>A().TRILHA||new Set();
@@ -4643,6 +4644,7 @@ function linkPonto(nome){const e=PONTO_ETAPA(nome);if(e)return `<button type="bu
   return k?`<span class="tr-novo">Ponto novo · e-book, ${PG_EXTRA[k]}</span>`:'<span class="tr-novo">Ponto novo · pergunte à Flora</span>'}
 let JD=null,RG=null;
 async function dadosJardim(){if(JD)return JD;const L=window.JP_LIB?await (JP_LIB.todos||JP_LIB.load)():[];JD=L.find(r=>r.id==='af-jardim-petalas')||L.find(r=>r.id==='jdp')||null;return JD}
+let JDK=null;async function dadosJdp(){if(JDK)return JDK;const L=window.JP_LIB?await (JP_LIB.todos||JP_LIB.load)():[];JDK=L.find(r=>r.id==='jdp')||null;return JDK}
 let RGL=null;async function dadosRegadorLib(){if(RGL)return RGL;const L=window.JP_LIB?await (JP_LIB.todos||JP_LIB.load)():[];RGL=L.find(r=>r.id==='af-regador')||null;return RGL}
 /* projetos 5 e 6 do "Comece por aqui": mostruários da biblioteca (af-jardim-petalas e af-regador), pedido da Renata em 10/12 */
 function htmlMostruario(r,nomePdf){const el=r.elementos||[],et=e=>PONTO_ETAPA(e.ponto);
@@ -4663,14 +4665,14 @@ async function baixarPdf(url,nome){if(!await PLANO.gate('risco',url))return;cons
   toast('PDF pronto: imprima em escala 100% e confira a régua de 5 cm.')}catch(e){toast('Não consegui baixar o PDF agora. Tente de novo.')}}
 function materiaisProjeto(cores,extra){return `<ul class="tr-pmat"><li>Bastidor de 15 cm, tecido de algodão cru 30 × 30 cm e agulha nº 6</li><li>Risco impresso em A4, escala 100% (botão acima)</li><li>Caneta para tecido, fita adesiva e luz para copiar</li>${extra||''}
   <li><b>Linhas:</b> <span class="tr-meadas">${cores.map(c=>`<i title="${esc(c.nome)}" style="background:${esc(c.hex)}"></i>`).join('')}</span> ${cores.map(c=>esc(c.nome)).join(', ')}</li></ul>`}
-async function htmlJardim(){const r=await dadosJardim();if(!r)return '<p>Não consegui carregar o risco agora. Recarregue a página.</p>';if(r.id!=='jdp')return htmlMostruario(r,'jardim-dos-pontos.pdf');
+async function htmlJardim(kit){const r=kit?await dadosJdp():await dadosJardim();if(!r)return '<p>Não consegui carregar o risco agora. Recarregue a página.</p>';if(r.id!=='jdp')return htmlMostruario(r,'jardim-dos-pontos-petalas.pdf');
   const el=r.elementos, ach=n=>el.find(e=>e.nome===n)||{};
   const ORDEM=[['Transfira o risco e monte o bastidor','materiais'],['Pétala 1 em ponto atrás',PONTO_ETAPA(ach('Pétala 1').ponto)],['Pétala 3 e letreiro central em ponto haste','haste'],['Pétala 7 em ponto cheio','cheio'],['Pétala 4 em nós franceses','no'],
     ['Pétalas 2, 5, 6, 8, 9, 10 e 11: cada uma apresenta um ponto novo (veja a tabela)',null],['Por último, o contorno das pétalas em ponto atrás','atras']];
   return `<p>${esc(r.dica||'')}</p>
    <div class="tabs tr-tabs">${[['risco','Risco'],['cor','Cores'],['sim','Prévia bordada']].map(([k,t],i)=>`<button type="button" data-img="${k}" class="${i?'':'on'}">${t}</button>`).join('')}</div>
    <div class="vis tr-vis"><img id="trImg" src="${esc(r.arquivos.risco)}" alt="Risco do ${esc(r.titulo)}"><span class="lbl" id="trLbl">Risco para transferir</span></div>
-   <div class="acts"><button type="button" class="btn" data-pdf="${esc(r.arquivos.pdf)}" data-nome="jardim-dos-pontos.pdf">Baixar o risco (PDF A4)</button><button type="button" class="btn ghost" data-matp>Materiais deste projeto</button></div>
+   <div class="acts"><button type="button" class="btn" data-pdf="${esc(r.arquivos.pdf)}" data-nome="jardim-dos-pontos.pdf">Baixar o risco (PDF A4)</button><button type="button" class="btn ghost" data-matp>Materiais deste projeto</button><button type="button" class="btn ghost" onclick="location.hash='aulas'">Vídeo-aulas de preparação</button></div>
    <div class="tr-pmatbox hide">${materiaisProjeto(r.cores)}</div>
    <h3>Ordem de execução</h3><ol class="tr-ordem">${ORDEM.map(([t,e])=>`<li>${esc(t)} ${e?`<button type="button" class="tr-link" data-ir="${e}">${e==='materiais'?'Ver Materiais':'Aula: '+esc(NOME_ETAPA(e))}</button>`:''}</li>`).join('')}</ol>
    <h3>Ponto por área</h3><table class="tr-tab"><tr><th>Área</th><th>Ponto</th><th>Cor</th><th>Aula</th></tr>${el.map(e=>`<tr><td>${esc(e.nome)}</td><td>${esc(e.ponto)} <small>(${esc(e.fios)})</small></td><td>${esc(e.cor)}</td><td>${linkPonto(e.ponto)}</td></tr>`).join('')}</table>`}
@@ -4698,7 +4700,7 @@ async function abrir(id,rolar){
   const e=ETAPAS.find(x=>x.id===id); if(!e) return; if(window.PLANO&&!PLANO.etapa(id)){PLANO.upsell('etapa');return} aberta=id; try{localStorage.setItem('jp-trilha-aberta',id)}catch(err){}
   if(location.hash!=='#trilha'){location.hash='trilha';await new Promise(r=>setTimeout(r,60))}
   render(); const det=$('#trDet'); det.innerHTML='<p class="muted">Carregando…</p>';
-  const corpo=e.tipo==='materiais'?htmlMateriais():e.tipo==='ponto'?htmlPonto(id):id==='p-jardim'?await htmlJardim():await htmlRegador();
+  const corpo=e.tipo==='materiais'?htmlMateriais():e.tipo==='ponto'?htmlPonto(id):id==='p-jdp'?await htmlJardim(true):id==='p-jardim'?await htmlJardim():await htmlRegador();
   const idx=ETAPAS.indexOf(e), prox=ETAPAS[idx+1];
   det.innerHTML=`<div class="af-card tr-det"><small class="muted">${esc(e.sub)}</small><h2>${esc(e.t)}</h2>${corpo}
     <div class="tr-fim">${feito().has(id)?`<p class="tr-okmsg">✓ Etapa concluída.</p>`:`<button type="button" class="btn" data-concluir="${id}">Marcar “${esc(e.t)}” como concluída</button>`}
@@ -4706,7 +4708,7 @@ async function abrir(id,rolar){
   bind(det); posAbrir(e,det); if(rolar!==false) det.scrollIntoView({behavior:'smooth',block:'start'});
 }
 function posAbrir(e,det){
-  const LD=e.id==='p-jardim'?JD:e.id==='p-regador'?RGL:null;
+  const LD=e.id==='p-jdp'?JDK:e.id==='p-jardim'?JD:e.id==='p-regador'?RGL:null;
   if(LD){const L={risco:['risco','Risco para transferir'],cor:['cor','Cores sugeridas (mapa plano)'],sim:['simulacao','Simulação digital, não é foto de peça bordada']};
     det.querySelectorAll('[data-img]').forEach(b=>b.onclick=()=>{const [k,t]=L[b.dataset.img];$('#trImg').src=LD.arquivos[k];$('#trLbl').textContent=t;det.querySelectorAll('[data-img]').forEach(x=>x.classList.toggle('on',x===b))})}
   if(e.id==='p-regador'&&!RGL&&RG&&window.JP_REND){const L={risco:'Risco para transferir',cores:'Cores sugeridas (mapa plano)',preenchido:'Simulação digital, não é foto de peça bordada'};

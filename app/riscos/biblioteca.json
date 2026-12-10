@@ -709,7 +709,9 @@
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    },
    "origem": "Ateliê Flora (Renata Cerqueira da Costa). Nova versão do mostruário, com os nomes dos pontos nas pétalas",
-   "colecao": "Ateliê Flora"
+   "colecao": "Ateliê Flora",
+   "oculto": true,
+   "oculto_motivo": "Removido a pedido da Renata (Biblioteca)"
   },
   {
    "id": "af-prado-abelha",
@@ -4143,8 +4145,7 @@
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
    "colecao": "Flores",
-   "oculto": true,
-   "oculto_motivo": "10/12/2026: a Renata pediu para tirar as flores soltas e manter composições com mais elementos e movimento. Arquivos guardados."
+   "oculto": false
   },
   {
    "id": "fl-tulipa",
@@ -4225,8 +4226,7 @@
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
    "colecao": "Flores",
-   "oculto": true,
-   "oculto_motivo": "10/12/2026: a Renata pediu para tirar as flores soltas e manter composições com mais elementos e movimento. Arquivos guardados."
+   "oculto": false
   },
   {
    "id": "fl-lavanda",
@@ -4293,8 +4293,7 @@
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
    "colecao": "Flores",
-   "oculto": true,
-   "oculto_motivo": "10/12/2026: a Renata pediu para tirar as flores soltas e manter composições com mais elementos e movimento. Arquivos guardados."
+   "oculto": false
   },
   {
    "id": "fl-miosotis",
@@ -4364,8 +4363,7 @@
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
    "colecao": "Flores",
-   "oculto": true,
-   "oculto_motivo": "10/12/2026: a Renata pediu para tirar as flores soltas e manter composições com mais elementos e movimento. Arquivos guardados."
+   "oculto": false
   },
   {
    "id": "fl-papoula",
@@ -4446,8 +4444,7 @@
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
    "colecao": "Flores",
-   "oculto": true,
-   "oculto_motivo": "10/12/2026: a Renata pediu para tirar as flores soltas e manter composições com mais elementos e movimento. Arquivos guardados."
+   "oculto": false
   },
   {
    "id": "fl-girassol",
@@ -4528,8 +4525,7 @@
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
    "colecao": "Flores",
-   "oculto": true,
-   "oculto_motivo": "10/12/2026: a Renata pediu para tirar as flores soltas e manter composições com mais elementos e movimento. Arquivos guardados."
+   "oculto": false
   },
   {
    "id": "fl-hibisco",
@@ -4614,8 +4610,7 @@
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
    "colecao": "Flores",
-   "oculto": true,
-   "oculto_motivo": "10/12/2026: a Renata pediu para tirar as flores soltas e manter composições com mais elementos e movimento. Arquivos guardados."
+   "oculto": false
   },
   {
    "id": "fl-camomila",
@@ -4685,8 +4680,7 @@
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
    "colecao": "Flores",
-   "oculto": true,
-   "oculto_motivo": "10/12/2026: a Renata pediu para tirar as flores soltas e manter composições com mais elementos e movimento. Arquivos guardados."
+   "oculto": false
   },
   {
    "id": "fl-iris",
@@ -4767,8 +4761,7 @@
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
    "colecao": "Flores",
-   "oculto": true,
-   "oculto_motivo": "10/12/2026: a Renata pediu para tirar as flores soltas e manter composições com mais elementos e movimento. Arquivos guardados."
+   "oculto": false
   },
   {
    "id": "fl-narciso",
@@ -4849,8 +4842,7 @@
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
    "colecao": "Flores",
-   "oculto": true,
-   "oculto_motivo": "10/12/2026: a Renata pediu para tirar as flores soltas e manter composições com mais elementos e movimento. Arquivos guardados."
+   "oculto": false
   },
   {
    "id": "fl-rosa",
@@ -4931,8 +4923,7 @@
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
    "colecao": "Flores",
-   "oculto": true,
-   "oculto_motivo": "10/12/2026: a Renata pediu para tirar as flores soltas e manter composições com mais elementos e movimento. Arquivos guardados."
+   "oculto": false
   },
   {
    "id": "cf-broto",

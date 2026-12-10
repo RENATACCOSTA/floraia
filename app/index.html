@@ -569,7 +569,7 @@ nav.areas a{gap:7px}
       <h1>Acredite no seu potencial</h1>
       <p>Quatro flores e uma frase, em seis pontos básicos. Siga a ordem abaixo: cada etapa diz o ponto, quantos fios usar e o erro que mais acontece. Travou? Pergunte à Flora, a tutora com IA, ou mande uma foto do seu bordado.</p>
       <ul class="facts"><li>Bastidor de 15 cm</li><li>Agulha nº 6</li><li>7 meadas</li><li>12 aulas</li><li>6 pontos</li><li>Nível iniciante</li><li>4 a 6 h (estimativa)</li></ul>
-      <div class="acts"><button type="button" id="aulaGo">Começar a etapa 1</button><button class="ghost" onclick="location.hash='tutor'"><img src="flora-avatar.jpg" alt="" style="width:30px;height:30px;border-radius:50%;margin-left:-8px">Conversar com a Flora</button><button class="ghost" onclick="location.hash='cores'">Testar outras cores</button></div>
+      <div class="acts"><button type="button" id="aulaGo">Começar a etapa 1</button><button type="button" class="ghost" id="aulaPdf">Baixar o risco (PDF A4)</button><button class="ghost" onclick="location.hash='tutor'"><img src="flora-avatar.jpg" alt="" style="width:30px;height:30px;border-radius:50%;margin-left:-8px">Conversar com a Flora</button><button class="ghost" onclick="location.hash='cores'">Testar outras cores</button></div>
     </div>
     <figure><img class="main" src="kit-caixa.jpg" alt="Caixa aberta do kit Jardim de Pontos com bastidor, tecido, agulhas, tesoura, passador, 7 meadas e risco"><figcaption>O kit Jardim de Pontos</figcaption></figure>
   </div>
@@ -5240,6 +5240,12 @@ if(!location.hash||location.hash==='#inicio')homeRender();
   const chk=()=>{if(location.hash==='#pontos'){if(!cur){$('#ptDet').classList.add('hide');$('#ptList').classList.remove('hide');list()}}};
   addEventListener('hashchange',chk);chk();
 })();
+</script>
+<script id="aula-pdf">/* Aula do risco: PDF do risco do kit (pedido da Renata, 10/12). Risco tirado da foto do kit e redesenhado em linha única. */
+(()=>{const b=document.getElementById('aulaPdf');if(!b)return;b.onclick=async()=>{const url='riscos/kit/acredite-no-seu-potencial.pdf',nome='acredite-no-seu-potencial.pdf',t=((window.JP_APP||{}).toast||(()=>{}));
+  try{const blob=await (await fetch(url)).blob();const D=window.claude&&claude.use?await claude.use('downloads').catch(()=>null):null;
+    if(D)await D.save({filename:nome,data:blob});else{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=nome;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),4000)}
+    t('PDF pronto: imprima em escala 100% e confira a régua de 5 cm.')}catch(e){t('Não consegui baixar o PDF agora.')}}})();
 </script>
 <!-- ===== Modo de edição da dona (10/12/2026) =====
      Só a dona vê o botão. As mudanças ficam no db (conteudo/biblioteca e conteudo/textos) e valem para todas as alunas.

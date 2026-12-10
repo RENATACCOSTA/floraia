@@ -208,7 +208,7 @@ body.ed-txt [data-ed-ok]{outline:2px dashed rgba(180,84,122,.55);outline-offset:
       const b=$('#edSalvar');b.disabled=true;let ok=0;
       for(const [i,f] of fs.entries()){msg('Publicando '+(i+1)+' de '+fs.length+'…');try{const im=await carrega(f);const prev=card(im),risco=await gerarRisco(im),nome=f.name.replace(/\.[^.]+$/,'').replace(/[-_]+/g,' ').trim().slice(0,80)||'Risco novo';
         const arq={previa:await sobe(await blobDe(prev)),simulacao:await sobe(await blobDe(quadrado(im,1000,40).toDataURL('image/jpeg',.88))),risco:await sobe(await blobDe(risco))};arq.pdf=await sobe(await pdfDe(risco,nome));
-        C.novos.push({id:'ed-'+Date.now().toString(36)+i,titulo:nome.charAt(0).toUpperCase()+nome.slice(1),categoria:NV.categoria,nivel:NV.nivel,tempo:'',dica:'',elementos:[],cores:coresDe(im),arquivos:arq,criado:new Date().toISOString()});ok++}catch(x){}}
+        const nid='ed-'+Date.now().toString(36)+i;C.novos.push({id:nid,titulo:nome.charAt(0).toUpperCase()+nome.slice(1),categoria:NV.categoria,nivel:NV.nivel,tempo:'',dica:'',elementos:[],cores:coresDe(im),arquivos:arq,criado:new Date().toISOString()});naSequencia(nid,NV.categoria);ok++}catch(x){}}
       try{const doc={itens:C.itens,novos:C.novos,comece:C.comece,atualizado:new Date().toISOString()};if(Array.isArray(C.ordem))doc.ordem=C.ordem;await DB.doc('conteudo/biblioteca').set(doc);JP_LIB.reaplicar(doc);sujo=false;
         toast(ok+' risco(s) publicado(s).');aba='lib';document.querySelectorAll('#edTabs button').forEach(x=>x.classList.toggle('on',x.dataset.t==='lib'));desenha();msg(ok+' de '+fs.length+' publicados. Confira os riscos e ajuste as fichas.',ok<fs.length)}
       catch(x){msg('Não consegui salvar: '+((x&&x.message)||'tente de novo')+'.',1)}b.disabled=false};
@@ -221,7 +221,24 @@ body.ed-txt [data-ed-ok]{outline:2px dashed rgba(180,84,122,.55);outline-offset:
   function recorta(im,pct){const h=Math.max(1,Math.round(im.height*(1-pct/100)));const c=tela(im.width,h);c.getContext('2d').drawImage(im,0,0);return c}
   function tela(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;return c}
   function quadrado(im,lado,marg){const c=tela(lado,lado),x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,lado,lado);const k=Math.min((lado-2*marg)/im.width,(lado-2*marg)/im.height);const w=im.width*k,h=im.height*k;x.drawImage(im,(lado-w)/2,(lado-h)/2,w,h);return c}
-  const card=im=>quadrado(im,480,24).toDataURL('image/jpeg',.88);
+  /* Card no layout da biblioteca: ilustração sobre tecido, dentro do bastidor de madeira clara, fundo creme (mesmo desenho de cartao.py) */
+  function card(im){const N=480,c=N/2,Rin=N*.462,ring=N*.028;
+    const k0=Math.min(1,1200/Math.max(im.width,im.height)),sw=Math.round(im.width*k0),sh=Math.round(im.height*k0),s=tela(sw,sh),sx=s.getContext('2d');sx.fillStyle='#fff';sx.fillRect(0,0,sw,sh);sx.drawImage(im,0,0,sw,sh);
+    const sd=sx.getImageData(0,0,sw,sh).data;let x0=sw,x1=0,y0=sh,y1=0;
+    for(let y=0;y<sh;y++)for(let x=0;x<sw;x++){const q=(y*sw+x)*4;if(Math.min(sd[q],sd[q+1],sd[q+2])<235){if(x<x0)x0=x;if(x>x1)x1=x;if(y<y0)y0=y;if(y>y1)y1=y}}
+    if(x1<x0){x0=0;y0=0;x1=sw-1;y1=sh-1}const w=x1-x0+1,h=y1-y0+1,D=Rin*2*.86;let k=D/Math.hypot(w,h)*1.18;k=Math.min(k,D/Math.max(w,h));
+    const nw=Math.round(w*k),nh=Math.round(h*k),L=tela(N,N),lx=L.getContext('2d');lx.fillStyle='#fff';lx.fillRect(0,0,N,N);lx.imageSmoothingQuality='high';lx.drawImage(s,x0,y0,w,h,(N-nw)/2,(N-nh)/2,nw,nh);
+    const ly=lx.getImageData(0,0,N,N).data,o=tela(N,N),ox=o.getContext('2d'),O=ox.createImageData(N,N),od=O.data;let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647-.5};
+    for(let y=0;y<N;y++)for(let x=0;x<N;x++){const q=(y*N+x)*4,d=Math.hypot(x-c,y-c);let r,g,b;
+      if(d<=Rin){const wv=(Math.sin(x/2.6*Math.PI)**2+Math.sin(y/2.6*Math.PI)**2)*.5,f=.96+.04*wv,n=rnd()*2.5,m=d>N*.45?1:0;
+        r=(241*f+n)*(m?1:ly[q]/255);g=(233*f+n)*(m?1:ly[q+1]/255);b=(216*f+n)*(m?1:ly[q+2]/255);const sh2=1-.16*Math.max(0,Math.min(1,1-(Rin-d)/(N*.02)));r*=sh2;g*=sh2;b*=sh2}
+      else if(d<Rin+ring){const rr=(d-Rin)/ring,f=.86+.2*Math.cos((rr-.4)*Math.PI);r=222*f;g=190*f;b=140*f}
+      else{const n=rnd()*2.4;r=243+n;g=236+n;b=226+n;if(d<Rin+ring+N*.012){const f=.9+.1*((d-Rin-ring)/(N*.012));r*=f;g*=f;b*=f}}
+      od[q]=r;od[q+1]=g;od[q+2]=b;od[q+3]=255}
+    ox.putImageData(O,0,0);const top=c-Rin-ring;ox.fillStyle='rgb(196,164,104)';ox.fillRect(c-N*.03,top-N*.035,N*.06,N*.035+2);ox.fillStyle='rgb(170,138,80)';ox.fillRect(c-N*.045,top-N*.022,N*.09,N*.012);
+    return o.toDataURL('image/jpeg',.88)}
+  /* risco novo entra logo depois do último risco da mesma seção */
+  function naSequencia(id,cat){const O=ordemAtual().map(x=>x.id).filter(x=>x!==id);const T=todos();let pos=-1;O.forEach((x,i)=>{const r=T.find(t=>t.id===x);if(r&&val(r,'categoria')===cat)pos=i});O.splice(pos<0?O.length:pos+1,0,id);C.ordem=O}
   function coresDe(im){const c=quadrado(im,120,0),d=c.getContext('2d').getImageData(0,0,120,120).data,h=new Map();
     for(let i=0;i<d.length;i+=4){const r=d[i],g=d[i+1],b=d[i+2],mx=Math.max(r,g,b),mn=Math.min(r,g,b);if(mx-mn<22)continue;if(mx<70)continue;const k=(r>>5)+','+(g>>5)+','+(b>>5);const o=h.get(k)||{n:0,r:0,g:0,b:0};o.n++;o.r+=r;o.g+=g;o.b+=b;h.set(k,o)}
     const L=[...h.values()].sort((a,b)=>b.n-a.n),out=[];
@@ -268,7 +285,7 @@ body.ed-txt [data-ed-ok]{outline:2px dashed rgba(180,84,122,.55);outline-offset:
     const arq={previa:await sobe(await blobDe(NV.previa)),simulacao:await sobe(await blobDe(sim))};
     if(NV.risco){arq.risco=await sobe(NV.riscoArq||await blobDe(NV.risco));arq.pdf=await sobe(NV.pdfArq||await pdfDe(NV.risco,NV.titulo.trim()))}else if(NV.pdfArq)arq.pdf=await sobe(NV.pdfArq);
     const el=NV.elementos.split('\n').map(l=>l.split(';').map(x=>x.trim())).filter(p=>p[0]).map(([nome,ponto='',cor='',fios='2 fios'])=>({nome,ponto,cor,fios}));
-    C.novos.push({id,titulo:NV.titulo.trim(),categoria:NV.categoria,nivel:NV.nivel,tempo:NV.tempo.trim(),dica:NV.dica.trim(),elementos:el,cores:NV.cores,arquivos:arq,criado:new Date().toISOString()});
+    C.novos.push({id,titulo:NV.titulo.trim(),categoria:NV.categoria,nivel:NV.nivel,tempo:NV.tempo.trim(),dica:NV.dica.trim(),elementos:el,cores:NV.cores,arquivos:arq,criado:new Date().toISOString()});naSequencia(id,NV.categoria);
     return id}
 
   /* Textos */

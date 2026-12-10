@@ -3451,8 +3451,8 @@ window.JP_REND = { renderizarRisco };
   /* Comece por aqui na biblioteca: os mesmos mostruários dos projetos 5 e 6 da Trilha e de Pontos passo a passo (pedido da Renata, 10/12) */
   /* Projeto 1 = mostruário Jardim dos Pontos, com as vídeo-aulas gravadas (pedido da Renata, 10/12) */
   const COMECE_LIB=[{id:'jdp',etapa:null,t:'Projeto 1 · Jardim dos Pontos',sub:'11 pétalas, um ponto em cada, com vídeo-aulas'},
-                    {id:'af-jardim-petalas',etapa:'p-jardim',t:'Projeto 2 · Jardim dos Pontos · pétalas',sub:'Uma pétala para cada ponto · projeto 5 da Trilha'},
-                    {id:'af-regador',etapa:'p-regador',t:'Projeto 3 · Regador do jardim',sub:'O regador mostra qual ponto vai em cada parte · projeto 6 da Trilha'}];
+                    {id:'af-regador',etapa:'p-regador',t:'Projeto 2 · Regador do jardim',sub:'O regador mostra qual ponto vai em cada parte · projeto 6 da Trilha'},
+                    {id:'af-jardim-petalas',etapa:'p-jardim',t:'Projeto 3 · Jardim dos Pontos · pétalas',sub:'Uma pétala para cada ponto · projeto 5 da Trilha'}];
   const TRI=Object.fromEntries(COMECE_LIB.filter(c=>c.etapa).map(c=>[c.id,c.etapa]));
   const COM=new Set(COMECE_LIB.map(c=>c.id));
   const irTrilha=et=>{if(window.JP_TRILHA)JP_TRILHA.abrir(et);else location.hash='trilha'};
@@ -5030,7 +5030,7 @@ if(!location.hash||location.hash==='#inicio')homeRender();
 
   /* ---------- risco da aula: riscos autorais da Coleção FloraIA (riscos/colecao) com as partes do ponto em destaque ---------- */
   /* "Comece por aqui": riscos-mostruário da biblioteca usados nas aulas de pontos (pedido da Renata, 10/12) */
-  const COMECE=[{id:'jdp',k:'Projeto 1 · 11 pétalas, um ponto em cada'},{id:'af-jardim-petalas',k:'Projeto 2 · Uma pétala para cada ponto'},{id:'af-regador',k:'Projeto 3 · Mostruário em forma de regador'}];
+  const COMECE=[{id:'jdp',k:'Projeto 1 · 11 pétalas, um ponto em cada'},{id:'af-regador',k:'Projeto 2 · Mostruário em forma de regador'},{id:'af-jardim-petalas',k:'Projeto 3 · Uma pétala para cada ponto'}];
   async function comece(){try{const L=window.JP_LIB?await (JP_LIB.todos||JP_LIB.load)():[];return COMECE.map(c=>[c,L.find(r=>r.id===c.id)]).filter(x=>x[1])}catch(e){return []}}
   const PRAT=[{cod:'INI-11',nome:'regador-florido',ok:true},{cod:'INI-12',nome:'praia-tropical',ok:false}];
   /* vídeos das aulas de risco: preencher quando existirem, ex.: 'haste:INI-11':{src:'videos/...mp4',poster:'videos/...jpg'} */

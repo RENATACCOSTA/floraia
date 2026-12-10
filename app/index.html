@@ -5003,7 +5003,7 @@ const Q_MAT=[['kit','Tenho o kit Jardim de Pontos'],['alguns','Tenho alguns mate
 let refazer=false;
 function homeRender(){
   const box=$('#hiTrilha'); if(!box) return; const P=A().PROFILE||{}, F=feito(), n=ETAPAS.filter(e=>F.has(e.id)).length, p=proxima();
-  const atalhos=`<div class="tr-atalhos"><span>Já conhece os materiais ou quer revisar um ponto?</span><div class="af-chips">${ETAPAS.filter(e=>e.tipo!=='materiais').map(e=>`<button type="button" class="af-chip" data-ir="${e.id}">${esc(e.t.replace('Projeto guiado: ',''))}</button>`).join('')}</div></div>`;
+  const atalhos=`<div class="tr-atalhos"><span>Já conhece os materiais ou quer revisar um ponto?</span><div class="af-chips">${ETAPAS.filter(e=>e.tipo!=='materiais'&&e.id!=='p-jdp'&&e.id!=='p-jardim').map(e=>`<button type="button" class="af-chip" data-ir="${e.id}">${esc(e.t.replace('Projeto guiado: ',''))}</button>`).join('')}</div></div>`;
   const intro=`<div class="tr-flora"><img src="flora-avatar.jpg" alt=""><p><b>Oi, eu sou a Flora IA.</b> No Jardim de Pontos você aprende bordado livre com calma: um ponto de cada vez, até bordar seus primeiros riscos. Bordar também é uma pausa para desacelerar a mente.</p></div>`;
   let corpo;
   if(n>0&&!refazer){

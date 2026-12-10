@@ -3926,7 +3926,7 @@ Responda SOMENTE com JSON: {"nome":"até 3 palavras","porque":"1 ou 2 frases cur
 
   /* ---------- risco da aula: riscos autorais da Coleção FloraIA (riscos/colecao) com as partes do ponto em destaque ---------- */
   /* "Comece por aqui": riscos-mostruário da biblioteca usados nas aulas de pontos (pedido da Renata, 10/12) */
-  const COMECE=[{id:'jdp',k:'Projeto 1 · mostruário do kit'},{id:'af-jardim-petalas',k:'Projeto 2 · uma pétala para cada ponto'},{id:'af-regador',k:'Projeto 3 · mostruário em forma de regador'}];
+  const COMECE=[{id:'jdp',k:'Projeto 1 · mostruário do kit'},{id:'af-regador',k:'Projeto 2 · mostruário em forma de regador'},{id:'af-jardim-petalas',k:'Projeto 3 · uma pétala para cada ponto'}];
   async function comece(){try{const L=window.JP_LIB?await (JP_LIB.todos||JP_LIB.load)():[];return COMECE.map(c=>[c,L.find(r=>r.id===c.id)]).filter(x=>x[1])}catch(e){return []}}
   const PRAT=[{cod:'INI-11',nome:'regador-florido',ok:true},{cod:'INI-12',nome:'praia-tropical',ok:false}];
   /* vídeos das aulas de risco: preencher quando existirem, ex.: 'haste:INI-11':{src:'videos/...mp4',poster:'videos/...jpg'} */

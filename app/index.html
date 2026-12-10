@@ -676,6 +676,8 @@ input[type=range]{accent-color:var(--rose);padding:0;border:0;background:none;mi
 .pt-vid video{width:100%;border-radius:12px}
 .pt-parts{margin:8px 0 0;padding-left:20px;font-size:14px;columns:2;column-gap:18px}
 @media(max-width:860px){.pt-pr{grid-template-columns:1fr}.pt-parts{columns:1}}
+.pt-cp{grid-template-columns:repeat(auto-fill,minmax(220px,1fr))}.pt-cp .af-tile img{aspect-ratio:1}
+.pt-lib img{display:block;width:100%;max-width:420px;margin:0 auto;border-radius:14px;border:1px solid var(--line)}
 .pt-all{margin:0;padding-left:22px;display:grid;gap:6px;font-size:15px}
 @media(max-width:860px){.pt-det,.pt-intro{grid-template-columns:1fr}}
 @media(max-width:560px){.pt-nav{flex-wrap:wrap}.pt-dots{order:-1;width:100%;margin-bottom:4px}.pt-nav>button{flex:1;justify-content:center}}
@@ -708,6 +710,9 @@ input[type=range]{accent-color:var(--rose);padding:0;border:0;background:none;mi
         <small>Desenhos para quem borda com a mão direita, da esquerda para a direita. Canhota: faça espelhado.</small>
       </div>
     </div>
+    <div class="af-sec"><h2>Comece por aqui: riscos para aprender os pontos</h2></div>
+    <p class="muted" style="margin-top:-6px">Dois mostruários para treinar enquanto aprende: cada parte do desenho pede um ponto. Abra a aula do ponto e veja onde ele entra em cada risco.</p>
+    <div class="pt-rgrid pt-cp" id="ptRiscos"></div>
     <div class="af-sec"><h2>Primeiros pontos</h2><span class="muted" id="ptCount"></span></div>
     <div class="pt-grid" id="ptGrid1"></div>
     <div class="af-sec"><h2>Próximos pontos</h2></div>
@@ -3868,6 +3873,8 @@ Responda SOMENTE com JSON: {"nome":"até 3 palavras","porque":"1 ou 2 frases cur
     $('#ptGrid2').innerHTML=P.filter(p=>p.grp===2).map(card).join('');
     const n=P.filter(p=>p.grp===1&&ST.ok[p.id]).length;$('#ptCount').textContent=`${n} de 4 praticados`;
     document.querySelectorAll('#ptList [data-pt]').forEach(b=>b.onclick=()=>open(b.dataset.pt,true));
+    comece().then(C=>{const g=$('#ptRiscos');if(!g)return;g.innerHTML=C.map(([c,r])=>`<button type="button" class="af-tile" data-r="${esc(r.id)}"><img src="${esc(r.arquivos.simulacao||r.arquivos.previa)}" alt="" loading="lazy"><span>${esc(r.titulo)}<small>${esc(c.k)} · ${esc(r.nivel)}</small></span></button>`).join('')||'';
+      g.querySelectorAll('[data-r]').forEach(b=>b.onclick=()=>JP_LIB.open(b.dataset.r))});
   }
   function stepHTML(p){const F=DRAW[p.id](),n=p.passos.length;
     return `<div class="pt-fig">${svg(F[step],`Passo ${step+1}: ${p.passos[step]}`)}
@@ -3875,7 +3882,7 @@ Responda SOMENTE com JSON: {"nome":"até 3 palavras","porque":"1 ou 2 frases cur
       <div class="pt-nav"><button type="button" class="ghost" id="ptPrev" ${step?'':'disabled'} aria-label="Passo anterior">←</button>
         <div class="pt-dots">${p.passos.map((_,i)=>`<button type="button" data-s="${i}" ${i===step?'aria-current="step"':''} aria-label="Passo ${i+1}">${i+1}</button>`).join('')}</div>
         <button type="button" id="ptNext">${step<n-1?'Próximo →':'Praticar'}</button></div></div>`}
-  async function open(id,scroll){const p=P.find(x=>x.id===id);if(!p)return;if(cur!==id)step=0;cur=id;ST.cur=id;persist();
+  async function open(id,scroll){const p=P.find(x=>x.id===id);if(!p)return;if(window.PLANO&&!PLANO.ponto(id)){PLANO.upsell('ponto');return}if(cur!==id)step=0;cur=id;ST.cur=id;persist();
     $('#ptList').classList.add('hide');const d=$('#ptDet');d.classList.remove('hide');
     const idx=P.indexOf(p),nx=P[idx+1];
     d.innerHTML=`<button type="button" class="ghost" id="ptBack">← Todos os pontos</button>
@@ -3918,6 +3925,9 @@ Responda SOMENTE com JSON: {"nome":"até 3 palavras","porque":"1 ou 2 frases cur
   }
 
   /* ---------- risco da aula: riscos autorais da Coleção FloraIA (riscos/colecao) com as partes do ponto em destaque ---------- */
+  /* "Comece por aqui": riscos-mostruário da biblioteca usados nas aulas de pontos (pedido da Renata, 10/12) */
+  const COMECE=[{id:'af-jardim-petalas',k:'Uma pétala para cada ponto'},{id:'af-regador',k:'Mostruário em forma de regador'}];
+  async function comece(){try{const L=window.JP_LIB?await (JP_LIB.todos||JP_LIB.load)():[];return COMECE.map(c=>[c,L.find(r=>r.id===c.id)]).filter(x=>x[1])}catch(e){return []}}
   const PRAT=[{cod:'INI-11',nome:'regador-florido',ok:true},{cod:'INI-12',nome:'praia-tropical',ok:false}];
   /* vídeos das aulas de risco: preencher quando existirem, ex.: 'haste:INI-11':{src:'videos/...mp4',poster:'videos/...jpg'} */
   const VID_RISCO={};
@@ -3932,11 +3942,26 @@ Responda SOMENTE com JSON: {"nome":"até 3 palavras","porque":"1 ou 2 frases cur
       return fill?`<path d="${esc(pc.d)}" fill="${esc(pc.cor)}" fill-opacity=".85" stroke="${esc(pc.cor)}" stroke-width="5" stroke-linejoin="round"/>`:`<path d="${esc(pc.risco||pc.d)}" fill="none" stroke="${esc(pc.cor)}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>`}).join('');
     return `<svg viewBox="${x0} ${y0} ${w} ${h}" role="img" aria-label="Risco ${esc(d.titulo)} com as partes deste ponto em destaque"><circle cx="${x0+w/2}" cy="${y0+h/2}" r="${R+10}" fill="#f6f0e5" stroke="#c9b69d" stroke-width="6"/>${base}${on}</svg>`}
   async function pratica(p){const box=$('#ptPr');if(!box)return;box.innerHTML='';
-    const L=[];for(const r of PRAT){const d=await getR(r.cod);if(d&&d.pecas&&d.pecas.some(pc=>usa(pc,p.id)))L.push([r,d])}
+    const L=[];for(const [c,r] of await comece()){const el=(r.elementos||[]).filter(e=>ptOf(e.ponto)===p.id);if(el.length)L.push([{lib:true,c,el},r])}
+    for(const r of PRAT){const d=await getR(r.cod);if(d&&d.pecas&&d.pecas.some(pc=>usa(pc,p.id)))L.push([r,d])}
     if(cur!==p.id)return;
     const jdp=`<p class="muted" style="margin:12px 0 0">Também dá para treinar este ponto na pétala dele, no mostruário <a href="#aulas">Jardim dos Pontos</a>.</p>`;
     if(!L.length){box.innerHTML=`<div class="af-sec"><h2>Risco da aula</h2></div><div class="af-card"><p style="margin:0">Este ponto ainda não aparece nos riscos das aulas. Treine no retalho, com o exercício acima.</p>${jdp}</div>`;return}
-    let k=0;const paint=()=>{const [r,d]=L[k],pcs=d.pecas.filter(pc=>usa(pc,p.id)),nomes=[...new Set(pcs.map(pc=>parte(pc.nome)))];
+    let k=0;const chips=()=>L.length>1?`<span class="af-chips">${L.map(([x,y],i)=>`<button type="button" class="af-chip" data-k="${i}" aria-pressed="${i===k}">${esc(y.titulo)}</button>`).join('')}</span>`:'';
+    const vslot=(v,t)=>`<div class="pt-vid">${v&&v.src?`<video controls playsinline preload="metadata" src="${esc(v.src)}"${v.poster?` poster="${esc(v.poster)}"`:''}></video>`:`<i aria-hidden="true">▶</i><span><b style="color:var(--ink)">Vídeo-aula deste ponto no ${esc(t)}</b><br>Em produção. Enquanto isso, siga os desenhos do passo a passo.</span>`}</div>`;
+    const baixar=async(url,nome)=>{try{const b=await (await fetch(url)).blob();if(A().downloads)await A().downloads.save({filename:nome,data:b});else{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=nome;a.click()}toast('PDF pronto: imprima em escala 100%.')}catch(e){toast('Não consegui baixar o PDF agora.')}};
+    const paintLib=()=>{const [x,r]=L[k];
+      box.innerHTML=`<div class="af-sec"><h2>Risco da aula</h2>${chips()}</div>
+        <div class="af-card pt-pr"><div class="pt-lib"><img src="${esc(r.arquivos.simulacao||r.arquivos.previa)}" alt="${esc(r.titulo)}"><p class="muted" style="text-align:center;margin:6px 0 0;font-size:13px">Imagem ilustrativa do risco pronto.</p></div>
+        <div><p class="muted" style="margin:0;font-weight:700;color:var(--rose)">Comece por aqui</p><h3 style="margin:2px 0 4px">${esc(r.titulo)}</h3><p class="muted" style="margin:0">${esc(x.c.k)} · ${esc(r.nivel)} · ${esc(r.tempo)}</p>
+          <p style="margin:10px 0 0">Borde com o ${esc(p.nome.toLowerCase())}:</p><ul class="pt-parts">${x.el.map(e=>`<li>${esc(e.nome.replace(/^Pétala: .*/,'a pétala deste ponto'))} <span class="muted">(${esc(e.cor)}, ${esc(e.fios)})</span></li>`).join('')}</ul>
+          ${vslot(VID_RISCO[p.id+':'+r.id],r.titulo)}
+          <div class="acts" style="margin-top:12px">${r.arquivos.pdf?'<button type="button" id="ptPdf">Baixar o risco (PDF A4)</button>':''}<button type="button" class="ghost" id="ptFicha">Ver a ficha completa</button></div>
+          <p class="muted" style="margin:6px 0 0;font-size:13px">Imprima em escala 100% para o risco sair no tamanho do bastidor.</p></div></div>`;
+      box.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{k=+b.dataset.k;paint()});
+      const pb=$('#ptPdf');if(pb)pb.onclick=()=>baixar(r.arquivos.pdf,r.id.replace(/^af-/,'')+'.pdf');
+      $('#ptFicha').onclick=()=>JP_LIB.open(r.id)};
+    const paint=()=>{if(L[k][0].lib)return paintLib();const [r,d]=L[k],pcs=d.pecas.filter(pc=>usa(pc,p.id)),nomes=[...new Set(pcs.map(pc=>parte(pc.nome)))];
       const v=VID_RISCO[p.id+':'+r.cod];
       box.innerHTML=`<div class="af-sec"><h2>Risco da aula</h2>${L.length>1?`<span class="af-chips">${L.map(([x,y],i)=>`<button type="button" class="af-chip" data-k="${i}" aria-pressed="${i===k}">${esc(y.titulo)}</button>`).join('')}</span>`:''}</div>
         <div class="af-card pt-pr"><div>${desenhoRisco(d,p.id)}<p class="muted" style="text-align:center;margin:6px 0 0;font-size:13px">Em cor: as partes que usam o ${esc(p.nome.toLowerCase())}. Em cinza: o resto do risco.</p></div>

@@ -8,4 +8,4 @@ const [email, flag] = process.argv.slice(2);
 const cfg = loadConfig(), db = openDb(cfg.dbFile);
 const u = garantirUsuario(db, email);
 if (flag === '--revogar') { revogarAcesso(db, u.id, cfg.produto.id, 'manual'); console.log('Acesso revogado:', u.email); }
-else { liberarAcesso(db, u.id, cfg.produto.id, 'manual'); const link = await criarAuth(cfg, db, criarEmail(cfg, db)).enviarLink(u, 'compra'); console.log('Acesso liberado e link enviado:', u.email, cfg.prod ? '' : link); }
+else { liberarAcesso(db, u.id, cfg.produto.id, 'manual', cfg.acessoDias); const link = await criarAuth(cfg, db, criarEmail(cfg, db)).enviarLink(u, 'compra'); console.log('Acesso liberado e link enviado:', u.email, cfg.prod ? '' : link); }

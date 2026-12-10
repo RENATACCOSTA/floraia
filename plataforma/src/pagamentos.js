@@ -77,7 +77,7 @@ export function criarPagamentos(cfg, db, auth, stripe = null) {
     const u = garantirUsuario(db, email);
     registrarSessao(o, 'paga');
     db.prepare('UPDATE compras SET usuario_id = ? WHERE id = ?').run(u.id, o.id);
-    liberarAcesso(db, u.id, produto, 'compra ' + o.id);
+    liberarAcesso(db, u.id, produto, 'compra ' + o.id, cfg.acessoDias);
     aEnviar.push(u);
     return 'acesso liberado para ' + u.email;
   }

@@ -4,7 +4,9 @@ import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { loadConfig } from './config.js';
-import { openDb, now } from './db.js';
+import { openDb, now, novoId, normalizarEmail } from './db.js';
+import crypto from 'node:crypto';
+import { carregarSemente } from './semente.js';
 import { criarEmail } from './email.js';
 import { criarAuth } from './auth.js';
 import { criarPagamentos } from './pagamentos.js';
@@ -13,6 +15,10 @@ const TIPOS = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; ch
   '.json': 'application/json; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.svg': 'image/svg+xml', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png',
   '.webp': 'image/webp', '.pdf': 'application/pdf', '.mp4': 'video/mp4', '.wasm': 'application/wasm', '.vtt': 'text/vtt; charset=utf-8', '.ico': 'image/x-icon' };
 const NOMES_DADOS = /^[a-z0-9-]{1,40}$/;
+const NOMES_CONTEUDO = new Set(['biblioteca', 'textos']);               // db.doc('conteudo/<nome>') do app
+const TIPOS_ASSET = { 'image/png': '.png', 'image/jpeg': '.jpg', 'image/webp': '.webp', 'application/pdf': '.pdf' };
+const MAX_ASSET = 20 * 1024 * 1024;
+const ID_ASSET = /^[a-f0-9]{32}$/;
 const MAX_JSON = 512 * 1024;
 
 export async function criarServidor(opts = {}) {
@@ -23,6 +29,7 @@ export async function criarServidor(opts = {}) {
   const auth = criarAuth(cfg, db, enviarEmail);
   const pag = criarPagamentos(cfg, db, auth, stripe);
   const shimTag = '<script src="/plataforma/claude-shim.js"></script>';
+  carregarSemente(cfg, db);   // conteúdo e imagens exportados do Claude (pasta seed/), só se o banco ainda não tiver
 
   const envia = (res, status, corpo, headers = {}) => {
     const json = typeof corpo !== 'string';
@@ -95,7 +102,16 @@ export async function criarServidor(opts = {}) {
       return redireciona(res, '/app/', { 'Set-Cookie': auth.cookieSessao(r.sid) });
     }
     if (p === '/api/auth/sair' && m === 'POST') { auth.sair(req); return envia(res, 200, { ok: true }, { 'Set-Cookie': auth.cookieSessao('', true) }); }
-    if (p === '/api/eu') return sessao ? envia(res, 200, { id: sessao.id, email: sessao.email, admin: sessao.admin, acesso: sessao.acesso }) : envia(res, 401, { erro: 'não conectada' });
+    if (p === '/api/eu') return sessao ? envia(res, 200, { id: sessao.id, email: sessao.email, admin: sessao.admin, acesso: sessao.acesso, plano: sessao.acesso ? 'essencial' : 'gratis', expira: sessao.expira }) : envia(res, 401, { erro: 'não conectada' });
+    if (p === '/api/lista' && m === 'POST') {   // lista de espera do app (kit, presente, gerador por foto): só com aceite
+      const b = await lerJson(req), email = normalizarEmail(b.email), interesse = String(b.interesse || '');
+      if (!email) return envia(res, 400, { erro: 'Confira o e-mail digitado.' });
+      if (!/^[a-z-]{2,30}$/.test(interesse)) return envia(res, 400, { erro: 'interesse inválido' });
+      if (b.aceite !== true) return envia(res, 400, { erro: 'Marque a caixa para autorizar o aviso.' });
+      db.prepare('INSERT INTO lista_espera (email, interesse, aceite, criado_em) VALUES (?, ?, 1, ?) ON CONFLICT(email, interesse) DO NOTHING').run(email, interesse, now());
+      return envia(res, 200, { ok: true });
+    }
+    if (p === '/api/ativar' && m === 'POST') return envia(res, 409, { erro: 'A ativação por código abre junto com o lote 1 do kit. Guarde o cartão da caixa.' });
 
     if (p === '/api/checkout' && m === 'POST') {
       const b = await lerJson(req);
@@ -120,6 +136,47 @@ export async function criarServidor(opts = {}) {
     if (p.startsWith('/app/') || p === '/api/dados') {
       if (!sessao) return p.startsWith('/api/') ? envia(res, 401, { erro: 'não conectada' }) : redireciona(res, '/entrar?volta=' + encodeURIComponent(p));
       if (!sessao.acesso) return p.startsWith('/api/') ? envia(res, 403, { erro: 'sem acesso' }) : redireciona(res, '/comprar');
+    }
+    if (p === '/api/conteudo' || p === '/api/assets' || p.startsWith('/_blob/')) {
+      if (!sessao) return envia(res, 401, { erro: 'não conectada' });
+      if (!sessao.acesso) return envia(res, 403, { erro: 'sem acesso' });
+    }
+    if (p === '/api/conteudo') {   // conteudo/<nome>: todas leem; só a dona (ADMIN_EMAILS) grava
+      const nome = String(url.searchParams.get('nome') || '');
+      if (!NOMES_CONTEUDO.has(nome)) return envia(res, 403, { erro: 'conteúdo não permitido' });
+      if (m === 'GET') { const r = db.prepare('SELECT json FROM conteudo WHERE nome = ?').get(nome); return r ? envia(res, 200, JSON.parse(r.json)) : envia(res, 404, { erro: 'vazio' }); }
+      if (m === 'PUT') {
+        if (!sessao.admin) return envia(res, 403, { erro: 'só a administração pode editar o conteúdo' });
+        const b = await lerJson(req);
+        if (!b || typeof b !== 'object' || Array.isArray(b)) return envia(res, 400, { erro: 'documento inválido' });
+        db.prepare('INSERT INTO conteudo (nome, json, atualizado_em, autor) VALUES (?, ?, ?, ?) ON CONFLICT(nome) DO UPDATE SET json = excluded.json, atualizado_em = excluded.atualizado_em, autor = excluded.autor').run(nome, JSON.stringify(b), now(), sessao.email);
+        return envia(res, 200, { ok: true });
+      }
+      return envia(res, 405, { erro: 'método não permitido' });
+    }
+    if (p === '/api/assets') {   // imagens e PDFs do modo de edição (só a dona envia)
+      if (!sessao.admin) return envia(res, 403, { erro: 'só a administração pode enviar arquivos' });
+      if (m === 'POST') {
+        const tipo = String(req.headers['content-type'] || '').split(';')[0].trim().toLowerCase();
+        if (!TIPOS_ASSET[tipo]) return envia(res, 415, { erro: 'tipo de arquivo não aceito (PNG, JPG, WebP ou PDF)' });
+        const corpo = await lerCorpo(req, MAX_ASSET);
+        if (!corpo.length) return envia(res, 400, { erro: 'arquivo vazio' });
+        const assinaturas = { 'image/png': [0x89, 0x50], 'image/jpeg': [0xff, 0xd8], 'image/webp': [0x52, 0x49], 'application/pdf': [0x25, 0x50] };
+        if (!assinaturas[tipo].every((v, i) => corpo[i] === v)) return envia(res, 415, { erro: 'o conteúdo do arquivo não confere com o tipo' });
+        const id = novoId().replace(/-/g, ''), sha = crypto.createHash('sha256').update(corpo).digest('hex');
+        fs.mkdirSync(cfg.assetsDir, { recursive: true }); fs.writeFileSync(path.join(cfg.assetsDir, id), corpo);
+        db.prepare('INSERT INTO assets (id, tipo, tamanho, sha256, criado_em, autor) VALUES (?, ?, ?, ?, ?, ?)').run(id, tipo, corpo.length, sha, now(), sessao.email);
+        return envia(res, 200, { id, url: '/_blob/' + id, sizeBytes: corpo.length, contentType: tipo });
+      }
+      if (m === 'GET') return envia(res, 200, { assets: db.prepare('SELECT id, tipo AS contentType, tamanho AS sizeBytes, criado_em FROM assets ORDER BY criado_em DESC').all().map(a => ({ ...a, url: '/_blob/' + a.id })) });
+      return envia(res, 405, { erro: 'método não permitido' });
+    }
+    if (p.startsWith('/_blob/')) {
+      const id = p.slice(7); if (!ID_ASSET.test(id)) return envia(res, 404, { erro: 'não encontrado' });
+      const a = db.prepare('SELECT tipo, tamanho FROM assets WHERE id = ?').get(id); const arq = path.join(cfg.assetsDir, id);
+      if (!a || !fs.existsSync(arq)) return envia(res, 404, { erro: 'não encontrado' });
+      res.writeHead(200, { 'Content-Type': a.tipo, 'Content-Length': a.tamanho, 'Cache-Control': 'private, max-age=86400', 'Content-Disposition': 'inline' });
+      if (m === 'HEAD') return res.end(); return fs.createReadStream(arq).pipe(res);
     }
     if (p === '/api/dados') {   // substitui o banco do Claude: um documento JSON por nome, só da própria aluna
       const cam = String(url.searchParams.get('caminho') || ''), pref = `data/users/${sessao.id}/`;

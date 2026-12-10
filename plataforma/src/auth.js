@@ -1,5 +1,5 @@
 // Login sem senha: link de uso único por e-mail. Sessão em cookie HttpOnly; no banco só fica o hash.
-import { hash, segredo, now, normalizarEmail, usuarioPorEmail, temAcesso } from './db.js';
+import { hash, segredo, now, normalizarEmail, usuarioPorEmail, acessoDe, garantirUsuario } from './db.js';
 import { htmlLinkAcesso } from './email.js';
 
 const TOKEN_MIN = 30;
@@ -30,7 +30,7 @@ export function criarAuth(cfg, db, enviarEmail) {
     const email = normalizarEmail(emailBruto);
     if (!email) return { status: 400, corpo: { erro: 'Confira o e-mail digitado.' } };
     if (!limitar('e:' + email, 5) || !limitar('i:' + ip, 20)) return { status: 429, corpo: { erro: 'Muitos pedidos seguidos. Tente de novo em alguns minutos.' } };
-    const u = usuarioPorEmail(db, email);
+    const u = usuarioPorEmail(db, email) || (cfg.admins.includes(email) ? garantirUsuario(db, email) : null);   // a dona entra sem compra
     let link = null;
     if (u) link = await enviarLink(u, 'login');
     const corpo = { ok: true, mensagem: 'Se este e-mail tiver uma compra, enviamos um link de acesso para ele.' };
@@ -61,7 +61,8 @@ export function criarAuth(cfg, db, enviarEmail) {
     if (!sid) return null;
     const s = db.prepare('SELECT s.hash, s.expira_em, u.id, u.email FROM sessoes s JOIN usuarios u ON u.id = s.usuario_id WHERE s.hash = ?').get(hash(sid));
     if (!s || s.expira_em < now()) return null;
-    return { id: s.id, email: s.email, hash: s.hash, admin: cfg.admins.includes(s.email), acesso: temAcesso(db, s.id, cfg.produto.id) };
+    const admin = cfg.admins.includes(s.email), a = acessoDe(db, s.id, cfg.produto.id);
+    return { id: s.id, email: s.email, hash: s.hash, admin, acesso: admin || a.ativo, expira: a.ativo ? a.expira : null };
   }
 
   function sair(req) { const s = lerSessao(req); if (s) db.prepare('DELETE FROM sessoes WHERE hash = ?').run(s.hash); }

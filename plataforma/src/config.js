@@ -12,6 +12,8 @@ export function loadConfig(env = process.env) {
     baseUrl: (env.BASE_URL || 'http://localhost:3000').replace(/\/$/, ''),
     dbFile: env.DB_FILE || path.join(here, '..', 'dados', 'atelie.sqlite'),
     appDir: env.APP_DIR || path.join(here, '..', '..', 'app'),
+    assetsDir: env.ASSETS_DIR || path.join(path.dirname(env.DB_FILE && env.DB_FILE !== ':memory:' ? path.resolve(env.DB_FILE) : path.join(here, '..', 'dados', 'x')), 'assets'),
+    seedDir: env.SEED_DIR || path.join(here, '..', 'seed'),
     publicDir: path.join(here, '..', 'public'),
     produto: { id: env.PRODUTO_ID || 'jardim-de-pontos', nome: env.PRODUTO_NOME || 'FloraIA · Aprenda a bordar, desacelere a mente', precoTexto: env.PRODUTO_PRECO_TEXTO || 'R$ 97,00' },
     checkout: env.CHECKOUT_PROVIDER || (prod ? 'stripe' : 'teste'),
@@ -20,6 +22,7 @@ export function loadConfig(env = process.env) {
     admins: (env.ADMIN_EMAILS || '').split(',').map(s => s.trim().toLowerCase()).filter(Boolean),
     devLinks: !prod && env.DEV_MOSTRAR_LINKS !== '0',   // em desenvolvimento, devolve o link de login na resposta (nunca em produção)
     sessaoDias: Number(env.SESSAO_DIAS || 30),
+    acessoDias: Number(env.ACESSO_DIAS ?? 365),   // o Flora Essencial vale 12 meses; 0 = sem prazo
   };
   const erros = [];
   if (prod) {

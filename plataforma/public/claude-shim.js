@@ -1,7 +1,9 @@
 /* Ponte do FloraIA fora do Claude.
  * O app foi escrito para o ambiente de artefatos do Claude (window.claude.use). Aqui cada recurso usado
  * é atendido pelo servidor ou pelo navegador, sem mudar o código do app:
- *   db        -> /api/dados (um documento JSON por nome, só da aluna conectada)
+ *   db        -> data/users/<id>/<nome>: /api/dados (só da aluna conectada)
+ *                conteudo/<nome>: /api/conteudo (biblioteca e textos editados pela dona; todas leem, só a dona grava)
+ *   assets    -> /api/assets (envio de imagens e PDFs no modo de edição, só a dona) e /_blob/<id>
  *   user      -> /api/eu (id da conta; admin pelos e-mails em ADMIN_EMAILS)
  *   downloads -> download comum do navegador
  *   tts       -> voz do próprio navegador (Web Speech), quando existir
@@ -10,8 +12,10 @@
 (() => {
   if (window.claude && window.claude.use) return;
   let eu = null;
+  // O app tem um modo "site" (window.FLORA_PLATAFORMA): plano vindo do servidor, compra e lista de espera pela API.
+  window.FLORA_PLATAFORMA = { eu: async forcar => { if (forcar) eu = null; const e = await quemSou(); if (!e) throw new Error('não conectada'); return e; } };
   const quemSou = () => eu || (eu = fetch('/api/eu', { credentials: 'same-origin' }).then(r => r.ok ? r.json() : null).catch(() => null));
-  const api = c => '/api/dados?caminho=' + encodeURIComponent(c);
+  const api = c => c.startsWith('conteudo/') ? '/api/conteudo?nome=' + encodeURIComponent(c.slice(9)) : '/api/dados?caminho=' + encodeURIComponent(c);
   const db = {
     doc(caminho) {
       return {
@@ -54,8 +58,22 @@
     },
     stop() { speechSynthesis.cancel(); },
   } : null;
+  const assets = {
+    async upload(blob) {
+      const r = await fetch('/api/assets', { method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': blob.type || 'application/octet-stream' }, body: blob });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) throw Object.assign(new Error(j.erro || 'falha ao enviar ' + r.status), { code: r.status === 403 ? 'not_granted' : 'error' });
+      return j;
+    },
+    async list() { const r = await fetch('/api/assets', { credentials: 'same-origin' }); const j = await r.json(); return { assets: j.assets || [], usage: null }; },
+    async delete() { throw Object.assign(new Error('apagar arquivos não está disponível aqui'), { code: 'unsupported' }); },
+  };
+  let assetsOk = null;   // só a dona recebe o recurso de envio (como no Claude: só quem edita)
   const caps = { db, user, downloads, tts, sample: null };
-  window.claude = { use: async nome => (nome in caps ? caps[nome] : null) };
+  window.claude = { use: async nome => {
+    if (nome === 'assets') { if (assetsOk === null) assetsOk = !!(await quemSou())?.admin; return assetsOk ? assets : null; }
+    return nome in caps ? caps[nome] : null;
+  } };
 
   // botão "Sair" discreto no Meu Ateliê
   addEventListener('DOMContentLoaded', () => {

@@ -562,7 +562,7 @@ nav.areas a{gap:7px}
   <div class="tr-grid"><ol class="tr-lista" id="trLista"></ol><div id="trDet"></div></div>
 </div></section>
 <section id="v-aula" class="view band"><div class="wrap">
-  <div class="af-chips aula-troca" role="group" aria-label="Escolher a aula do risco"><a class="af-chip on" href="#aula" aria-current="page">Projeto do kit · Acredite no seu potencial</a><a class="af-chip" href="#trilha" onclick="if(window.JP_TRILHA){event.preventDefault();JP_TRILHA.abrir('p-jdp')}">Projeto 1 · Jardim dos Pontos</a><a class="af-chip" href="#regador">Projeto 2 · Regador do jardim</a></div>
+  <div class="af-chips aula-troca" role="group" aria-label="Escolher a aula do risco"><a class="af-chip on" href="#aula" aria-current="page">Kit 01 · Acredite no seu potencial</a><a class="af-chip" href="#regador">Kit 02 · Regador florido</a><a class="af-chip" href="#jardim">Kit 03 · Jardim de Pontos</a></div>
   <div class="hero">
     <div>
       <p class="muted">Aula 1 · Bordado livre para iniciantes</p>
@@ -598,17 +598,45 @@ nav.areas a{gap:7px}
   <div class="sdone hide" id="sDone"><b>Parabéns, você concluiu as 12 etapas!</b><p class="muted" style="margin:4px 0 12px">Cada ponto conta uma história. Que tal escolher o próximo projeto?</p><div class="acts"><a class="btn" href="#riscos">Escolher próximo risco</a><a class="btn af-btn2" href="#tutor">Mostrar meu bordado à Flora</a></div></div>
   <p style="text-align:center;margin-top:14px"><button type="button" class="ghost" id="sMode" aria-pressed="false">Ver todas as etapas de uma vez</button></p>
 </div></section>
-<section id="v-regador" class="view band hide"><div class="wrap">
-  <div class="af-chips aula-troca" role="group" aria-label="Escolher a aula do risco"><a class="af-chip" href="#aula">Projeto do kit · Acredite no seu potencial</a><a class="af-chip" href="#trilha" onclick="if(window.JP_TRILHA){event.preventDefault();JP_TRILHA.abrir('p-jdp')}">Projeto 1 · Jardim dos Pontos</a><a class="af-chip on" href="#regador" aria-current="page">Projeto 2 · Regador do jardim</a></div>
+<section id="v-jardim" class="view band hide"><div class="wrap">
+  <div class="af-chips aula-troca" role="group" aria-label="Escolher a aula do risco"><a class="af-chip" href="#aula">Kit 01 · Acredite no seu potencial</a><a class="af-chip" href="#regador">Kit 02 · Regador florido</a><a class="af-chip on" href="#jardim" aria-current="page">Kit 03 · Jardim de Pontos</a></div>
   <div class="hero">
     <div>
-      <p class="muted">Projeto 2 · Comece por aqui · aprendendo os pontos</p>
-      <h1>Regador do jardim</h1>
+      <p class="muted">Kit 03 · Comece por aqui · aprendendo os pontos</p>
+      <h1>Jardim de Pontos</h1>
+      <p>Um mostruário em forma de flor: são 11 pétalas, e cada pétala treina um ponto. No centro fica o letreiro com o nome do jardim. Siga a ordem abaixo: cada etapa diz o ponto, a cor, quantos fios usar e o erro mais comum, com o link para a aula do ponto e as vídeo-aulas do kit.</p>
+      <ul class="facts" id="jdFacts"></ul>
+      <div class="acts"><button type="button" id="jdGo">Começar a etapa 1</button><button type="button" class="ghost" id="jdPdf">Baixar o risco (PDF A4)</button><button type="button" class="ghost" id="jdVid">Vídeo-aulas do kit</button><button class="ghost" onclick="location.hash='tutor'"><img src="flora-avatar.jpg" alt="" style="width:30px;height:30px;border-radius:50%;margin-left:-8px">Conversar com a Flora</button></div>
+    </div>
+    <figure><img class="main" src="riscos/jardim-dos-pontos-s.jpg" alt="Jardim de Pontos bordado, uma pétala para cada ponto" style="object-fit:contain;background:#fff"><figcaption>Simulação digital · não é foto</figcaption></figure>
+  </div>
+
+  <h2 style="margin-top:48px">Antes de começar</h2>
+  <details class="af-acc"><summary><span><b>Materiais</b><small>O que separar para este projeto</small></span></summary>
+    <div id="jdMat"></div>
+    <div class="extra">Não sabe escolher algum item? Veja <a href="#trilha" id="jdMatLink">Materiais e preparação</a>, na Trilha inicial.</div>
+  </details>
+  <details class="af-acc"><summary><span><b>No e-book Jardim de Pontos</b><small>Páginas dos pontos deste risco</small></span></summary>
+    <div class="ebmap" id="jdEb"></div></details>
+  <details class="af-acc"><summary><span><b>O risco</b><small>O desenho para transferir, com os nomes dos pontos</small></span></summary>
+    <figure style="margin:8px 0 0"><img src="riscos/jardim-dos-pontos.jpg" alt="Risco do Jardim de Pontos" style="width:100%;max-width:520px;display:block;margin:0 auto;border-radius:16px;border:1px solid var(--line);background:#fff"><figcaption class="muted" style="text-align:center;font-size:13px;margin-top:6px">Os nomes dos pontos fazem parte do desenho: borde o letreiro e deixe os nomes como guia, ou transfira só as figuras. Imprima o PDF em escala 100% e confira a régua de 5 cm.</figcaption></figure></details>
+
+  <h2 style="margin-top:40px" id="jdPasso">Passo a passo</h2>
+  <div class="prog"><div class="bar"><i id="jdBar"></i></div><span id="jdTxt"></span></div>
+  <ol class="rg-steps" id="jdSteps"></ol>
+  <div class="sdone hide" id="jdDone"><b>Parabéns, você bordou as 11 pétalas do Jardim de Pontos!</b><p class="muted" style="margin:4px 0 12px">Agora você já conhece os pontos do kit. Que tal escolher o próximo risco?</p><div class="acts"><a class="btn" href="#riscos">Escolher próximo risco</a><a class="btn af-btn2" href="#tutor">Mostrar meu bordado à Flora</a></div></div>
+</div></section>
+<section id="v-regador" class="view band hide"><div class="wrap">
+  <div class="af-chips aula-troca" role="group" aria-label="Escolher a aula do risco"><a class="af-chip" href="#aula">Kit 01 · Acredite no seu potencial</a><a class="af-chip on" href="#regador" aria-current="page">Kit 02 · Regador florido</a><a class="af-chip" href="#jardim">Kit 03 · Jardim de Pontos</a></div>
+  <div class="hero">
+    <div>
+      <p class="muted">Kit 02 · Comece por aqui · aprendendo os pontos</p>
+      <h1>Regador florido</h1>
       <p>Um mostruário em forma de regador: cada parte do desenho treina um ponto. São nove pontos, do contorno aos miúdos, na ordem em que fica mais fácil bordar. Cada etapa diz o ponto, a cor, quantos fios usar e o erro mais comum, com o link para a aula do ponto.</p>
       <ul class="facts" id="rgFacts"></ul>
       <div class="acts"><button type="button" id="rgGo">Começar a etapa 1</button><button type="button" class="ghost" id="rgPdf">Baixar o risco (PDF A4)</button><button class="ghost" onclick="location.hash='tutor'"><img src="flora-avatar.jpg" alt="" style="width:30px;height:30px;border-radius:50%;margin-left:-8px">Conversar com a Flora</button></div>
     </div>
-    <figure><img class="main" src="riscos/atelie/regador-pontos-s.jpg" alt="Regador do jardim bordado com o nome de cada ponto" style="object-fit:contain;background:#fff"><figcaption>Referência ilustrativa · não é foto</figcaption></figure>
+    <figure><img class="main" src="riscos/atelie/regador-pontos-s.jpg" alt="Regador florido bordado com o nome de cada ponto" style="object-fit:contain;background:#fff"><figcaption>Referência ilustrativa · não é foto</figcaption></figure>
   </div>
 
   <h2 style="margin-top:48px">Antes de começar</h2>
@@ -619,12 +647,12 @@ nav.areas a{gap:7px}
   <details class="af-acc"><summary><span><b>No e-book Jardim de Pontos</b><small>Páginas dos pontos deste risco</small></span></summary>
     <div class="ebmap" id="rgEb"></div></details>
   <details class="af-acc"><summary><span><b>O risco</b><small>O desenho para transferir, com e sem os nomes dos pontos</small></span></summary>
-    <figure style="margin:8px 0 0"><img src="riscos/atelie/regador-pontos-risco.png" alt="Risco do Regador do jardim" style="width:100%;max-width:520px;display:block;margin:0 auto;border-radius:16px;border:1px solid var(--line);background:#fff"><figcaption class="muted" style="text-align:center;font-size:13px;margin-top:6px">Transfira só o desenho, sem as legendas. Imprima o PDF em escala 100% e confira a régua de 5 cm.</figcaption></figure></details>
+    <figure style="margin:8px 0 0"><img src="riscos/atelie/regador-pontos-risco.png" alt="Risco do Regador florido" style="width:100%;max-width:520px;display:block;margin:0 auto;border-radius:16px;border:1px solid var(--line);background:#fff"><figcaption class="muted" style="text-align:center;font-size:13px;margin-top:6px">Transfira só o desenho, sem as legendas. Imprima o PDF em escala 100% e confira a régua de 5 cm.</figcaption></figure></details>
 
   <h2 style="margin-top:40px" id="rgPasso">Passo a passo</h2>
   <div class="prog"><div class="bar"><i id="rgBar"></i></div><span id="rgTxt"></span></div>
   <ol class="rg-steps" id="rgSteps"></ol>
-  <div class="sdone hide" id="rgDone"><b>Parabéns, você bordou os nove pontos do regador!</b><p class="muted" style="margin:4px 0 12px">Agora você conhece o básico do bordado livre. Que tal escolher o próximo risco?</p><div class="acts"><a class="btn" href="#riscos">Escolher próximo risco</a><a class="btn af-btn2" href="#tutor">Mostrar meu bordado à Flora</a></div></div>
+  <div class="sdone hide" id="rgDone"><b>Parabéns, você bordou os nove pontos do Regador florido!</b><p class="muted" style="margin:4px 0 12px">Agora você conhece o básico do bordado livre. Que tal escolher o próximo risco?</p><div class="acts"><a class="btn" href="#riscos">Escolher próximo risco</a><a class="btn af-btn2" href="#tutor">Mostrar meu bordado à Flora</a></div></div>
 </div></section>
 <style>
 .aula-troca{margin:0 0 18px}.aula-troca .af-chip{text-decoration:none}.aula-troca .af-chip.on{background:var(--rose);color:#fff;border-color:var(--rose)}
@@ -638,6 +666,95 @@ nav.areas a{gap:7px}
 .rg-step ul{margin:6px 0;padding-left:20px}.rg-step .err{background:#f6eef0;border-radius:10px;padding:8px 12px;font-size:14px;color:#6b4a52;margin:8px 0}
 .rg-step .acts{margin-top:8px}
 </style>
+<script id="aula-jardim">
+/* Aula do Projeto 1 (Jardim dos Pontos, jdp), no formato das aulas do kit e do regador (pedido da Renata, 10/12/2026).
+   Progresso neste aparelho (localStorage 'jp-aula-jardim') e, quando há conta, em data/users/{id}/aulaJardim. */
+(()=>{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const toast=m=>((window.JP_APP||{}).toast||(()=>{}))(m);
+const COR={grafite:'#4b4b52','rosa-antigo':'#c4878d','verde-musgo':'#66773c','amarelo-manteiga':'#efcf6e','azul-céu':'#86b3d6','verde-folha':'#6f9a52','lilás':'#ab90c8',terracota:'#c26f4d',vermelho:'#b8353a',marrom:'#7b5135'};
+const ET=[
+ {t:'Prepare o tecido e transfira o risco',p:'Materiais e transferência',pg:'p. 13 e 14',c:[],f:'—',trilha:'materiais',vid:true,
+  how:['Imprima o PDF em escala 100% e confira a régua de 5 cm.','Na janela ou na mesa de luz, copie as pétalas, o círculo do centro e o letreiro.','Assista às vídeo-aulas de preparação do kit antes da primeira pétala.'],
+  err:'Tecido frouxo no bastidor: os pontos franzem. Ajuste até ficar firme e liso.'},
+ {t:'Pétala 1',p:'Ponto atrás',pg:'p. 20',c:['grafite'],f:'2 fios',pt:'atras',
+  how:['Siga a linha tracejada da pétala com pontos pequenos de 2 a 3 mm.','Suba um ponto à frente e volte para o fim do ponto anterior.'],
+  err:'Pontos de tamanhos diferentes: a linha fica irregular. Mantenha o mesmo tamanho.'},
+ {t:'Pétala 3 e letreiro central',p:'Ponto haste',pg:'p. 22',c:['verde-musgo','rosa-antigo'],f:'2 fios',pt:'haste',
+  how:['A espiral da pétala 3 é em verde-musgo; o letreiro do centro é em rosa-antigo.','Suba sempre do mesmo lado da linha, no meio do ponto anterior.','Nas curvas das letras, faça pontos bem menores.'],
+  err:'Pontos grandes nas letras cursivas: as curvas ficam quebradas.'},
+ {t:'Pétala 7',p:'Ponto cheio',pg:'p. 24',c:['lilás'],f:'2 fios',pt:'cheio',
+  how:['Preencha a florzinha com pontos paralelos, de uma borda à outra.','Encoste cada ponto no anterior, sempre na mesma direção.'],
+  err:'Pontos muito longos ficam frouxos. Em áreas maiores, use o longo e curto.'},
+ {t:'Pétala 4',p:'Nó francês',pg:'p. 26',c:['amarelo-manteiga'],f:'2 fios',pt:'no_frances',
+  how:['As bolinhas do ramo são nós franceses: duas voltas na agulha.','Desça bem pertinho de onde saiu, segurando o fio esticado.'],
+  err:'Descer no mesmo furo: o nó escapa para o avesso. Desça ao lado.'},
+ {t:'Pétala 2',p:'Pontinho pétala (margarida)',pg:'p. 25',c:['rosa-antigo'],f:'2 fios',pt:'margarida',
+  how:['Cada pétala da flor é uma laçada presa na ponta por um pontinho.','Comece perto do miolo e desça no mesmo furo de onde saiu.'],
+  err:'Prender a laçada longe da ponta: a pétala fica torta.'},
+ {t:'Pétala 5',p:'Ponto paralelo (alinhavo)',pg:'—',c:['azul-céu'],f:'2 fios',pt:'paralelo',
+  how:['Faça pontos retos do mesmo tamanho, com espaços iguais entre eles, seguindo as ondas.'],
+  err:'Espaços desiguais: marque os furos de leve com a caneta antes de bordar.'},
+ {t:'Pétala 6',p:'Ponto pirulito',pg:'—',c:['verde-folha'],f:'2 fios',pt:null,vid:true,
+  how:['Ponto novo deste projeto: acompanhe a vídeo-aula do kit para este ponto.','Borde primeiro o cabinho e depois a cabeça do pirulito.'],
+  err:'Começar pela cabeça e puxar o fio do cabinho por baixo dela: deforma o desenho.'},
+ {t:'Pétala 8',p:'Ponto corrente',pg:'p. 27',c:['terracota'],f:'2 fios',pt:'corrente',
+  how:['Suba a agulha, faça uma laçada e desça no mesmo furo, prendendo a laçada no ponto seguinte.'],
+  err:'Puxar demais a laçada: a corrente fica fina. Deixe cada elo redondinho.'},
+ {t:'Pétala 9',p:'Tassel (franjinha)',pg:'—',c:['rosa-antigo'],f:'2 fios',pt:null,vid:true,
+  how:['Ponto novo deste projeto: acompanhe a vídeo-aula do kit para este ponto.','Deixe as laçadas do mesmo comprimento antes de cortar e aparar a franja.'],
+  err:'Cortar as laçadas antes de prender a base: a franja se solta.'},
+ {t:'Pétala 10',p:'Rosa tecida',pg:'—',c:['vermelho'],f:'2 fios',pt:null,vid:true,
+  how:['Ponto novo deste projeto: acompanhe a vídeo-aula do kit para este ponto.','Faça a base de raios bem esticada e teça por cima e por baixo, do centro para fora, sem puxar demais.'],
+  err:'Apertar o fio ao tecer: a rosa fica achatada. Deixe as voltas soltinhas.'},
+ {t:'Pétala 11',p:'Ponto folha (espinha de peixe)',pg:'p. 28',c:['verde-folha'],f:'2 fios',pt:'espinha',
+  how:['Comece com um pontinho na ponta da folha.','Alterne pontos inclinados de cada borda até o centro, bem juntinhos.'],
+  err:'Deixar espaço entre os pontos: a folha fica falhada.'},
+ {t:'Contorno das pétalas',p:'Ponto atrás',pg:'p. 20',c:['marrom'],f:'2 fios',pt:'atras',
+  how:['Por último, contorne as 11 pétalas e o círculo do centro.','Pontos menores nas curvas deixam o contorno redondo.'],
+  err:'Contornar antes de bordar as pétalas: o contorno atrapalha os pontos de dentro.'},
+ {t:'Acabamento',p:'Acabamento do bastidor',pg:'p. 190',c:[],f:'—',
+  how:['Apague o risco (com calor ou água, conforme a caneta).','Recorte o tecido deixando uns 3 cm além do bastidor e franza no avesso.'],
+  err:'Passar ferro direto sobre o bordado: amassa os pontos. Passe pelo avesso, sobre uma toalha.'}];
+const KEY='jp-aula-jardim';
+let OK=new Set();try{OK=new Set(JSON.parse(localStorage.getItem(KEY)||'[]'))}catch(e){}
+let REF=null;
+const salvar=()=>{try{localStorage.setItem(KEY,JSON.stringify([...OK]))}catch(e){}if(REF)REF.set({feitas:[...OK],updatedAt:new Date().toISOString()}).catch(()=>{})};
+(async()=>{try{if(!(window.claude&&claude.use))return;const [db,user]=await Promise.all([claude.use('db'),claude.use('user')]);if(!db||!user)return;const id=await user.id();if(!id)return;
+  const ref=db.doc('data/users/'+id+'/aulaJardim');const sn=await ref.get();if(sn&&sn.exists){const d=sn.data()||{};(d.feitas||[]).forEach(x=>{if(Number.isInteger(x)&&x>=0&&x<ET.length)OK.add(x)})}
+  REF=ref;salvar();render()}catch(e){}})();
+const atual=()=>{for(let i=0;i<ET.length;i++)if(!OK.has(i))return i;return -1};
+function render(){
+  const box=$('#jdSteps');if(!box)return;const n=OK.size,a=atual();
+  $('#jdBar').style.width=Math.round(n/ET.length*100)+'%';$('#jdTxt').textContent=`${n} de ${ET.length} etapas concluídas · ${REF?'salvo na sua conta':'salvo neste aparelho'}`;
+  $('#jdGo').textContent=a<0?'Rever as etapas':a===0?'Começar a etapa 1':`Continuar na etapa ${a+1}`;
+  box.innerHTML=ET.map((e,i)=>`<li class="rg-step${OK.has(i)?' ok':''}${i===a?' atual':''}" id="jd-${i}"><h3>${esc(e.t)}</h3>
+    <div class="rg-meta"><span><b>${esc(e.p)}</b></span>${e.c.map(c=>`<span><i style="background:${COR[c]||'#ccc'}"></i>${esc(c)}</span>`).join('')}${e.f!=='—'?`<span>${esc(e.f)}</span>`:''}${e.pg!=='—'?`<span>e-book ${esc(e.pg)}</span>`:''}</div>
+    <ul>${e.how.map(h=>`<li>${esc(h)}</li>`).join('')}</ul><p class="err"><b>Erro comum:</b> ${esc(e.err)}</p>
+    <div class="acts">${e.pt?`<button type="button" class="ghost" data-pt="${e.pt}">Aula do ${esc(e.p.split(' (')[0].toLowerCase())}</button>`:''}${e.vid?'<button type="button" class="ghost" data-vid="1">Vídeo-aulas do kit</button>':''}${e.trilha?`<button type="button" class="ghost" data-trilha="${e.trilha}">Ver Materiais e preparação</button>`:''}
+      <button type="button" class="${OK.has(i)?'ghost':''}" data-ok="${i}">${OK.has(i)?'Desmarcar':'Concluí esta etapa'}</button></div></li>`).join('');
+  $('#jdDone').classList.toggle('hide',n<ET.length);
+}
+document.addEventListener('click',ev=>{const b=ev.target.closest('#v-jardim button');if(!b||document.body.classList.contains('ed-txt'))return;
+  if(b.dataset.ok!==undefined){const i=+b.dataset.ok;OK.has(i)?OK.delete(i):OK.add(i);salvar();render();if(OK.has(i)){const a=atual();if(a>=0)document.getElementById('jd-'+a).scrollIntoView({behavior:'smooth',block:'center'});else toast('Parabéns, você concluiu o Jardim de Pontos!')}return}
+  if(b.dataset.pt){window.JP_PONTOS&&JP_PONTOS.open(b.dataset.pt);return}
+  if(b.dataset.vid||b.id==='jdVid'){location.hash='aulas';return}
+  if(b.dataset.trilha){window.JP_TRILHA?JP_TRILHA.abrir(b.dataset.trilha):location.hash='trilha';return}
+  if(b.id==='jdGo'){const a=atual();document.getElementById('jd-'+(a<0?0:a)).scrollIntoView({behavior:'smooth',block:'center'});return}
+  if(b.id==='jdPdf')baixar();});
+$('#jdMatLink').onclick=e=>{if(window.JP_TRILHA){e.preventDefault();JP_TRILHA.abrir('materiais')}};
+async function baixar(){const url='riscos/jardim-dos-pontos-A4.pdf';if(window.PLANO&&PLANO.gate&&!await PLANO.gate('risco',url))return;
+  try{const blob=await (await fetch(url)).blob();const D=window.claude&&claude.use?await claude.use('downloads').catch(()=>null):null;
+    if(D)await D.save({filename:'jardim-dos-pontos.pdf',data:blob});else{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='jardim-dos-pontos.pdf';a.click()}
+    toast('PDF pronto: imprima em escala 100%.')}catch(e){toast('Não consegui baixar o PDF agora.')}}
+$('#jdFacts').innerHTML=['Bastidor de 15 cm','Agulha nº 6','10 cores','11 pontos',ET.length+' etapas','Nível intermediário','8 a 12 h (estimativa)'].map(x=>`<li>${x}</li>`).join('');
+$('#jdMat').innerHTML=`<ul style="margin:6px 0 10px;padding-left:20px"><li>Bastidor de 15 cm e tecido de algodão cru (cerca de 30 × 30 cm)</li><li>Agulha nº 6, tesoura de arremate e passador de linha</li><li>Meadas em 10 cores: ${Object.entries(COR).map(([n,h])=>`<span style="display:inline-flex;gap:4px;align-items:center;margin-right:8px"><i style="width:12px;height:12px;border-radius:50%;background:${h};border:1px solid #0002;display:inline-block"></i>${esc(n)}</span>`).join('')}</li><li>Caneta ou lápis para marcar, fita adesiva e uma janela com sol ou mesa de luz</li></ul>`;
+$('#jdEb').innerHTML=[['Preparo',[['Tecidos','p. 13'],['Transferindo o desenho','p. 14'],['Começar e terminar','p. 15']]],['Pontos deste risco',[['Ponto atrás','p. 20'],['Ponto haste','p. 22'],['Ponto cheio','p. 24'],['Pontinho pétala','p. 25'],['Nó francês','p. 26'],['Ponto corrente','p. 27'],['Espinha de peixe','p. 28']]],['Depois do bordado',[['Acabamento do bastidor','p. 190'],['Cuidados com a peça','p. 191']]]]
+  .map(([g,it])=>`<div><b>${g}</b>${it.map(([n,p])=>`<span>${n}<em>${p}</em></span>`).join('')}</div>`).join('');
+render();
+})();
+</script>
 <script id="aula-regador">
 /* Aula do risco do Projeto 2 (Regador do jardim, af-regador), pedido da Renata em 10/12/2026.
    Progresso neste aparelho (localStorage 'jp-aula-regador') e, quando há conta, em data/users/{id}/aulaRegador. */
@@ -699,7 +816,7 @@ function render(){
       <button type="button" class="${OK.has(i)?'ghost':''}" data-ok="${i}">${OK.has(i)?'Desmarcar':'Concluí esta etapa'}</button></div></li>`).join('');
   $('#rgDone').classList.toggle('hide',n<ET.length);
 }
-document.addEventListener('click',ev=>{const b=ev.target.closest('#v-regador button');if(!b)return;
+document.addEventListener('click',ev=>{const b=ev.target.closest('#v-regador button');if(!b||document.body.classList.contains('ed-txt'))return;
   if(b.dataset.ok!==undefined){const i=+b.dataset.ok;OK.has(i)?OK.delete(i):OK.add(i);salvar();render();if(OK.has(i)){const a=atual();if(a>=0)document.getElementById('rg-'+a).scrollIntoView({behavior:'smooth',block:'center'});else toast('Parabéns, você concluiu o regador!')}return}
   if(b.dataset.pt){window.JP_PONTOS&&JP_PONTOS.open(b.dataset.pt);return}
   if(b.dataset.trilha){window.JP_TRILHA?JP_TRILHA.abrir(b.dataset.trilha):location.hash='trilha';return}
@@ -839,10 +956,10 @@ render();
         <label class="btn" style="cursor:pointer">Enviar imagem ou SVG<input type="file" id="lbFile" accept="image/png,image/jpeg,image/webp,image/svg+xml" hidden></label>
         <a class="btn af-btn2" href="#risco" style="margin-left:6px">Criar risco a partir de foto</a></div>
       <div class="lb-card" id="lbGenCard"><b>Risco criado no app</b><p class="muted" style="margin:4px 0 0" id="lbGenTxt">Quando você gerar e aprovar um risco em Criar meu risco, toque em “Colorir no Laboratório” por lá.</p></div>
-      <div class="lb-card"><b>Mostruário Jardim dos Pontos</b><p class="muted" style="margin:4px 0 10px">Pinte as pétalas do mostruário.</p><button type="button" class="ghost" id="lbJdp">Abrir o mostruário</button></div>
+      <div class="lb-card"><b>Kit 03 · Jardim de Pontos</b><p class="muted" style="margin:4px 0 10px">Pinte as pétalas do mostruário.</p><button type="button" class="ghost" id="lbJdp">Abrir o mostruário</button></div>
     </div>
   </div></div>
-  <details class="af-acc" style="margin-top:28px"><summary><span><b>Laboratório clássico</b><small>Risco do kit “Acredite no seu potencial” e recolorir a foto do seu bordado</small></span></summary>
+  <details class="af-acc" style="margin-top:28px"><summary><span><b>Laboratório clássico</b><small>Risco do Kit 01 · “Acredite no seu potencial” e recolorir a foto do seu bordado</small></span></summary>
   <p class="muted">Troque as cores do risco e veja o resultado sobre o algodão cru. As bolinhas são as 7 meadas do kit; o seletor permite testar cores extras. Cores que quase somem no tecido ganham um aviso.</p>
   <div class="presets" id="presets"></div>
   <div class="pal">
@@ -1080,10 +1197,10 @@ input[type=range]{accent-color:var(--rose);padding:0;border:0;background:none;mi
     </div>
   </div>
   <div class="jpbox">
-    <figure class="jprisco"><img src="riscos/jardim-dos-pontos.jpg" alt="Risco Jardim dos Pontos: uma flor com 11 pétalas, uma para cada ponto, e o nome no centro" width="524" height="518"></figure>
+    <figure class="jprisco"><img src="riscos/jardim-dos-pontos.jpg" alt="Risco do Kit 03 · Jardim de Pontos: uma flor com 11 pétalas, uma para cada ponto, e o nome no centro" width="524" height="518"></figure>
     <div>
       <p class="muted" style="margin:0">Novo risco · mostruário de pontos</p>
-      <h3 style="font-size:28px;margin-top:4px">Jardim dos Pontos</h3>
+      <h3 style="font-size:28px;margin-top:4px">Kit 03 · Jardim de Pontos</h3>
       <p>Uma flor com 11 pétalas, uma para cada ponto. Comece pelas três aulas de preparação, gravadas de verdade, e borde uma pétala por aula.</p>
       <div class="acts"><button id="jpPdf">Baixar o risco (PDF, A4)</button></div>
       <p class="muted" id="jpMsg" style="font-size:14px">Imprima em A4, escala 100%, para o risco sair no tamanho certo.</p>
@@ -1218,7 +1335,7 @@ input[type=range]{accent-color:var(--rose);padding:0;border:0;background:none;mi
 
 <section id="v-riscos" class="view band hide"><div class="wrap">
   <h2>Biblioteca de riscos</h2>
-  <p>Os riscos do <b>Ateliê Flora</b> (kit e motor de traço novo, com PDF em tamanho real), as <b>Composições</b> (riscos com mais elementos e movimento) e o mostruário <b>Jardim dos Pontos</b>, do fácil ao intermediário, com nível, cores sugeridas e uma prévia de como pode ficar pronto.</p>
+  <p>Os riscos do <b>Ateliê Flora</b> (kit e motor de traço novo, com PDF em tamanho real), as <b>Composições</b> (riscos com mais elementos e movimento) e o mostruário <b>Kit 03 · Jardim de Pontos</b>, do fácil ao intermediário, com nível, cores sugeridas e uma prévia de como pode ficar pronto.</p>
   <p class="rnote">As prévias são <b>simulações digitais, não fotos de peças bordadas</b>. Cores e pontos seguem a ficha de cada risco; elementos sem cor na ficha aparecem em verde-folha.</p>
   <div id="colBox" class="hide" style="margin:14px 0 18px"></div>
   <div class="rfil" id="rCat"></div>
@@ -1252,7 +1369,7 @@ Mapa do e-book:
 - Materiais: seu kit de bordado p. 9; bastidor p. 10; agulhas p. 11; fios e como separar p. 12; tecidos p. 13.
 - Preparo: transferindo o desenho p. 14; começar e terminar p. 15; erros comuns e como corrigir p. 16; escolhendo as cores p. 17; qual ponto usar em cada parte p. 18.
 - Os 15 pontos: ponto atrás p. 20; ponto reto p. 21; ponto haste p. 22; pesponto enlaçado p. 23; ponto cheio p. 24; pontinho pétala (margarida) p. 25; nó francês p. 26; ponto corrente p. 27; ponto espinha de peixe p. 28; ponto caseado p. 29; ponto preso p. 30; ponto cheio degradê (longo e curto) p. 31; ponto de mosca p. 32; ponto zigue-zague (chevron) p. 33; rosa tecida (roda) p. 34. Treino de pontos p. 35; projeto guiado da margarida p. 36.
-- Riscos: índice nas pp. 37 e 38 (72 riscos: flores e folhagens 01 a 37, Natal 38 a 53, bichinhos, frutas e mais 54 a 72). Parecidos com o risco do kit: 01 Margarida solitária (p. 40), 03 Lavanda (p. 44), 04 Tulipas (p. 46), 13 Barra de flores com nome (p. 64), 25 Rosa (p. 88). No app, a biblioteca mostra as Composições (10 riscos fáceis com mais elementos e movimento, com PDF em tamanho real), os riscos do Ateliê Flora com PDF em tamanho real (Tulipa delicada, Girassol com abelha, Mar e surf, Prado com abelha, Jardim dos Pontos · pétalas e Regador do jardim) e o mostruário Jardim dos Pontos. Ao sugerir um risco para baixar agora, prefira um do Ateliê Flora; os riscos do livro estão no e-book.
+- Riscos: índice nas pp. 37 e 38 (72 riscos: flores e folhagens 01 a 37, Natal 38 a 53, bichinhos, frutas e mais 54 a 72). Parecidos com o risco do kit: 01 Margarida solitária (p. 40), 03 Lavanda (p. 44), 04 Tulipas (p. 46), 13 Barra de flores com nome (p. 64), 25 Rosa (p. 88). No app, a biblioteca mostra as Composições (10 riscos fáceis com mais elementos e movimento, com PDF em tamanho real), os riscos do Ateliê Flora com PDF em tamanho real (Tulipa delicada, Girassol com abelha, Mar e surf, Prado com abelha, Jardim dos Pontos · pétalas e Kit 02 · Regador florido) e o mostruário Kit 03 · Jardim de Pontos. Os kits são: Kit 01 · Acredite no seu potencial, Kit 02 · Regador florido e Kit 03 · Jardim de Pontos. Ao sugerir um risco para baixar agora, prefira um do Ateliê Flora; os riscos do livro estão no e-book.
 - Depois do bordado: acabamento do bastidor p. 190; cuidados com a peça p. 191; glossário p. 192; "Meu jardim de pontos" p. 193; ficha do projeto pp. 194 e 195.
 Regras do e-book para lembrar: meada de 6 fios, pedaços de cerca de 50 cm; contornos 1 a 2 fios, caules 2, pétalas e folhas 2 a 3, nós franceses 3, preenchimentos 3 a 4 (p. 12). Pontos de 3 a 4 mm (p. 16). Nada de nós no avesso (p. 15). Letra cursiva em ponto haste com 2 fios e pontos curtos nas curvas (p. 18). Para desfazer, corte pela frente e puxe pelo avesso (p. 16). Ordem de trabalho: do fundo para a frente (p. 36).
 
@@ -1374,7 +1491,7 @@ const SYSTEM=$('#prompt').textContent;
 let sample=null,tts=null,downloads=null,imgOK=false;
 
 /* ---------- routing ---------- */
-const VIEWS=['planos','legal','inicio','ateli','meadas','trilha','aula','regador','pontos','aulas','riscos','tutor','cores','risco','video','prompt'];
+const VIEWS=['planos','legal','inicio','ateli','meadas','trilha','aula','jardim','regador','pontos','aulas','riscos','tutor','cores','risco','video','prompt'];
 function route(){const h=location.hash.slice(1);let visto=true;try{visto=!!localStorage.getItem('flora-visitou');localStorage.setItem('flora-visitou','1')}catch(e){}
   if(h==='risco'&&window.PLANO&&!PLANO.criarRisco()){location.replace('#planos');setTimeout(()=>PLANO.lista('gerador-foto'),120);return}
   if(h==='prompt'&&window.PLANO&&!PLANO.dona()){location.replace('#inicio');return}
@@ -1478,32 +1595,32 @@ const AULAS=[
  {id:'aula10',n:'10',t:'Tulipa',d:"Ponto cheio em camadas: pétalas de trás primeiro, a da frente por último. E-book, p. 24.",src:'videos/aula10.mp4',poster:'videos/aula10.jpg',dur:'1 min 28 s',mats:["Meada mostarda, 2 fios (kit)", "Agulha nº 6"],step:9},
  {id:'aula11',n:'11',t:'Frase',d:"“Acredite no seu potencial” em ponto haste com pontos curtos, de 2 a 3 mm. E-book, p. 18 e 22.",src:'videos/aula11.mp4',poster:'videos/aula11.jpg',dur:'1 min 35 s',mats:["Meada verde-escuro, 2 fios (kit)", "Agulha nº 6"],step:10},
  {id:'aula12',n:'12',t:'Arremate e acabamento',d:"Arrematar no avesso sem nós, apagar o risco, franzir a sobra e fechar o verso com feltro. E-book, p. 15, 190 e 191.",src:'videos/aula12.mp4',poster:'videos/aula12.jpg',dur:'1 min 41 s',mats:["Tesoura de arremate e sobra de linha (kit)", "Feltro ou papelão para o verso (opcional)"],step:11},
- {id:'jp1',grp:'jp',n:'P1',t:'Transferir o risco para o tecido',d:'Gravação real: bastidor sobre o risco, tecido por cima, mesa de luz e caneta para tecido, com o detalhe ampliado nas mãos.',src:'videos/jp1.mp4',poster:'videos/jp1.jpg',dur:'1 min 09 s',mats:['Risco Jardim dos Pontos impresso (A4)','Tecido de algodão cru e bastidor','Mesa de luz (ou uma janela bem clara) e caneta para tecido'],step:null},
+ {id:'jp1',grp:'jp',n:'P1',t:'Transferir o risco para o tecido',d:'Gravação real: bastidor sobre o risco, tecido por cima, mesa de luz e caneta para tecido, com o detalhe ampliado nas mãos.',src:'videos/jp1.mp4',poster:'videos/jp1.jpg',dur:'1 min 09 s',mats:['Risco do Kit 03 · Jardim de Pontos impresso (A4)','Tecido de algodão cru e bastidor','Mesa de luz (ou uma janela bem clara) e caneta para tecido'],step:null},
  {id:'jp2',grp:'jp',n:'P2',t:'Montar o tecido no bastidor',d:'Aro interno por baixo, aro externo por cima, esticar pelas bordas e apertar o parafuso (em câmera lenta).',src:'videos/jp2.mp4',poster:'videos/jp2.jpg',dur:'1 min 04 s',mats:['Tecido com o risco','Bastidor de madeira (dois aros)'],step:null},
  {id:'jp3',grp:'jp',n:'P3',t:'Separar os fios e passar a linha na agulha',d:'Puxar 40 a 50 cm, separar os 6 fios um a um, juntar 2 ou 3 e passar no buraco da agulha (em câmera lenta).',src:'videos/jp3.mp4',poster:'videos/jp3.jpg',dur:'1 min 09 s',mats:['Meada de linha de bordar','Agulha de bordar e tesoura'],step:null},
- {id:'jpp1',grp:'jp',n:'1',t:'Ponto atrás',d:'Pétala do risco Jardim dos Pontos.',src:null,step:null},
- {id:'jpp2',grp:'jp',n:'2',t:'Ponto haste',d:'Pétala do risco Jardim dos Pontos.',src:null,step:null},
- {id:'jpp3',grp:'jp',n:'3',t:'Ponto corrente',d:'Pétala do risco Jardim dos Pontos.',src:null,step:null},
- {id:'jpp4',grp:'jp',n:'4',t:'Ponto paralelo',d:'Pétala do risco Jardim dos Pontos.',src:null,step:null},
- {id:'jpp5',grp:'jp',n:'5',t:'Ponto cheio',d:'Pétala do risco Jardim dos Pontos.',src:null,step:null},
- {id:'jpp6',grp:'jp',n:'6',t:'Ponto margarida',d:'Pétala do risco Jardim dos Pontos.',src:null,step:null},
- {id:'jpp7',grp:'jp',n:'7',t:'Ponto folha',d:'Pétala do risco Jardim dos Pontos.',src:null,step:null},
- {id:'jpp8',grp:'jp',n:'8',t:'Nó francês',d:'Pétala do risco Jardim dos Pontos.',src:null,step:null},
- {id:'jpp9',grp:'jp',n:'9',t:'Ponto pirulito',d:'Pétala do risco Jardim dos Pontos.',src:null,step:null},
- {id:'jpp10',grp:'jp',n:'10',t:'Ponto rosa',d:'Pétala do risco Jardim dos Pontos.',src:null,step:null},
- {id:'jpp11',grp:'jp',n:'11',t:'Ponto tassel',d:'Pétala do risco Jardim dos Pontos.',src:null,step:null}];
+ {id:'jpp1',grp:'jp',n:'1',t:'Ponto atrás',d:'Pétala do risco Jardim de Pontos.',src:null,step:null},
+ {id:'jpp2',grp:'jp',n:'2',t:'Ponto haste',d:'Pétala do risco Jardim de Pontos.',src:null,step:null},
+ {id:'jpp3',grp:'jp',n:'3',t:'Ponto corrente',d:'Pétala do risco Jardim de Pontos.',src:null,step:null},
+ {id:'jpp4',grp:'jp',n:'4',t:'Ponto paralelo',d:'Pétala do risco Jardim de Pontos.',src:null,step:null},
+ {id:'jpp5',grp:'jp',n:'5',t:'Ponto cheio',d:'Pétala do risco Jardim de Pontos.',src:null,step:null},
+ {id:'jpp6',grp:'jp',n:'6',t:'Ponto margarida',d:'Pétala do risco Jardim de Pontos.',src:null,step:null},
+ {id:'jpp7',grp:'jp',n:'7',t:'Ponto folha',d:'Pétala do risco Jardim de Pontos.',src:null,step:null},
+ {id:'jpp8',grp:'jp',n:'8',t:'Nó francês',d:'Pétala do risco Jardim de Pontos.',src:null,step:null},
+ {id:'jpp9',grp:'jp',n:'9',t:'Ponto pirulito',d:'Pétala do risco Jardim de Pontos.',src:null,step:null},
+ {id:'jpp10',grp:'jp',n:'10',t:'Ponto rosa',d:'Pétala do risco Jardim de Pontos.',src:null,step:null},
+ {id:'jpp11',grp:'jp',n:'11',t:'Ponto tassel',d:'Pétala do risco Jardim de Pontos.',src:null,step:null}];
 let curL=AULAS[1];
 const epHTML=a=>{const lk=a.src&&window.PLANO&&!PLANO.aula(a.id);return `<li><button class="ep" data-id="${a.id}" ${a.src?'':'disabled'} aria-current="${a===curL}"><span class="n">${a.n}</span><span><b>${a.t}</b><small>${a.d}</small></span><span class="chip ${a.src&&!lk?'ok':''}${lk?' pllock':''}">${!a.src?'em produção':lk?'Plano Jardim':a.dur}</span></button></li>`};
 function renderSeries(){$('#series').innerHTML=AULAS.filter(a=>!a.grp).map(epHTML).join('');
  const jp=AULAS.filter(a=>a.grp==='jp');$('#seriesJP').innerHTML=jp.filter(a=>a.src).map(epHTML).join('');$('#seriesJPp').innerHTML=jp.filter(a=>!a.src).map(epHTML).join('')}
 function openLesson(id,play,nav=true){if(nav)setFlora('guiding');const a=AULAS.find(x=>x.id===id);if(!a||!a.src)return;if(window.PLANO&&!PLANO.aula(a.id)){if(nav)PLANO.upsell('aula');else{const f=AULAS.find(x=>x.src&&PLANO.aula(x.id));if(f)openLesson(f.id,play,false)}return}curL=a;const v=$('#lv');if(v.getAttribute('src')!==a.src){v.poster=a.poster;v.src=a.src}
- $('#lInfo').innerHTML=`<p class="muted" style="margin:0">${a.id==='kit'?'Apresentação':a.grp==='jp'?'Jardim dos Pontos · preparação '+a.n.slice(1):'Aula '+a.n} · ${a.dur}</p><h3 style="font-size:26px">${a.t}</h3><p>${a.d}</p>${a.mats?`<b>Materiais</b><ul>${a.mats.map(m=>`<li>${m}</li>`).join('')}</ul>`:''}`;
+ $('#lInfo').innerHTML=`<p class="muted" style="margin:0">${a.id==='kit'?'Apresentação':a.grp==='jp'?'Kit 03 · Jardim de Pontos · preparação '+a.n.slice(1):'Aula '+a.n} · ${a.dur}</p><h3 style="font-size:26px">${a.t}</h3><p>${a.d}</p>${a.mats?`<b>Materiais</b><ul>${a.mats.map(m=>`<li>${m}</li>`).join('')}</ul>`:''}`;
  $('#lStep').classList.toggle('hide',a.step===null);renderSeries();if(nav&&location.hash!=='#aulas')location.hash='aulas';if(play)v.play().catch(()=>{})}
 ['#series','#seriesJP'].forEach(q=>$(q).addEventListener('click',e=>{const b=e.target.closest('.ep');if(b&&!b.disabled){openLesson(b.dataset.id,true);$('#lv').scrollIntoView({behavior:'smooth',block:'center'})}}));
 $('#jpPdf').onclick=async()=>{if(!await PLANO.gate('risco','jardim-dos-pontos'))return;const m=$('#jpMsg');m.textContent='Preparando o PDF…';
  try{const r=await fetch('riscos/jardim-dos-pontos-A4.pdf');if(!r.ok)throw 0;const blob=await r.blob();
   if(!downloads){m.textContent='Para baixar, abra esta página no Claude (o botão usa o salvamento de arquivos de lá).';return}
-  await downloads.save({filename:'Jardim dos Pontos - risco A4.pdf',data:blob});m.textContent='PDF enviado para salvar. Imprima em A4, escala 100% (tamanho real).'}
+  await downloads.save({filename:'Jardim de Pontos - risco A4.pdf',data:blob});m.textContent='PDF enviado para salvar. Imprima em A4, escala 100% (tamanho real).'}
  catch(e){m.textContent='O PDF não foi salvo. Tente de novo.'}};
 $('#lNarr').onclick=()=>{NARR=!NARR;if(!NARR){try{tts&&tts.stop()}catch(e){}}if(NARR&&!tts)toast('A voz da Flora só funciona com a página aberta no Claude');narrBtn()};
 $('#lAsk').onclick=()=>{location.hash='tutor';$('#q').value=`Assisti à vídeo-aula "${curL.t}" e fiquei com uma dúvida: `;$('#q').focus()};
@@ -3571,8 +3688,8 @@ window.JP_REND = { renderizarRisco };
   const nv=r=>`<span class="nv nv${r.nivel_n}">${esc(r.nivel)}</span>`;
   /* Comece por aqui na biblioteca: os mesmos mostruários dos projetos 5 e 6 da Trilha e de Pontos passo a passo (pedido da Renata, 10/12) */
   /* Projeto 1 = mostruário Jardim dos Pontos, com as vídeo-aulas gravadas (pedido da Renata, 10/12) */
-  let COMECE_LIB=[{id:'jdp',etapa:'p-jdp',t:'Projeto 1 · Jardim dos Pontos',sub:'11 pétalas, um ponto em cada, com vídeo-aulas'},
-                    {id:'af-regador',etapa:'p-regador',t:'Projeto 2 · Regador do jardim',sub:'O regador mostra qual ponto vai em cada parte'},
+  let COMECE_LIB=[{id:'af-regador',etapa:'p-regador',t:'Kit 02 · Regador florido',sub:'O regador mostra qual ponto vai em cada parte'},
+                    {id:'jdp',etapa:'p-jdp',t:'Kit 03 · Jardim de Pontos',sub:'11 pétalas, um ponto em cada, com vídeo-aulas'},
                     {id:'af-jardim-petalas',etapa:'p-jardim',t:'Projeto 3 · Jardim dos Pontos · pétalas',sub:'Uma pétala para cada ponto',fora:true}]; /* fora: saiu do Comece por aqui (pedido da Renata, 09/12), mantém o atalho para a Trilha */
   let TRI=Object.fromEntries(COMECE_LIB.filter(c=>c.etapa).map(c=>[c.id,c.etapa]));
   let COM=new Set(COMECE_LIB.filter(c=>!c.fora).map(c=>c.id));
@@ -3757,7 +3874,7 @@ window.JP_REND = { renderizarRisco };
     TRI=Object.fromEntries(COMECE_LIB.filter(c=>c.etapa).map(c=>[c.id,c.etapa]));COM=new Set(COMECE_LIB.filter(c=>!c.fora).map(c=>c.id));
     ALL=L;LIB=ALL.filter(r=>!r.oculto&&(SOUDONA||!r.so_dona))}
   function load(){ if(loaded) return loaded;
-    loaded=(async()=>{try{const d=await (await fetch('riscos/biblioteca.json?v=20261210a',{cache:'no-cache'})).json(); BASE=d.riscos; aplicar(null); CAPAS=d.colecoes||{}; draw(); colecao();
+    loaded=(async()=>{try{const d=await (await fetch('riscos/biblioteca.json?v=20261210b',{cache:'no-cache'})).json(); BASE=d.riscos; aplicar(null); CAPAS=d.colecoes||{}; draw(); colecao();
       (async()=>{try{if(window.claude&&claude.use){const [u,db]=await Promise.all([claude.use('user'),claude.use('db')]);SOUDONA=!!(u&&u.isOwner&&await u.isOwner());
         let c=null;if(db){try{const sn=await db.doc('conteudo/biblioteca').get();if(sn&&sn.exists)c=sn.data()}catch(e){}}
         if(c||SOUDONA){aplicar(c);draw()}}}catch(e){}})(); return LIB}
@@ -3782,8 +3899,8 @@ window.JP_REND = { renderizarRisco };
   const save=()=>{try{A().queueSave&&A().queueSave()}catch(e){}};
 
   /* ---------- navegação: lembra a última tela de cada área ---------- */
-  const AREA={inicio:'inicio',trilha:'aprender',aula:'aprender',regador:'aprender',pontos:'aprender',aulas:'aprender',tutor:'aprender',riscos:'explorar',risco:'criar',cores:'criar',ateli:'ateli',meadas:'ateli',video:'ateli',prompt:'ateli'};
-  const SUB={explorar:[['riscos','Biblioteca de riscos']],aprender:[['trilha','Trilha inicial'],['aula','Aula do risco'],['regador','Aula do regador'],['pontos','Pontos passo a passo'],['aulas','Vídeo-aulas'],['tutor','Flora, a tutora']],criar:[['risco','Criar meu risco'],['cores','Laboratório de cores']],
+  const AREA={inicio:'inicio',trilha:'aprender',aula:'aprender',jardim:'aprender',regador:'aprender',pontos:'aprender',aulas:'aprender',tutor:'aprender',riscos:'explorar',risco:'criar',cores:'criar',ateli:'ateli',meadas:'ateli',video:'ateli',prompt:'ateli'};
+  const SUB={explorar:[['riscos','Biblioteca de riscos']],aprender:[['trilha','Trilha inicial'],['aula','Kit 01 · Acredite'],['regador','Kit 02 · Regador'],['jardim','Kit 03 · Jardim'],['pontos','Pontos passo a passo'],['aulas','Vídeo-aulas'],['tutor','Flora, a tutora']],criar:[['risco','Criar meu risco'],['cores','Laboratório de cores']],
              ateli:[['ateli','Meu Ateliê'],['meadas','Minhas meadas'],['sep','Ferramentas'],['video','Editor de vídeo'],['prompt','Prompt da Flora']]};
   const lastIn=get('jp-area-last',{});
   function onRoute(){
@@ -3834,7 +3951,7 @@ window.JP_REND = { renderizarRisco };
     const lastR=hist.length?lib.find(x=>x.id===hist[0]):null, lv=get('jp-last-view',null);
     $('#hiContSec').classList.remove('hide'); el.classList.remove('hide');
     if(done>0&&done<total&&(!lastR||!lv||lv.v.startsWith('aula'))){
-      el.innerHTML=`<div class="cont"><img src="kit-caixa.jpg" alt=""><div style="flex:1"><b>Aula do risco “Acredite no seu potencial”</b><p>${done} de ${total} etapas feitas. A próxima está esperando por você.</p><div class="af-bar" aria-label="${done} de ${total} etapas"><i style="width:${Math.round(done/total*100)}%"></i></div></div></div><div class="acts" style="margin-top:12px"><a class="btn" href="#aula">Continuar a aula</a></div>`}
+      el.innerHTML=`<div class="cont"><img src="kit-caixa.jpg" alt=""><div style="flex:1"><b>Kit 01 · “Acredite no seu potencial”</b><p>${done} de ${total} etapas feitas. A próxima está esperando por você.</p><div class="af-bar" aria-label="${done} de ${total} etapas"><i style="width:${Math.round(done/total*100)}%"></i></div></div></div><div class="acts" style="margin-top:12px"><a class="btn" href="#aula">Continuar a aula</a></div>`}
     else if(lastR){
       el.innerHTML=`<div class="cont"><img src="${esc(lastR.arquivos.previa)}" alt=""><div style="flex:1"><b>${esc(lastR.titulo)}</b><p>Último risco que você abriu · ${esc(lastR.nivel)} · ${esc(lastR.tempo)}</p></div></div><div class="acts" style="margin-top:12px"><button type="button" class="btn" id="hiContB">Abrir o risco</button>${done<total?'<a class="btn af-btn2" href="#aula">Ir para a aula</a>':''}</div>`;
       $('#hiContB').onclick=()=>{location.hash='riscos';setTimeout(()=>L().open(lastR.id),80)}}
@@ -3869,7 +3986,7 @@ window.JP_REND = { renderizarRisco };
   async function renderAteli(){
     const a=A(), done=a.DONE?a.DONE.size:0, total=a.STEPS?a.STEPS.length:12, p=profile();
     $('#atSync').textContent=a.SYNC==='conta'?'Seu progresso está salvo na sua conta.':'Seu progresso está salvo neste aparelho.';
-    $('#atProg').innerHTML=`<b>Aula do risco “Acredite no seu potencial”</b><p class="muted" style="margin:2px 0 8px">${done} de ${total} etapas concluídas</p><div class="af-bar"><i style="width:${Math.round(done/total*100)}%"></i></div><div class="acts" style="margin-top:12px"><a class="btn" href="#aula">${done?'Continuar':'Começar'}</a><a class="btn af-btn2" href="#aulas">Vídeo-aulas</a></div>`;
+    $('#atProg').innerHTML=`<b>Kit 01 · “Acredite no seu potencial”</b><p class="muted" style="margin:2px 0 8px">${done} de ${total} etapas concluídas</p><div class="af-bar"><i style="width:${Math.round(done/total*100)}%"></i></div><div class="acts" style="margin-top:12px"><a class="btn" href="#aula">${done?'Continuar':'Começar'}</a><a class="btn af-btn2" href="#aulas">Vídeo-aulas</a></div>`;
     const lib=L()?await L().load():[], by=id=>lib.find(x=>x.id===id);
     const fav=(L()?L().favs():[]).map(by).filter(Boolean), hist=(L()?L().history():[]).map(by).filter(Boolean).slice(0,8);
     $('#atFav').innerHTML=fav.length?fav.map(tile).join(''):'<p class="af-empty" style="grid-column:1/-1">Nenhum favorito ainda. Toque no coração ♡ de um risco para guardar aqui.</p>';
@@ -4283,7 +4400,7 @@ Responda SOMENTE com JSON: {"nome":"até 3 palavras","porque":"1 ou 2 frases cur
   document.addEventListener('keydown',e=>{if(e.key==='Escape'){closePick();$('#lbCmpBox').classList.add('hide')}});
   $('#lbFile').addEventListener('change',async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;if(f.size>15e6){toast('Arquivo grande demais (máx. 15 MB).');return}
     const url=URL.createObjectURL(f);await openImage(url,f.name.replace(/\.[a-z0-9]+$/i,'').slice(0,40)||'Meu desenho');URL.revokeObjectURL(url)});
-  $('#lbJdp').onclick=()=>openImage('riscos/jardim-dos-pontos.jpg','Mostruário Jardim dos Pontos');
+  $('#lbJdp').onclick=()=>openImage('riscos/jardim-dos-pontos.jpg','Kit 03 · Jardim de Pontos');
   /* ---------- PDF do projeto ---------- */
   function pdfFromJpegs(pages){ // pages: [{bytes,w,h}] em A4 retrato, imagem ocupando a página toda
     const enc=new TextEncoder(),parts=[],offs=[];let len=0;const add=b=>{const u=typeof b==='string'?enc.encode(b):b;parts.push(u);len+=u.length};
@@ -4516,8 +4633,8 @@ const ETAPAS=[
  {id:'cheio',tipo:'ponto',t:'Ponto cheio',sub:'Aula 2 · cobrir pétalas e folhas pequenas',btn:'Praticar ponto cheio'},
  {id:'haste',tipo:'ponto',t:'Ponto haste',sub:'Aula 3 · caules, ramos e letras',btn:'Praticar ponto haste'},
  {id:'atras',tipo:'ponto',t:'Ponto atrás',sub:'Aula 4 · contornos e detalhes',btn:'Praticar ponto atrás'},
- {id:'p-jdp',tipo:'projeto',t:'Projeto guiado: Jardim dos Pontos',sub:'Projeto 1 · mostruário do kit, com vídeo-aulas de preparação',btn:'Começar o Jardim dos Pontos'},
- {id:'p-regador',tipo:'projeto',t:'Projeto guiado: Regador do jardim',sub:'Projeto 2 · mostruário de pontos em forma de regador',btn:'Começar o Regador do jardim'},
+ {id:'p-jdp',tipo:'projeto',t:'Kit 03 · Jardim de Pontos',sub:'Mostruário do kit, com vídeo-aulas de preparação',btn:'Começar o Jardim de Pontos'},
+ {id:'p-regador',tipo:'projeto',t:'Kit 02 · Regador florido',sub:'Mostruário de pontos em forma de regador',btn:'Começar o Regador florido'},
  {id:'p-jardim',tipo:'projeto',t:'Projeto guiado: Jardim dos Pontos · pétalas',sub:'Projeto 3 · mostruário: uma pétala para cada ponto',btn:'Começar o Jardim · pétalas'}];
 const PONTO_ETAPA=t=>{t=(t||'').toLowerCase();return /nó franc|no-frances/.test(t)?'no':/cheio|cheia/.test(t)&&!/longo/.test(t)?'cheio':/haste/.test(t)?'haste':/atrás|atras/.test(t)?'atras':null};
 const NOME_ETAPA=id=>(ETAPAS.find(e=>e.id===id)||{}).t||'';
@@ -5187,7 +5304,7 @@ if(!location.hash||location.hash==='#inicio')homeRender();
 
   /* ---------- risco da aula: riscos autorais da Coleção FloraIA (riscos/colecao) com as partes do ponto em destaque ---------- */
   /* "Comece por aqui": riscos-mostruário da biblioteca usados nas aulas de pontos (pedido da Renata, 10/12) */
-  const COMECE=[{id:'jdp',k:'Projeto 1 · 11 pétalas, um ponto em cada'},{id:'af-regador',k:'Projeto 2 · Mostruário em forma de regador'},{id:'af-jardim-petalas',k:'Projeto 3 · Uma pétala para cada ponto'}];
+  const COMECE=[{id:'af-regador',k:'Kit 02 · Mostruário em forma de regador'},{id:'jdp',k:'Kit 03 · 11 pétalas, um ponto em cada'},{id:'af-jardim-petalas',k:'Projeto 3 · Uma pétala para cada ponto'}];
   async function comece(){try{const L=window.JP_LIB?await (JP_LIB.todos||JP_LIB.load)():[];return COMECE.map(c=>[c,L.find(r=>r.id===c.id)]).filter(x=>x[1])}catch(e){return []}}
   const PRAT=[{cod:'INI-11',nome:'regador-florido',ok:true},{cod:'INI-12',nome:'praia-tropical',ok:false}];
   /* vídeos das aulas de risco: preencher quando existirem, ex.: 'haste:INI-11':{src:'videos/...mp4',poster:'videos/...jpg'} */
@@ -5206,7 +5323,7 @@ if(!location.hash||location.hash==='#inicio')homeRender();
     const L=[];for(const [c,r] of await comece()){const el=(r.elementos||[]).filter(e=>ptOf(e.ponto)===p.id);if(el.length)L.push([{lib:true,c,el},r])}
     for(const r of PRAT){const d=await getR(r.cod);if(d&&d.pecas&&d.pecas.some(pc=>usa(pc,p.id)))L.push([r,d])}
     if(cur!==p.id)return;
-    const jdp=`<p class="muted" style="margin:12px 0 0">Também dá para treinar este ponto na pétala dele, no mostruário <a href="#aulas">Jardim dos Pontos</a>.</p>`;
+    const jdp=`<p class="muted" style="margin:12px 0 0">Também dá para treinar este ponto na pétala dele, no mostruário <a href="#jardim">Kit 03 · Jardim de Pontos</a>.</p>`;
     if(!L.length){box.innerHTML=`<div class="af-sec"><h2>Risco da aula</h2></div><div class="af-card"><p style="margin:0">Este ponto ainda não aparece nos riscos das aulas. Treine no retalho, com o exercício acima.</p>${jdp}</div>`;return}
     let k=0;const chips=()=>L.length>1?`<span class="af-chips">${L.map(([x,y],i)=>`<button type="button" class="af-chip" data-k="${i}" aria-pressed="${i===k}">${esc(y.titulo)}</button>`).join('')}</span>`:'';
     const vslot=(v,t)=>`<div class="pt-vid">${v&&v.src?`<video controls playsinline preload="metadata" src="${esc(v.src)}"${v.poster?` poster="${esc(v.poster)}"`:''}></video>`:`<i aria-hidden="true">▶</i><span><b style="color:var(--ink)">Vídeo-aula deste ponto no ${esc(t)}</b><br>Em produção. Enquanto isso, siga os desenhos do passo a passo.</span>`}</div>`;
@@ -5436,7 +5553,7 @@ body.ed-txt img{outline:2px dashed rgba(91,59,110,.6);outline-offset:-2px;cursor
 
   /* Comece por aqui */
   function desCom(B){const L=todos().filter(r=>!val(r,'oculto'));const nome=id=>{const r=L.find(x=>x.id===id)||todos().find(x=>x.id===id);return r?val(r,'titulo'):id};
-    B.innerHTML=`<p class="edNote">Escolha quais riscos aparecem no topo da biblioteca, em que ordem, e o texto de cada botão. O Jardim dos Pontos e o Regador continuam abrindo a Trilha.</p>
+    B.innerHTML=`<p class="edNote">Escolha quais riscos aparecem no topo da biblioteca, em que ordem, e o texto de cada botão. O Kit 03 · Jardim de Pontos e o Kit 02 · Regador florido continuam abrindo a Trilha.</p>
       ${C.comece.map((c,i)=>`<div class="edRow" data-i="${i}"><img src="${esc(((todos().find(x=>x.id===c.id)||{}).arquivos||{}).previa||'')}" alt="">
         <div><small style="color:#7a6654">${esc(nome(c.id))}</small><input class="edIn" data-k="t" value="${esc(c.t)}" placeholder="Título do botão" style="margin:4px 0"><input class="edIn" data-k="sub" value="${esc(c.sub)}" placeholder="Frase curta">
         <div class="edF" style="margin-top:6px"><button type="button" class="edMini" data-a="sobe">↑</button><button type="button" class="edMini" data-a="desce">↓</button><button type="button" class="edMini" data-a="tira" style="color:#a2402a">Tirar</button></div></div></div>`).join('')||'<p>Nenhum projeto no Comece por aqui. A seção some da biblioteca.</p>'}
@@ -5597,7 +5714,7 @@ body.ed-txt img{outline:2px dashed rgba(91,59,110,.6);outline-offset:-2px;cursor
   async function salvaTextos(t){try{const limpo={};for(const [k,v] of Object.entries(t))if(v!=null)limpo[k]=v;await DB.doc('conteudo/textos').set({t:limpo,img:IMG,atualizado:new Date().toISOString()});usaTextos(limpo);toast('Texto salvo para todas as alunas.');return true}
     catch(e){toast('Não consegui salvar o texto. Tente de novo.');return false}}
   let alvo=null, alvoOrig='';
-  const folha=el=>el&&el.nodeType===1&&!el.closest('#edDlg,#edTxtEd,#edTxtBar,#edBtn,input,textarea,select')&&[...el.childNodes].length&&[...el.childNodes].every(n=>n.nodeType===3||(n.nodeType===1&&/^(B|I|EM|STRONG|SMALL|BR|SPAN)$/.test(n.nodeName)&&!n.children.length))&&norm(el.textContent).length>0&&norm(el.textContent).length<=600;
+  const folha=el=>el&&el.nodeType===1&&!el.closest('#edDlg,#edTxtEd,#edTxtBar,#edBtn,input,textarea,select')&&[...el.childNodes].length&&[...el.childNodes].every(n=>n.nodeType===3||(n.nodeType===1&&/^(B|I|EM|STRONG|SMALL|BR|SPAN|IMG)$/.test(n.nodeName)&&!n.children.length))&&norm(el.textContent).length>0&&norm(el.textContent).length<=600;
   let imgAlvo=null,imgArq=null;
   async function salvaFotos(novo){try{const limpo={};for(const [k,v] of Object.entries(novo))if(v!=null)limpo[k]=v;await DB.doc('conteudo/textos').set({t:TX,img:limpo,atualizado:new Date().toISOString()});usaFotos(limpo);return true}
     catch(e){toast('Não consegui salvar a foto. Tente de novo.');return false}}

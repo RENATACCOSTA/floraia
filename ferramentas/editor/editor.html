@@ -187,7 +187,7 @@ body.ed-txt img{outline:2px dashed rgba(91,59,110,.6);outline-offset:-2px;cursor
 
   /* Comece por aqui */
   function desCom(B){const L=todos().filter(r=>!val(r,'oculto'));const nome=id=>{const r=L.find(x=>x.id===id)||todos().find(x=>x.id===id);return r?val(r,'titulo'):id};
-    B.innerHTML=`<p class="edNote">Escolha quais riscos aparecem no topo da biblioteca, em que ordem, e o texto de cada botão. O Jardim dos Pontos e o Regador continuam abrindo a Trilha.</p>
+    B.innerHTML=`<p class="edNote">Escolha quais riscos aparecem no topo da biblioteca, em que ordem, e o texto de cada botão. O Kit 03 · Jardim de Pontos e o Kit 02 · Regador florido continuam abrindo a Trilha.</p>
       ${C.comece.map((c,i)=>`<div class="edRow" data-i="${i}"><img src="${esc(((todos().find(x=>x.id===c.id)||{}).arquivos||{}).previa||'')}" alt="">
         <div><small style="color:#7a6654">${esc(nome(c.id))}</small><input class="edIn" data-k="t" value="${esc(c.t)}" placeholder="Título do botão" style="margin:4px 0"><input class="edIn" data-k="sub" value="${esc(c.sub)}" placeholder="Frase curta">
         <div class="edF" style="margin-top:6px"><button type="button" class="edMini" data-a="sobe">↑</button><button type="button" class="edMini" data-a="desce">↓</button><button type="button" class="edMini" data-a="tira" style="color:#a2402a">Tirar</button></div></div></div>`).join('')||'<p>Nenhum projeto no Comece por aqui. A seção some da biblioteca.</p>'}
@@ -348,7 +348,7 @@ body.ed-txt img{outline:2px dashed rgba(91,59,110,.6);outline-offset:-2px;cursor
   async function salvaTextos(t){try{const limpo={};for(const [k,v] of Object.entries(t))if(v!=null)limpo[k]=v;await DB.doc('conteudo/textos').set({t:limpo,img:IMG,atualizado:new Date().toISOString()});usaTextos(limpo);toast('Texto salvo para todas as alunas.');return true}
     catch(e){toast('Não consegui salvar o texto. Tente de novo.');return false}}
   let alvo=null, alvoOrig='';
-  const folha=el=>el&&el.nodeType===1&&!el.closest('#edDlg,#edTxtEd,#edTxtBar,#edBtn,input,textarea,select')&&[...el.childNodes].length&&[...el.childNodes].every(n=>n.nodeType===3||(n.nodeType===1&&/^(B|I|EM|STRONG|SMALL|BR|SPAN)$/.test(n.nodeName)&&!n.children.length))&&norm(el.textContent).length>0&&norm(el.textContent).length<=600;
+  const folha=el=>el&&el.nodeType===1&&!el.closest('#edDlg,#edTxtEd,#edTxtBar,#edBtn,input,textarea,select')&&[...el.childNodes].length&&[...el.childNodes].every(n=>n.nodeType===3||(n.nodeType===1&&/^(B|I|EM|STRONG|SMALL|BR|SPAN|IMG)$/.test(n.nodeName)&&!n.children.length))&&norm(el.textContent).length>0&&norm(el.textContent).length<=600;
   let imgAlvo=null,imgArq=null;
   async function salvaFotos(novo){try{const limpo={};for(const [k,v] of Object.entries(novo))if(v!=null)limpo[k]=v;await DB.doc('conteudo/textos').set({t:TX,img:limpo,atualizado:new Date().toISOString()});usaFotos(limpo);return true}
     catch(e){toast('Não consegui salvar a foto. Tente de novo.');return false}}

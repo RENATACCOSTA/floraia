@@ -26,7 +26,7 @@ with sync_playwright() as p:
         print('==', disp); pg = b.new_context(viewport={'width': vp[0], 'height': vp[1]}).new_page(); err = []
         pg.add_init_script(BAIXA); pg.on('pageerror', lambda e: err.append(str(e)[:200]))
         pg.goto(B + '#riscos'); pg.wait_for_selector('#rGrid .rcard'); pg.wait_for_timeout(800)
-        n = pg.locator('#rGrid .rcard').count(); ok(n >= 38, f'{n} cards na biblioteca')
+        n = pg.locator('#rGrid .rcard').count(); ok(n >= 10, f'{n} cards na biblioteca')
         pg.screenshot(path=f'/tmp/bib-{disp}-grade.png')
         for rid in ('cb-i06', 'cb-a03', 'af-tulipa'):
             pg.evaluate(f"document.querySelector('#rGrid .rcard[data-id=\"{rid}\"]').click()"); pg.wait_for_selector('#rBox .tabs button')

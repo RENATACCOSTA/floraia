@@ -4142,7 +4142,9 @@
    },
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
-   "colecao": "Flores"
+   "colecao": "Flores",
+   "oculto": true,
+   "oculto_motivo": "10/12/2026: a Renata pediu para tirar as flores soltas e manter composições com mais elementos e movimento. Arquivos guardados."
   },
   {
    "id": "fl-tulipa",
@@ -4222,7 +4224,9 @@
    },
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
-   "colecao": "Flores"
+   "colecao": "Flores",
+   "oculto": true,
+   "oculto_motivo": "10/12/2026: a Renata pediu para tirar as flores soltas e manter composições com mais elementos e movimento. Arquivos guardados."
   },
   {
    "id": "fl-lavanda",
@@ -4288,7 +4292,9 @@
    },
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
-   "colecao": "Flores"
+   "colecao": "Flores",
+   "oculto": true,
+   "oculto_motivo": "10/12/2026: a Renata pediu para tirar as flores soltas e manter composições com mais elementos e movimento. Arquivos guardados."
   },
   {
    "id": "fl-miosotis",
@@ -4357,7 +4363,9 @@
    },
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
-   "colecao": "Flores"
+   "colecao": "Flores",
+   "oculto": true,
+   "oculto_motivo": "10/12/2026: a Renata pediu para tirar as flores soltas e manter composições com mais elementos e movimento. Arquivos guardados."
   },
   {
    "id": "fl-papoula",
@@ -4437,7 +4445,9 @@
    },
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
-   "colecao": "Flores"
+   "colecao": "Flores",
+   "oculto": true,
+   "oculto_motivo": "10/12/2026: a Renata pediu para tirar as flores soltas e manter composições com mais elementos e movimento. Arquivos guardados."
   },
   {
    "id": "fl-girassol",
@@ -4517,7 +4527,9 @@
    },
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
-   "colecao": "Flores"
+   "colecao": "Flores",
+   "oculto": true,
+   "oculto_motivo": "10/12/2026: a Renata pediu para tirar as flores soltas e manter composições com mais elementos e movimento. Arquivos guardados."
   },
   {
    "id": "fl-hibisco",
@@ -4601,7 +4613,9 @@
    },
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
-   "colecao": "Flores"
+   "colecao": "Flores",
+   "oculto": true,
+   "oculto_motivo": "10/12/2026: a Renata pediu para tirar as flores soltas e manter composições com mais elementos e movimento. Arquivos guardados."
   },
   {
    "id": "fl-camomila",
@@ -4670,7 +4684,9 @@
    },
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
-   "colecao": "Flores"
+   "colecao": "Flores",
+   "oculto": true,
+   "oculto_motivo": "10/12/2026: a Renata pediu para tirar as flores soltas e manter composições com mais elementos e movimento. Arquivos guardados."
   },
   {
    "id": "fl-iris",
@@ -4750,7 +4766,9 @@
    },
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
-   "colecao": "Flores"
+   "colecao": "Flores",
+   "oculto": true,
+   "oculto_motivo": "10/12/2026: a Renata pediu para tirar as flores soltas e manter composições com mais elementos e movimento. Arquivos guardados."
   },
   {
    "id": "fl-narciso",
@@ -4830,7 +4848,9 @@
    },
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
-   "colecao": "Flores"
+   "colecao": "Flores",
+   "oculto": true,
+   "oculto_motivo": "10/12/2026: a Renata pediu para tirar as flores soltas e manter composições com mais elementos e movimento. Arquivos guardados."
   },
   {
    "id": "fl-rosa",
@@ -4910,32 +4930,20 @@
    },
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
-   "colecao": "Flores"
+   "colecao": "Flores",
+   "oculto": true,
+   "oculto_motivo": "10/12/2026: a Renata pediu para tirar as flores soltas e manter composições com mais elementos e movimento. Arquivos guardados."
   },
   {
-   "id": "co-dupla-tulipas",
+   "id": "cf-broto",
    "n": 0,
-   "titulo": "Dupla de tulipas",
+   "titulo": "Broto de esperança",
    "categoria": "Composições",
-   "nivel": "Intermediário",
-   "nivel_n": 2,
-   "tempo": "3 a 4 h (estimativa)",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "tempo": "1 a 2 h (estimativa)",
    "tempo_estimado": true,
    "elementos": [
-    {
-     "nome": "Pétalas",
-     "ponto": "Ponto cheio",
-     "cor": "pink, rosa e rosa-claro",
-     "fios": "2 fios",
-     "pag": "24"
-    },
-    {
-     "nome": "Caules",
-     "ponto": "Ponto haste",
-     "cor": "verde-oliva",
-     "fios": "2 fios",
-     "pag": "22"
-    },
     {
      "nome": "Folhas",
      "ponto": "Ponto cheio",
@@ -4944,87 +4952,83 @@
      "pag": "24"
     },
     {
-     "nome": "Chão",
+     "nome": "Caule",
      "ponto": "Ponto haste",
      "cor": "verde-oliva",
-     "fios": "3 fios",
+     "fios": "2 fios",
      "pag": "22"
+    },
+    {
+     "nome": "Terra",
+     "ponto": "Nó francês ou ponto atrás",
+     "cor": "marrom",
+     "fios": "3 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Raios de sol",
+     "ponto": "Ponto atrás",
+     "cor": "amarelo",
+     "fios": "2 fios",
+     "pag": "20"
     }
    ],
    "cores": [
     {
-     "nome": "pink",
-     "hex": "#ea3f76"
-    },
-    {
-     "nome": "rosa",
-     "hex": "#fb7ea6"
-    },
-    {
-     "nome": "rosa-claro",
-     "hex": "#fca5c4"
-    },
-    {
      "nome": "verde-oliva",
-     "hex": "#89a044"
+     "hex": "#6f9a3a"
+    },
+    {
+     "nome": "marrom",
+     "hex": "#7a4a22"
+    },
+    {
+     "nome": "amarelo",
+     "hex": "#f2b51e"
     }
    ],
-   "dica": "Borde primeiro a tulipa da frente, inteira; a de trás fica com a mesma ordem: pétala do meio, laterais e base.",
+   "dica": "Um risco curtinho para começar: os raios de sol são só cinco pontos retos.",
    "arquivos": {
-    "pdf": "riscos/composicoes/dupla-tulipas.pdf",
-    "previa": "riscos/composicoes/dupla-tulipas-b.jpg",
-    "simulacao": "riscos/composicoes/dupla-tulipas-s.jpg",
-    "risco": "riscos/composicoes/dupla-tulipas-risco.png",
-    "cor_preenchido": "riscos/composicoes/dupla-tulipas-s.jpg"
+    "pdf": "riscos/composicoes/f-broto.pdf",
+    "previa": "riscos/composicoes/f-broto-b.jpg",
+    "simulacao": "riscos/composicoes/f-broto-s.jpg",
+    "risco": "riscos/composicoes/f-broto-risco.png",
+    "cor_preenchido": "riscos/composicoes/f-broto-s.jpg"
    },
    "rotulos": {
-    "sim": "Referência colorida · composição feita com as ilustrações da seção Flores",
+    "sim": "Referência colorida · ilustração usada para gerar o risco",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    },
    "selo": "Novo",
-   "origem": "Seção Composições do Jardim de Pontos, montada com as ilustrações de Renata Cerqueira da Costa (2026). Risco gerado pelo traço da FloraIA; revise antes de vender",
+   "origem": "Composições do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
    "colecao": "Composições"
   },
   {
-   "id": "co-girassol-margarida",
+   "id": "cf-margarida",
    "n": 0,
-   "titulo": "Girassol e margarida",
+   "titulo": "Margarida com folhas",
    "categoria": "Composições",
-   "nivel": "Intermediário",
-   "nivel_n": 2,
-   "tempo": "4 a 5 h (estimativa)",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "tempo": "1 a 2 h (estimativa)",
    "tempo_estimado": true,
    "elementos": [
     {
-     "nome": "Pétalas do girassol",
-     "ponto": "Ponto cheio",
-     "cor": "amarelo e laranja-mel",
-     "fios": "2 fios",
-     "pag": "24"
-    },
-    {
-     "nome": "Miolo do girassol",
-     "ponto": "Nó francês",
-     "cor": "marrom",
-     "fios": "3 fios",
-     "pag": "26"
-    },
-    {
-     "nome": "Pétalas da margarida",
-     "ponto": "Ponto margarida",
+     "nome": "Pétalas",
+     "ponto": "Ponto margarida ou ponto cheio",
      "cor": "creme",
      "fios": "2 fios",
-     "pag": "25"
+     "pag": ""
     },
     {
-     "nome": "Miolo da margarida",
+     "nome": "Miolo",
      "ponto": "Nó francês",
      "cor": "amarelo-gema",
      "fios": "3 fios",
      "pag": "26"
     },
     {
-     "nome": "Caules e chão",
+     "nome": "Caule",
      "ponto": "Ponto haste",
      "cor": "verde-oliva",
      "fios": "2 fios",
@@ -5040,453 +5044,395 @@
    ],
    "cores": [
     {
-     "nome": "amarelo",
-     "hex": "#f6c818"
-    },
-    {
-     "nome": "laranja-mel",
-     "hex": "#e9a00f"
-    },
-    {
-     "nome": "marrom",
-     "hex": "#86451a"
-    },
-    {
      "nome": "creme",
-     "hex": "#f5ecce"
+     "hex": "#f6e9c8"
     },
     {
      "nome": "amarelo-gema",
-     "hex": "#efb90c"
+     "hex": "#eeb21a"
     },
     {
      "nome": "verde-oliva",
-     "hex": "#76892c"
+     "hex": "#6f8a2e"
     }
    ],
-   "dica": "Duas flores de tamanhos diferentes: comece pela maior e use a margarida para treinar o ponto margarida.",
+   "dica": "O caule faz uma curva suave: borde com pontos menores na curva para ele não ficar quebrado.",
    "arquivos": {
-    "pdf": "riscos/composicoes/girassol-margarida.pdf",
-    "previa": "riscos/composicoes/girassol-margarida-b.jpg",
-    "simulacao": "riscos/composicoes/girassol-margarida-s.jpg",
-    "risco": "riscos/composicoes/girassol-margarida-risco.png",
-    "cor_preenchido": "riscos/composicoes/girassol-margarida-s.jpg"
+    "pdf": "riscos/composicoes/f-margarida.pdf",
+    "previa": "riscos/composicoes/f-margarida-b.jpg",
+    "simulacao": "riscos/composicoes/f-margarida-s.jpg",
+    "risco": "riscos/composicoes/f-margarida-risco.png",
+    "cor_preenchido": "riscos/composicoes/f-margarida-s.jpg"
    },
    "rotulos": {
-    "sim": "Referência colorida · composição feita com as ilustrações da seção Flores",
+    "sim": "Referência colorida · ilustração usada para gerar o risco",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    },
    "selo": "Novo",
-   "origem": "Seção Composições do Jardim de Pontos, montada com as ilustrações de Renata Cerqueira da Costa (2026). Risco gerado pelo traço da FloraIA; revise antes de vender",
+   "origem": "Composições do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
    "colecao": "Composições"
   },
   {
-   "id": "co-hibisco-camomila",
+   "id": "cf-tulipa",
    "n": 0,
-   "titulo": "Hibisco e camomila",
+   "titulo": "Tulipa com folhas",
    "categoria": "Composições",
-   "nivel": "Intermediário",
-   "nivel_n": 2,
-   "tempo": "4 a 5 h (estimativa)",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "tempo": "1 a 2 h (estimativa)",
    "tempo_estimado": true,
    "elementos": [
     {
-     "nome": "Pétalas do hibisco",
+     "nome": "Pétalas",
      "ponto": "Ponto cheio",
-     "cor": "coral e framboesa",
+     "cor": "rosa",
      "fios": "2 fios",
      "pag": "24"
     },
     {
-     "nome": "Estame",
-     "ponto": "Ponto haste e nó francês",
-     "cor": "vermelho e amarelo",
-     "fios": "2 e 3 fios",
-     "pag": ""
-    },
-    {
-     "nome": "Camomila",
-     "ponto": "Ponto cheio e nó francês",
-     "cor": "creme e amarelo-gema",
-     "fios": "2 e 3 fios",
-     "pag": ""
-    },
-    {
-     "nome": "Folhas finas da camomila",
-     "ponto": "Ponto atrás",
+     "nome": "Caule",
+     "ponto": "Ponto haste",
      "cor": "verde-oliva",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Ponto cheio ou espinha de peixe",
+     "cor": "verde-oliva",
+     "fios": "2 fios",
+     "pag": ""
+    }
+   ],
+   "cores": [
+    {
+     "nome": "rosa",
+     "hex": "#f07a90"
+    },
+    {
+     "nome": "rosa-claro",
+     "hex": "#f6a3b0"
+    },
+    {
+     "nome": "verde-oliva",
+     "hex": "#6f8f30"
+    }
+   ],
+   "dica": "As folhas se abrem como um movimento: borde cada uma da base para a ponta.",
+   "arquivos": {
+    "pdf": "riscos/composicoes/f-tulipa.pdf",
+    "previa": "riscos/composicoes/f-tulipa-b.jpg",
+    "simulacao": "riscos/composicoes/f-tulipa-s.jpg",
+    "risco": "riscos/composicoes/f-tulipa-risco.png",
+    "cor_preenchido": "riscos/composicoes/f-tulipa-s.jpg"
+   },
+   "rotulos": {
+    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   },
+   "selo": "Novo",
+   "origem": "Composições do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
+   "colecao": "Composições"
+  },
+  {
+   "id": "cf-lavanda",
+   "n": 0,
+   "titulo": "Ramo de lavanda",
+   "categoria": "Composições",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "tempo": "1 a 2 h (estimativa)",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Botões",
+     "ponto": "Ponto cheio",
+     "cor": "lilás e roxo",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Caules",
+     "ponto": "Ponto haste",
+     "cor": "verde-oliva",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Folhas finas",
+     "ponto": "Ponto atrás ou haste",
+     "cor": "verde-oliva",
+     "fios": "2 fios",
+     "pag": ""
+    }
+   ],
+   "cores": [
+    {
+     "nome": "lilás",
+     "hex": "#9a74c2"
+    },
+    {
+     "nome": "roxo",
+     "hex": "#6f4aa0"
+    },
+    {
+     "nome": "verde-oliva",
+     "hex": "#73903a"
+    }
+   ],
+   "dica": "Três ramos com alturas diferentes: borde os caules primeiro e depois os botões, de baixo para cima.",
+   "arquivos": {
+    "pdf": "riscos/composicoes/f-lavanda.pdf",
+    "previa": "riscos/composicoes/f-lavanda-b.jpg",
+    "simulacao": "riscos/composicoes/f-lavanda-s.jpg",
+    "risco": "riscos/composicoes/f-lavanda-risco.png",
+    "cor_preenchido": "riscos/composicoes/f-lavanda-s.jpg"
+   },
+   "rotulos": {
+    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   },
+   "selo": "Novo",
+   "origem": "Composições do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
+   "colecao": "Composições"
+  },
+  {
+   "id": "cf-eucalipto",
+   "n": 0,
+   "titulo": "Ramo de eucalipto",
+   "categoria": "Composições",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "tempo": "1 a 2 h (estimativa)",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Galho",
+     "ponto": "Ponto haste",
+     "cor": "marrom",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Folhas redondas",
+     "ponto": "Ponto cheio",
+     "cor": "verde-acinzentado",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Nervuras",
+     "ponto": "Ponto atrás",
+     "cor": "creme",
+     "fios": "1 fio",
+     "pag": "20"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "verde-acinzentado",
+     "hex": "#8a9f6e"
+    },
+    {
+     "nome": "marrom",
+     "hex": "#8a5a32"
+    },
+    {
+     "nome": "creme",
+     "hex": "#efe6cf"
+    }
+   ],
+   "dica": "Nas folhas redondas, borde do centro para as bordas, mudando a direção dos pontos para acompanhar a curva.",
+   "arquivos": {
+    "pdf": "riscos/composicoes/f-eucalipto.pdf",
+    "previa": "riscos/composicoes/f-eucalipto-b.jpg",
+    "simulacao": "riscos/composicoes/f-eucalipto-s.jpg",
+    "risco": "riscos/composicoes/f-eucalipto-risco.png",
+    "cor_preenchido": "riscos/composicoes/f-eucalipto-s.jpg"
+   },
+   "rotulos": {
+    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   },
+   "selo": "Novo",
+   "origem": "Composições do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
+   "colecao": "Composições"
+  },
+  {
+   "id": "cf-coracao",
+   "n": 0,
+   "titulo": "Coração botânico",
+   "categoria": "Composições",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "tempo": "2 a 3 h (estimativa)",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Ramo do coração",
+     "ponto": "Ponto haste",
+     "cor": "verde-oliva",
+     "fios": "2 fios",
+     "pag": "22"
+    },
+    {
+     "nome": "Folhinhas",
+     "ponto": "Ponto margarida ou cheio",
+     "cor": "verde-oliva",
+     "fios": "2 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Florzinhas",
+     "ponto": "Ponto cheio",
+     "cor": "rosa",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Miolos",
+     "ponto": "Nó francês",
+     "cor": "amarelo",
+     "fios": "3 fios",
+     "pag": "26"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "rosa",
+     "hex": "#f29aa8"
+    },
+    {
+     "nome": "amarelo",
+     "hex": "#f2b51e"
+    },
+    {
+     "nome": "verde-oliva",
+     "hex": "#7a9a3a"
+    }
+   ],
+   "dica": "Borde o ramo inteiro em haste, num movimento contínuo; as folhinhas e as flores vêm depois.",
+   "arquivos": {
+    "pdf": "riscos/composicoes/f-coracao.pdf",
+    "previa": "riscos/composicoes/f-coracao-b.jpg",
+    "simulacao": "riscos/composicoes/f-coracao-s.jpg",
+    "risco": "riscos/composicoes/f-coracao-risco.png",
+    "cor_preenchido": "riscos/composicoes/f-coracao-s.jpg"
+   },
+   "rotulos": {
+    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   },
+   "selo": "Novo",
+   "origem": "Composições do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
+   "colecao": "Composições"
+  },
+  {
+   "id": "cf-hibisco",
+   "n": 0,
+   "titulo": "Hibisco com folhas",
+   "categoria": "Composições",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "tempo": "2 a 3 h (estimativa)",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Pétalas",
+     "ponto": "Ponto cheio ou longo e curto",
+     "cor": "coral",
+     "fios": "2 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Centro e linhas",
+     "ponto": "Ponto atrás",
+     "cor": "vermelho",
      "fios": "1 fio",
      "pag": "20"
     },
     {
-     "nome": "Caules, folhas e chão",
-     "ponto": "Ponto haste e ponto cheio",
+     "nome": "Estame",
+     "ponto": "Ponto haste e nó francês",
+     "cor": "amarelo",
+     "fios": "2 e 3 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Folhas",
+     "ponto": "Ponto cheio",
      "cor": "verde-oliva",
      "fios": "2 fios",
-     "pag": ""
+     "pag": "24"
     }
    ],
    "cores": [
     {
      "nome": "coral",
-     "hex": "#f26a6d"
-    },
-    {
-     "nome": "framboesa",
-     "hex": "#c8174a"
+     "hex": "#f07a6a"
     },
     {
      "nome": "vermelho",
-     "hex": "#e3202a"
+     "hex": "#c63a3a"
     },
     {
      "nome": "amarelo",
-     "hex": "#f6c61b"
-    },
-    {
-     "nome": "creme",
-     "hex": "#f2e6c4"
+     "hex": "#f2c12e"
     },
     {
      "nome": "verde-oliva",
-     "hex": "#83872c"
+     "hex": "#6f9a3a"
     }
    ],
-   "dica": "Contraste de texturas: o hibisco cheio e liso, a camomila leve. Use 1 fio só nas folhinhas finas.",
+   "dica": "Pétalas grandes: use longo e curto, do centro para a borda, e as linhas vermelhas por cima, no final.",
    "arquivos": {
-    "pdf": "riscos/composicoes/hibisco-camomila.pdf",
-    "previa": "riscos/composicoes/hibisco-camomila-b.jpg",
-    "simulacao": "riscos/composicoes/hibisco-camomila-s.jpg",
-    "risco": "riscos/composicoes/hibisco-camomila-risco.png",
-    "cor_preenchido": "riscos/composicoes/hibisco-camomila-s.jpg"
+    "pdf": "riscos/composicoes/f-hibisco.pdf",
+    "previa": "riscos/composicoes/f-hibisco-b.jpg",
+    "simulacao": "riscos/composicoes/f-hibisco-s.jpg",
+    "risco": "riscos/composicoes/f-hibisco-risco.png",
+    "cor_preenchido": "riscos/composicoes/f-hibisco-s.jpg"
    },
    "rotulos": {
-    "sim": "Referência colorida · composição feita com as ilustrações da seção Flores",
+    "sim": "Referência colorida · ilustração usada para gerar o risco",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    },
    "selo": "Novo",
-   "origem": "Seção Composições do Jardim de Pontos, montada com as ilustrações de Renata Cerqueira da Costa (2026). Risco gerado pelo traço da FloraIA; revise antes de vender",
+   "origem": "Composições do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
    "colecao": "Composições"
   },
   {
-   "id": "co-rosa-lavandas",
+   "id": "cf-florescer",
    "n": 0,
-   "titulo": "Rosa com lavandas",
+   "titulo": "Florescer",
    "categoria": "Composições",
-   "nivel": "Intermediário",
-   "nivel_n": 2,
-   "tempo": "4 a 6 h (estimativa)",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "tempo": "2 a 3 h (estimativa)",
    "tempo_estimado": true,
    "elementos": [
     {
-     "nome": "Pétalas da rosa",
-     "ponto": "Ponto cheio",
-     "cor": "rosa-claro, rosa e pink",
+     "nome": "Letras",
+     "ponto": "Ponto haste ou corrente",
+     "cor": "marrom",
      "fios": "2 fios",
-     "pag": "24"
+     "pag": ""
     },
     {
-     "nome": "Botões de lavanda",
-     "ponto": "Ponto cheio",
-     "cor": "lilás e roxo",
-     "fios": "2 fios",
-     "pag": "24"
-    },
-    {
-     "nome": "Caules",
-     "ponto": "Ponto haste",
-     "cor": "verde",
-     "fios": "2 fios",
-     "pag": "22"
-    },
-    {
-     "nome": "Folhas",
-     "ponto": "Ponto cheio",
-     "cor": "verde",
-     "fios": "2 fios",
-     "pag": "24"
-    },
-    {
-     "nome": "Laço",
-     "ponto": "Ponto cheio",
-     "cor": "lilás",
-     "fios": "2 fios",
-     "pag": "24"
-    }
-   ],
-   "cores": [
-    {
-     "nome": "rosa-claro",
-     "hex": "#fc8cbd"
-    },
-    {
-     "nome": "rosa",
-     "hex": "#f45a93"
-    },
-    {
-     "nome": "pink",
-     "hex": "#e62d6c"
-    },
-    {
-     "nome": "lilás",
-     "hex": "#ad7fd8"
-    },
-    {
-     "nome": "roxo",
-     "hex": "#7034b6"
-    },
-    {
-     "nome": "verde",
-     "hex": "#628a1e"
-    }
-   ],
-   "dica": "Os caules se cruzam no laço: borde os de trás primeiro e o laço por último, por cima de tudo.",
-   "arquivos": {
-    "pdf": "riscos/composicoes/rosa-lavandas.pdf",
-    "previa": "riscos/composicoes/rosa-lavandas-b.jpg",
-    "simulacao": "riscos/composicoes/rosa-lavandas-s.jpg",
-    "risco": "riscos/composicoes/rosa-lavandas-risco.png",
-    "cor_preenchido": "riscos/composicoes/rosa-lavandas-s.jpg"
-   },
-   "rotulos": {
-    "sim": "Referência colorida · composição feita com as ilustrações da seção Flores",
-    "risco": "Risco para transferir · baixe o PDF em tamanho real"
-   },
-   "selo": "Novo",
-   "origem": "Seção Composições do Jardim de Pontos, montada com as ilustrações de Renata Cerqueira da Costa (2026). Risco gerado pelo traço da FloraIA; revise antes de vender",
-   "colecao": "Composições"
-  },
-  {
-   "id": "co-trio-primavera",
-   "n": 0,
-   "titulo": "Trio da primavera",
-   "categoria": "Composições",
-   "nivel": "Intermediário",
-   "nivel_n": 2,
-   "tempo": "5 a 6 h (estimativa)",
-   "tempo_estimado": true,
-   "elementos": [
-    {
-     "nome": "Narciso",
-     "ponto": "Ponto cheio",
-     "cor": "amarelo-claro e amarelo-gema",
-     "fios": "2 fios",
-     "pag": "24"
-    },
-    {
-     "nome": "Íris",
-     "ponto": "Ponto cheio",
-     "cor": "roxo e lilás",
-     "fios": "2 fios",
-     "pag": "24"
-    },
-    {
-     "nome": "Tulipa",
-     "ponto": "Ponto cheio",
-     "cor": "pink e rosa",
-     "fios": "2 fios",
-     "pag": "24"
-    },
-    {
-     "nome": "Caules e chão",
+     "nome": "Ramos",
      "ponto": "Ponto haste",
      "cor": "verde-oliva",
      "fios": "2 fios",
      "pag": "22"
     },
     {
-     "nome": "Folhas",
-     "ponto": "Ponto cheio",
+     "nome": "Folhinhas",
+     "ponto": "Ponto margarida",
      "cor": "verde-oliva",
      "fios": "2 fios",
-     "pag": "24"
-    }
-   ],
-   "cores": [
-    {
-     "nome": "amarelo-claro",
-     "hex": "#fbe88c"
+     "pag": "25"
     },
     {
-     "nome": "amarelo-gema",
-     "hex": "#f9bd0c"
-    },
-    {
-     "nome": "roxo",
-     "hex": "#7542ad"
-    },
-    {
-     "nome": "lilás",
-     "hex": "#b386d4"
-    },
-    {
-     "nome": "pink",
-     "hex": "#ea3f76"
-    },
-    {
-     "nome": "rosa",
-     "hex": "#fb7ea6"
-    },
-    {
-     "nome": "verde-oliva",
-     "hex": "#879a3f"
-    }
-   ],
-   "dica": "Três flores lado a lado: borde uma de cada vez, da esquerda para a direita, terminando cada uma antes da próxima.",
-   "arquivos": {
-    "pdf": "riscos/composicoes/trio-primavera.pdf",
-    "previa": "riscos/composicoes/trio-primavera-b.jpg",
-    "simulacao": "riscos/composicoes/trio-primavera-s.jpg",
-    "risco": "riscos/composicoes/trio-primavera-risco.png",
-    "cor_preenchido": "riscos/composicoes/trio-primavera-s.jpg"
-   },
-   "rotulos": {
-    "sim": "Referência colorida · composição feita com as ilustrações da seção Flores",
-    "risco": "Risco para transferir · baixe o PDF em tamanho real"
-   },
-   "selo": "Novo",
-   "origem": "Seção Composições do Jardim de Pontos, montada com as ilustrações de Renata Cerqueira da Costa (2026). Risco gerado pelo traço da FloraIA; revise antes de vender",
-   "colecao": "Composições"
-  },
-  {
-   "id": "co-vaso-flores",
-   "n": 0,
-   "titulo": "Vaso de flores",
-   "categoria": "Composições",
-   "nivel": "Intermediário",
-   "nivel_n": 2,
-   "tempo": "4 a 6 h (estimativa)",
-   "tempo_estimado": true,
-   "elementos": [
-    {
-     "nome": "Papoula",
-     "ponto": "Ponto cheio",
-     "cor": "vermelho e vinho",
-     "fios": "2 fios",
-     "pag": "24"
-    },
-    {
-     "nome": "Miosótis",
-     "ponto": "Ponto cheio",
-     "cor": "azul",
-     "fios": "2 fios",
-     "pag": "24"
-    },
-    {
-     "nome": "Margarida",
-     "ponto": "Ponto margarida e nó francês",
-     "cor": "creme e amarelo-gema",
-     "fios": "2 e 3 fios",
-     "pag": ""
-    },
-    {
-     "nome": "Folhas e caules",
-     "ponto": "Ponto cheio e ponto haste",
-     "cor": "verde-oliva",
-     "fios": "2 fios",
-     "pag": ""
-    },
-    {
-     "nome": "Vaso",
-     "ponto": "Ponto atrás no contorno, cheio opcional",
-     "cor": "terracota",
-     "fios": "2 fios",
-     "pag": ""
-    }
-   ],
-   "cores": [
-    {
-     "nome": "vermelho",
-     "hex": "#ee1c0b"
-    },
-    {
-     "nome": "vinho",
-     "hex": "#770e17"
-    },
-    {
-     "nome": "azul",
-     "hex": "#4c89e8"
-    },
-    {
-     "nome": "creme",
-     "hex": "#f5ecce"
-    },
-    {
-     "nome": "amarelo-gema",
-     "hex": "#efb90c"
-    },
-    {
-     "nome": "verde-oliva",
-     "hex": "#738e13"
-    },
-    {
-     "nome": "terracota",
-     "hex": "#d67c4e"
-    }
-   ],
-   "dica": "Para um vaso mais leve, borde só o contorno em ponto atrás; se quiser preencher, use longo e curto.",
-   "arquivos": {
-    "pdf": "riscos/composicoes/vaso-flores.pdf",
-    "previa": "riscos/composicoes/vaso-flores-b.jpg",
-    "simulacao": "riscos/composicoes/vaso-flores-s.jpg",
-    "risco": "riscos/composicoes/vaso-flores-risco.png",
-    "cor_preenchido": "riscos/composicoes/vaso-flores-s.jpg"
-   },
-   "rotulos": {
-    "sim": "Referência colorida · composição feita com as ilustrações da seção Flores",
-    "risco": "Risco para transferir · baixe o PDF em tamanho real"
-   },
-   "selo": "Novo",
-   "origem": "Seção Composições do Jardim de Pontos, montada com as ilustrações de Renata Cerqueira da Costa (2026). Risco gerado pelo traço da FloraIA; revise antes de vender",
-   "colecao": "Composições"
-  },
-  {
-   "id": "co-buque-campo",
-   "n": 0,
-   "titulo": "Buquê do campo",
-   "categoria": "Composições",
-   "nivel": "Intermediário",
-   "nivel_n": 2,
-   "tempo": "4 a 6 h (estimativa)",
-   "tempo_estimado": true,
-   "elementos": [
-    {
-     "nome": "Margarida",
-     "ponto": "Ponto margarida e nó francês",
-     "cor": "creme e amarelo-gema",
-     "fios": "2 e 3 fios",
-     "pag": ""
-    },
-    {
-     "nome": "Miosótis",
-     "ponto": "Ponto cheio",
-     "cor": "azul",
-     "fios": "2 fios",
-     "pag": "24"
-    },
-    {
-     "nome": "Lavandas",
-     "ponto": "Ponto cheio",
-     "cor": "lilás e roxo",
-     "fios": "2 fios",
-     "pag": "24"
-    },
-    {
-     "nome": "Caules",
-     "ponto": "Ponto haste",
-     "cor": "verde-oliva",
-     "fios": "2 fios",
-     "pag": "22"
-    },
-    {
-     "nome": "Folhas",
-     "ponto": "Ponto cheio",
-     "cor": "verde-oliva",
-     "fios": "2 fios",
-     "pag": "24"
-    },
-    {
-     "nome": "Laço",
+     "nome": "Coração",
      "ponto": "Ponto cheio",
      "cor": "rosa",
      "fios": "2 fios",
@@ -5495,140 +5441,200 @@
    ],
    "cores": [
     {
-     "nome": "creme",
-     "hex": "#f5ecce"
-    },
-    {
-     "nome": "amarelo-gema",
-     "hex": "#efb90c"
-    },
-    {
-     "nome": "azul",
-     "hex": "#4c89e8"
-    },
-    {
-     "nome": "lilás",
-     "hex": "#ad7fd8"
-    },
-    {
-     "nome": "roxo",
-     "hex": "#7034b6"
+     "nome": "marrom",
+     "hex": "#6a3e24"
     },
     {
      "nome": "verde-oliva",
-     "hex": "#7a902f"
+     "hex": "#7a9a3a"
     },
     {
      "nome": "rosa",
-     "hex": "#ec80a0"
+     "hex": "#f07a8e"
     }
    ],
-   "dica": "Quatro flores sobrepostas: borde de trás para a frente (lavandas, miosótis, margarida) e o laço por último.",
+   "dica": "Nas letras, borde uma de cada vez, com pontos pequenos nas curvas; o traço fica mais fluido.",
    "arquivos": {
-    "pdf": "riscos/composicoes/buque-campo.pdf",
-    "previa": "riscos/composicoes/buque-campo-b.jpg",
-    "simulacao": "riscos/composicoes/buque-campo-s.jpg",
-    "risco": "riscos/composicoes/buque-campo-risco.png",
-    "cor_preenchido": "riscos/composicoes/buque-campo-s.jpg"
+    "pdf": "riscos/composicoes/f-florescer.pdf",
+    "previa": "riscos/composicoes/f-florescer-b.jpg",
+    "simulacao": "riscos/composicoes/f-florescer-s.jpg",
+    "risco": "riscos/composicoes/f-florescer-risco.png",
+    "cor_preenchido": "riscos/composicoes/f-florescer-s.jpg"
    },
    "rotulos": {
-    "sim": "Referência colorida · composição feita com as ilustrações da seção Flores",
+    "sim": "Referência colorida · ilustração usada para gerar o risco",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    },
    "selo": "Novo",
-   "origem": "Seção Composições do Jardim de Pontos, montada com as ilustrações de Renata Cerqueira da Costa (2026). Risco gerado pelo traço da FloraIA; revise antes de vender",
+   "origem": "Composições do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
    "colecao": "Composições"
   },
   {
-   "id": "co-canteiro",
+   "id": "cf-cacto",
    "n": 0,
-   "titulo": "Canteiro de flores",
+   "titulo": "Cacto encantado",
    "categoria": "Composições",
-   "nivel": "Intermediário",
-   "nivel_n": 2,
-   "tempo": "4 a 6 h (estimativa)",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "tempo": "2 a 3 h (estimativa)",
    "tempo_estimado": true,
    "elementos": [
     {
-     "nome": "Miosótis",
-     "ponto": "Ponto cheio e nó francês",
-     "cor": "azul e amarelo",
-     "fios": "2 e 3 fios",
+     "nome": "Cacto",
+     "ponto": "Ponto cheio ou longo e curto",
+     "cor": "verde",
+     "fios": "2 fios",
      "pag": ""
     },
     {
-     "nome": "Tulipa",
+     "nome": "Espinhos",
+     "ponto": "Ponto atrás (pontinhos em V)",
+     "cor": "creme",
+     "fios": "1 fio",
+     "pag": ""
+    },
+    {
+     "nome": "Flor",
      "ponto": "Ponto cheio",
-     "cor": "pink e rosa",
+     "cor": "rosa",
      "fios": "2 fios",
      "pag": "24"
     },
     {
-     "nome": "Margarida",
-     "ponto": "Ponto margarida e nó francês",
-     "cor": "creme e amarelo-gema",
-     "fios": "2 e 3 fios",
-     "pag": ""
+     "nome": "Miolo",
+     "ponto": "Nó francês",
+     "cor": "amarelo",
+     "fios": "3 fios",
+     "pag": "26"
     },
     {
-     "nome": "Lavanda",
-     "ponto": "Ponto cheio",
-     "cor": "lilás e roxo",
-     "fios": "2 fios",
-     "pag": "24"
-    },
-    {
-     "nome": "Caules, folhas e chão",
-     "ponto": "Ponto haste e ponto cheio",
-     "cor": "verde-oliva",
+     "nome": "Vaso",
+     "ponto": "Ponto cheio e listras em ponto atrás",
+     "cor": "terracota",
      "fios": "2 fios",
      "pag": ""
     }
    ],
    "cores": [
     {
-     "nome": "azul",
-     "hex": "#4c89e8"
-    },
-    {
-     "nome": "pink",
-     "hex": "#ea3f76"
-    },
-    {
-     "nome": "rosa",
-     "hex": "#fb7ea6"
+     "nome": "verde",
+     "hex": "#6f8f3a"
     },
     {
      "nome": "creme",
-     "hex": "#f5ecce"
+     "hex": "#efe6c8"
     },
     {
-     "nome": "amarelo-gema",
-     "hex": "#efb90c"
+     "nome": "rosa",
+     "hex": "#f06e8e"
     },
     {
-     "nome": "lilás",
-     "hex": "#ad7fd8"
+     "nome": "amarelo",
+     "hex": "#f2b51e"
     },
     {
-     "nome": "verde-oliva",
-     "hex": "#7e963e"
+     "nome": "terracota",
+     "hex": "#cf6f32"
     }
    ],
-   "dica": "Quatro flores e quatro pontos num risco só: um bom mostruário para revisar tudo o que você aprendeu.",
+   "dica": "Borde o cacto todo antes dos espinhos: eles ficam por cima, com 1 fio só.",
    "arquivos": {
-    "pdf": "riscos/composicoes/canteiro.pdf",
-    "previa": "riscos/composicoes/canteiro-b.jpg",
-    "simulacao": "riscos/composicoes/canteiro-s.jpg",
-    "risco": "riscos/composicoes/canteiro-risco.png",
-    "cor_preenchido": "riscos/composicoes/canteiro-s.jpg"
+    "pdf": "riscos/composicoes/f-cacto.pdf",
+    "previa": "riscos/composicoes/f-cacto-b.jpg",
+    "simulacao": "riscos/composicoes/f-cacto-s.jpg",
+    "risco": "riscos/composicoes/f-cacto-risco.png",
+    "cor_preenchido": "riscos/composicoes/f-cacto-s.jpg"
    },
    "rotulos": {
-    "sim": "Referência colorida · composição feita com as ilustrações da seção Flores",
+    "sim": "Referência colorida · ilustração usada para gerar o risco",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    },
    "selo": "Novo",
-   "origem": "Seção Composições do Jardim de Pontos, montada com as ilustrações de Renata Cerqueira da Costa (2026). Risco gerado pelo traço da FloraIA; revise antes de vender",
+   "origem": "Composições do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
+   "colecao": "Composições"
+  },
+  {
+   "id": "cf-regador",
+   "n": 0,
+   "titulo": "Regador florido",
+   "categoria": "Composições",
+   "nivel": "Fácil",
+   "nivel_n": 1,
+   "tempo": "3 a 4 h (estimativa)",
+   "tempo_estimado": true,
+   "elementos": [
+    {
+     "nome": "Regador",
+     "ponto": "Ponto atrás no contorno, cheio opcional",
+     "cor": "azul-acinzentado",
+     "fios": "2 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Coração",
+     "ponto": "Ponto cheio",
+     "cor": "rosa",
+     "fios": "2 fios",
+     "pag": "24"
+    },
+    {
+     "nome": "Ramos e folhinhas",
+     "ponto": "Ponto haste e margarida",
+     "cor": "verde-oliva",
+     "fios": "2 fios",
+     "pag": ""
+    },
+    {
+     "nome": "Florzinhas",
+     "ponto": "Ponto margarida",
+     "cor": "branco",
+     "fios": "2 fios",
+     "pag": "25"
+    },
+    {
+     "nome": "Bolinhas e miolos",
+     "ponto": "Nó francês",
+     "cor": "rosa e amarelo",
+     "fios": "3 fios",
+     "pag": "26"
+    }
+   ],
+   "cores": [
+    {
+     "nome": "azul-acinzentado",
+     "hex": "#6f8eaa"
+    },
+    {
+     "nome": "rosa",
+     "hex": "#f08aa0"
+    },
+    {
+     "nome": "branco",
+     "hex": "#f7f2e6"
+    },
+    {
+     "nome": "amarelo",
+     "hex": "#f0b52a"
+    },
+    {
+     "nome": "verde-oliva",
+     "hex": "#78953a"
+    }
+   ],
+   "dica": "Borde o regador primeiro, depois os ramos que saem dele, e os nós franceses por último.",
+   "arquivos": {
+    "pdf": "riscos/composicoes/f-regador.pdf",
+    "previa": "riscos/composicoes/f-regador-b.jpg",
+    "simulacao": "riscos/composicoes/f-regador-s.jpg",
+    "risco": "riscos/composicoes/f-regador-risco.png",
+    "cor_preenchido": "riscos/composicoes/f-regador-s.jpg"
+   },
+   "rotulos": {
+    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "risco": "Risco para transferir · baixe o PDF em tamanho real"
+   },
+   "selo": "Novo",
+   "origem": "Composições do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
    "colecao": "Composições"
   }
  ],
@@ -5640,15 +5646,10 @@
    "alt": "Prévias dos riscos do Ateliê Flora: tulipa, trio de tulipas, girassol, mar e surf e regador",
    "texto": "Riscos do kit Jardim de Pontos e riscos criados com o motor de traço da FloraIA, com PDF em tamanho real. Imagens de referência ilustrativas."
   },
-  "Flores": {
-   "capa": "riscos/flores/capa.webp",
-   "alt": "Os 11 riscos da seção Flores em bastidores: margarida, tulipa, lavanda, miosótis, papoula, girassol, hibisco, camomila, íris, narciso e rosa",
-   "texto": "11 riscos de flores, com PDF em tamanho real. Imagens de referência ilustrativas, não são fotos de peças bordadas."
-  },
   "Composições": {
    "capa": "riscos/composicoes/capa.webp",
-   "alt": "Os 8 riscos da seção Composições em bastidores: duplas, trios, buquês, vaso e canteiro de flores",
-   "texto": "Para praticar o nível intermediário: composições com duas ou mais flores, com PDF em tamanho real. Imagens de referência ilustrativas, não são fotos de peças bordadas."
+   "alt": "Os riscos da seção Composições em bastidores: broto, margarida, tulipa, lavanda, eucalipto, coração botânico, hibisco, Florescer, cacto e regador florido",
+   "texto": "Riscos com mais elementos e movimento, ilustrados pela Renata, com PDF em tamanho real. Imagens de referência ilustrativas, não são fotos de peças bordadas."
   }
  },
  "oculto_nota": "09/12/2026: a Renata pediu para retirar os riscos antigos. Os 12 riscos marcados \"oculto\" saem da biblioteca, mas continuam aqui (o mostruário jdp é usado pela trilha). Apague o campo para mostrar de novo. Em 09/12, mais tarde: o mostruário jdp volta a aparecer, a pedido da Renata; os 11 riscos do livro seguem guardados.",

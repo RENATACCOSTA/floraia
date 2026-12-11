@@ -577,7 +577,7 @@ nav.areas a{gap:7px}
   <h2 style="margin-top:48px">Antes de começar</h2>
   <details class="af-acc"><summary><span><b>Materiais do kit</b><small>Tudo o que vem na caixa e onde cada item entra na aula</small></span></summary>
   <div class="mats" id="mats"></div>
-  <div class="extra"><b>Separe também (não vem no kit):</b> algo para marcar o risco (caneta que apaga com calor, caneta solúvel em água ou lápis macio, de ponta fina), fita adesiva e uma janela com sol ou mesa de luz. <a href="#aulas">Veja a vídeo-aula 1</a>.</div>
+  <div class="extra"><b>Separe também (não vem no kit):</b> algo para marcar o risco (caneta que apaga com calor, caneta solúvel em água ou lápis macio, de ponta fina), fita adesiva e uma janela com sol ou mesa de luz. O vídeo está na primeira etapa do passo a passo.</div>
   </details>
 
   <details class="af-acc"><summary><span><b>No e-book Jardim de Pontos</b><small>Páginas do livro para cada ponto e técnica</small></span></summary>
@@ -606,7 +606,7 @@ nav.areas a{gap:7px}
       <h1>Jardim de Pontos</h1>
       <p>Um mostruário em forma de flor: são 11 pétalas, e cada pétala treina um ponto. No centro fica o letreiro com o nome do jardim. Siga a ordem abaixo: cada etapa diz o ponto, a cor, quantos fios usar e o erro mais comum, com o link para a aula do ponto e as vídeo-aulas do kit.</p>
       <ul class="facts" id="jdFacts"></ul>
-      <div class="acts"><button type="button" id="jdGo">Começar a etapa 1</button><button type="button" class="ghost" id="jdPdf">Baixar o risco (PDF A4)</button><button type="button" class="ghost" id="jdVid">Vídeo-aulas do kit</button><button class="ghost" onclick="location.hash='tutor'"><img src="flora-avatar.jpg" alt="" style="width:30px;height:30px;border-radius:50%;margin-left:-8px">Conversar com a Flora</button></div>
+      <div class="acts"><button type="button" id="jdGo">Começar a etapa 1</button><button type="button" class="ghost" id="jdPdf">Baixar o risco (PDF A4)</button><button class="ghost" onclick="location.hash='tutor'"><img src="flora-avatar.jpg" alt="" style="width:30px;height:30px;border-radius:50%;margin-left:-8px">Conversar com a Flora</button></div>
     </div>
     <figure><img class="main" src="riscos/jardim-dos-pontos-s.jpg" alt="Jardim de Pontos bordado, uma pétala para cada ponto" style="object-fit:contain;background:#fff"><figcaption>Simulação digital · não é foto</figcaption></figure>
   </div>
@@ -676,7 +676,7 @@ const toast=m=>((window.JP_APP||{}).toast||(()=>{}))(m);
 const COR={grafite:'#4b4b52','rosa-antigo':'#c4878d','verde-musgo':'#66773c','amarelo-manteiga':'#efcf6e','azul-céu':'#86b3d6','verde-folha':'#6f9a52','lilás':'#ab90c8',terracota:'#c26f4d',vermelho:'#b8353a',marrom:'#7b5135'};
 const ET=[
  {t:'Prepare o tecido e transfira o risco',p:'Materiais e transferência',pg:'p. 13 e 14',c:[],f:'—',trilha:'materiais',vid:true,
-  how:['Imprima o PDF em escala 100% e confira a régua de 5 cm.','Na janela ou na mesa de luz, copie as pétalas, o círculo do centro e o letreiro.','Assista às vídeo-aulas de preparação do kit antes da primeira pétala.'],
+  how:['Imprima o PDF em escala 100% e confira a régua de 5 cm.','Na janela ou na mesa de luz, copie as pétalas, o círculo do centro e o letreiro.'],
   err:'Tecido frouxo no bastidor: os pontos franzem. Ajuste até ficar firme e liso.'},
  {t:'Pétala 1',p:'Ponto atrás',pg:'p. 20',c:['grafite'],f:'2 fios',pt:'atras',
   how:['Siga a linha tracejada da pétala com pontos pequenos de 2 a 3 mm.','Suba um ponto à frente e volte para o fim do ponto anterior.'],
@@ -697,16 +697,16 @@ const ET=[
   how:['Faça pontos retos do mesmo tamanho, com espaços iguais entre eles, seguindo as ondas.'],
   err:'Espaços desiguais: marque os furos de leve com a caneta antes de bordar.'},
  {t:'Pétala 6',p:'Ponto pirulito',pg:'—',c:['verde-folha'],f:'2 fios',pt:null,vid:true,
-  how:['Ponto novo deste projeto: acompanhe a vídeo-aula do kit para este ponto.','Borde primeiro o cabinho e depois a cabeça do pirulito.'],
+  how:['Ponto novo deste projeto: veja o e-book ou pergunte à Flora.','Borde primeiro o cabinho e depois a cabeça do pirulito.'],
   err:'Começar pela cabeça e puxar o fio do cabinho por baixo dela: deforma o desenho.'},
  {t:'Pétala 8',p:'Ponto corrente',pg:'p. 27',c:['terracota'],f:'2 fios',pt:'corrente',
   how:['Suba a agulha, faça uma laçada e desça no mesmo furo, prendendo a laçada no ponto seguinte.'],
   err:'Puxar demais a laçada: a corrente fica fina. Deixe cada elo redondinho.'},
  {t:'Pétala 9',p:'Tassel (franjinha)',pg:'—',c:['rosa-antigo'],f:'2 fios',pt:null,vid:true,
-  how:['Ponto novo deste projeto: acompanhe a vídeo-aula do kit para este ponto.','Deixe as laçadas do mesmo comprimento antes de cortar e aparar a franja.'],
+  how:['Ponto novo deste projeto: veja o e-book ou pergunte à Flora.','Deixe as laçadas do mesmo comprimento antes de cortar e aparar a franja.'],
   err:'Cortar as laçadas antes de prender a base: a franja se solta.'},
  {t:'Pétala 10',p:'Rosa tecida',pg:'—',c:['vermelho'],f:'2 fios',pt:null,vid:true,
-  how:['Ponto novo deste projeto: acompanhe a vídeo-aula do kit para este ponto.','Faça a base de raios bem esticada e teça por cima e por baixo, do centro para fora, sem puxar demais.'],
+  how:['Ponto novo deste projeto: veja o e-book ou pergunte à Flora.','Faça a base de raios bem esticada e teça por cima e por baixo, do centro para fora, sem puxar demais.'],
   err:'Apertar o fio ao tecer: a rosa fica achatada. Deixe as voltas soltinhas.'},
  {t:'Pétala 11',p:'Ponto folha (espinha de peixe)',pg:'p. 28',c:['verde-folha'],f:'2 fios',pt:'espinha',
   how:['Comece com um pontinho na ponta da folha.','Alterne pontos inclinados de cada borda até o centro, bem juntinhos.'],
@@ -732,7 +732,7 @@ function render(){
   box.innerHTML=ET.map((e,i)=>`<li class="rg-step${OK.has(i)?' ok':''}${i===a?' atual':''}" id="jd-${i}"><h3>${esc(e.t)}</h3>
     <div class="rg-meta"><span><b>${esc(e.p)}</b></span>${e.c.map(c=>`<span><i style="background:${COR[c]||'#ccc'}"></i>${esc(c)}</span>`).join('')}${e.f!=='—'?`<span>${esc(e.f)}</span>`:''}${e.pg!=='—'?`<span>e-book ${esc(e.pg)}</span>`:''}</div>
     <ul>${e.how.map(h=>`<li>${esc(h)}</li>`).join('')}</ul><p class="err"><b>Erro comum:</b> ${esc(e.err)}</p>
-    <div class="acts">${e.pt?`<button type="button" class="ghost" data-pt="${e.pt}">Aula do ${esc(e.p.split(' (')[0].toLowerCase())}</button>`:''}${e.vid?'<button type="button" class="ghost" data-vid="1">Vídeo-aulas do kit</button>':''}${e.trilha?`<button type="button" class="ghost" data-trilha="${e.trilha}">Ver Materiais e preparação</button>`:''}
+    <div class="acts">${e.pt?`<button type="button" class="ghost" data-pt="${e.pt}">Aula do ${esc(e.p.split(' (')[0].toLowerCase())}</button>`:''}${e.trilha?`<button type="button" class="ghost" data-trilha="${e.trilha}">Ver Materiais e preparação</button>`:''}
       <button type="button" class="${OK.has(i)?'ghost':''}" data-ok="${i}">${OK.has(i)?'Desmarcar':'Concluí esta etapa'}</button></div></li>`).join('');
   $('#jdDone').classList.toggle('hide',n<ET.length);
 }
@@ -1291,7 +1291,7 @@ input[type=range]{accent-color:var(--rose);padding:0;border:0;background:none;mi
     <div class="pt-grid" id="ptGrid1"></div>
     <div class="af-sec"><h2>Próximos pontos</h2></div>
     <div class="pt-grid" id="ptGrid2"></div>
-    <p class="muted" style="margin-top:16px">A <b>rosa tecida</b> e o <b>ponto de mosca</b> são ensinados no <a href="#aula">passo a passo do risco do kit</a> (etapas Folhas e Rosa) e nas vídeo-aulas 6 e 7. Os 9 pontos desta página são os mesmos que o app usa nas simulações dos riscos: <b>ponto ensinado é ponto simulado</b>.</p>
+    <p class="muted" style="margin-top:16px">A <b>rosa tecida</b> e o <b>ponto de mosca</b> são ensinados no <a href="#aula">passo a passo do risco do kit</a> (etapas Folhas e Rosa), com vídeo em cada etapa. Os 9 pontos desta página são os mesmos que o app usa nas simulações dos riscos: <b>ponto ensinado é ponto simulado</b>.</p>
   </div>
   <div id="ptDet" class="hide"></div>
 </div></section>
@@ -1495,6 +1495,7 @@ const VIEWS=['planos','legal','inicio','ateli','meadas','trilha','aula','jardim'
 function route(){const h=location.hash.slice(1);let visto=true;try{visto=!!localStorage.getItem('flora-visitou');localStorage.setItem('flora-visitou','1')}catch(e){}
   if(h==='risco'&&window.PLANO&&!PLANO.criarRisco()){location.replace('#planos');setTimeout(()=>PLANO.lista('gerador-foto'),120);return}
   if(h==='prompt'&&window.PLANO&&!PLANO.dona()){location.replace('#inicio');return}
+  if(h==='aulas'){location.replace('#aula');return}   /* a tela Vídeo-aulas saiu (pedido da Renata, 11/12): os vídeos tocam dentro de cada etapa */
   const v=VIEWS.includes(h)?h:(!h&&!visto&&window.PLANO&&!PLANO.completo()?'planos':'inicio');
   VIEWS.forEach(n=>$('#v-'+n).classList.toggle('hide',n!==v));
   
@@ -1574,7 +1575,7 @@ $('#steps').innerHTML=STEPS.map((s,i)=>`<li class="step stitch"><h3>${s.t}</h3>
  <div class="guide hide" id="guide-${i}"></div><div class="acts"><button class="guide-step" data-g="${i}">Flora, me guie</button>${s.vid?`<button class="ghost watch-step" data-v="${s.vid}">Assistir vídeo-aula</button>`:`<span class="tag">Vídeo-aula em produção</span>`}${ptOf(s.p)?`<button class="ghost pt-go" data-pt="${ptOf(s.p)}">Ver o ponto passo a passo</button>`:''}<button class="ghost say-step" data-i="${i}">Ouvir</button><button class="ghost ask-step" data-i="${i}">Perguntar à Flora</button></div></div></li>`).join('');
 $('#steps').addEventListener('change',e=>{const c=e.target.closest('[data-done]');if(!c)return;const i=+c.dataset.done;c.checked?DONE.add(i):DONE.delete(i);if(c.checked)setFlora('celebrating');queueSave();updProg()});
 updProg();
-$('#steps').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.v){openLesson(b.dataset.v);return}
+$('#steps').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.v){tocarAulaAqui(b.dataset.v,b);return}
   if(b.dataset.pt){window.JP_PONTOS&&JP_PONTOS.open(b.dataset.pt);return}
   if(b.dataset.g!==undefined){guideOpen(+b.dataset.g);return}
   if(b.dataset.ga){guideAct(+b.dataset.gi,b.dataset.ga);return}const s=STEPS[b.dataset.i];
@@ -1613,6 +1614,16 @@ let curL=AULAS[1];
 const epHTML=a=>{const lk=a.src&&window.PLANO&&!PLANO.aula(a.id);return `<li><button class="ep" data-id="${a.id}" ${a.src?'':'disabled'} aria-current="${a===curL}"><span class="n">${a.n}</span><span><b>${a.t}</b><small>${a.d}</small></span><span class="chip ${a.src&&!lk?'ok':''}${lk?' pllock':''}">${!a.src?'em produção':lk?'Plano Jardim':a.dur}</span></button></li>`};
 function renderSeries(){$('#series').innerHTML=AULAS.filter(a=>!a.grp).map(epHTML).join('');
  const jp=AULAS.filter(a=>a.grp==='jp');$('#seriesJP').innerHTML=jp.filter(a=>a.src).map(epHTML).join('');$('#seriesJPp').innerHTML=jp.filter(a=>!a.src).map(epHTML).join('')}
+/* Toca a vídeo-aula logo abaixo do botão, sem sair da página. Tocar de novo no botão fecha. */
+window.tocarAulaAqui=function(id,btn){const a=AULAS.find(x=>x.id===id);if(!a||!a.src||!btn)return;
+  if(window.PLANO&&!PLANO.aula(a.id)){PLANO.upsell('aula');return}
+  const box=btn.closest('.acts')||btn.parentElement,prox=box.nextElementSibling;
+  if(prox&&prox.classList.contains('aula-aqui')){prox.querySelector('video').pause();prox.remove();return}
+  document.querySelectorAll('.aula-aqui').forEach(f=>{f.querySelector('video').pause();f.remove()});
+  const f=document.createElement('figure');f.className='aula-aqui';f.style.cssText='margin:12px 0 0';
+  f.innerHTML=`<video controls playsinline preload="metadata" style="width:100%;max-width:420px;max-height:70vh;display:block;border-radius:14px;background:#000"></video><figcaption class="muted" style="font-size:13px;margin-top:6px"></figcaption>`;
+  const v=f.querySelector('video');v.poster=a.poster||'';v.src=a.src;f.querySelector('figcaption').textContent=a.t+' · '+a.dur;
+  box.insertAdjacentElement('afterend',f);v.play().catch(()=>{})};
 function openLesson(id,play,nav=true){if(nav)setFlora('guiding');const a=AULAS.find(x=>x.id===id);if(!a||!a.src)return;if(window.PLANO&&!PLANO.aula(a.id)){if(nav)PLANO.upsell('aula');else{const f=AULAS.find(x=>x.src&&PLANO.aula(x.id));if(f)openLesson(f.id,play,false)}return}curL=a;const v=$('#lv');if(v.getAttribute('src')!==a.src){v.poster=a.poster;v.src=a.src}
  $('#lInfo').innerHTML=`<p class="muted" style="margin:0">${a.id==='kit'?'Apresentação':a.grp==='jp'?'Kit 03 · Jardim de Pontos · preparação '+a.n.slice(1):'Aula '+a.n} · ${a.dur}</p><h3 style="font-size:26px">${a.t}</h3><p>${a.d}</p>${a.mats?`<b>Materiais</b><ul>${a.mats.map(m=>`<li>${m}</li>`).join('')}</ul>`:''}`;
  $('#lStep').classList.toggle('hide',a.step===null);renderSeries();if(nav&&location.hash!=='#aulas')location.hash='aulas';if(play)v.play().catch(()=>{})}
@@ -3900,7 +3911,7 @@ window.JP_REND = { renderizarRisco };
 
   /* ---------- navegação: lembra a última tela de cada área ---------- */
   const AREA={inicio:'inicio',trilha:'aprender',aula:'aprender',jardim:'aprender',regador:'aprender',pontos:'aprender',aulas:'aprender',tutor:'aprender',riscos:'explorar',risco:'criar',cores:'criar',ateli:'ateli',meadas:'ateli',video:'ateli',prompt:'ateli'};
-  const SUB={explorar:[['riscos','Biblioteca de riscos']],aprender:[['trilha','Trilha inicial'],['aula','Kit 01 · Acredite'],['regador','Kit 02 · Regador'],['pontos','Pontos passo a passo'],['aulas','Vídeo-aulas'],['tutor','Flora, a tutora']],criar:[['risco','Criar meu risco'],['cores','Laboratório de cores']],
+  const SUB={explorar:[['riscos','Biblioteca de riscos']],aprender:[['trilha','Trilha inicial'],['aula','Kit 01 · Acredite'],['regador','Kit 02 · Regador'],['pontos','Pontos passo a passo'],['tutor','Flora, a tutora']],criar:[['risco','Criar meu risco'],['cores','Laboratório de cores']],
              ateli:[['ateli','Meu Ateliê'],['meadas','Minhas meadas'],['sep','Ferramentas'],['video','Editor de vídeo'],['prompt','Prompt da Flora']]};
   const lastIn=get('jp-area-last',{});
   function onRoute(){
@@ -3986,7 +3997,7 @@ window.JP_REND = { renderizarRisco };
   async function renderAteli(){
     const a=A(), done=a.DONE?a.DONE.size:0, total=a.STEPS?a.STEPS.length:12, p=profile();
     $('#atSync').textContent=a.SYNC==='conta'?'Seu progresso está salvo na sua conta.':'Seu progresso está salvo neste aparelho.';
-    $('#atProg').innerHTML=`<b>Kit 01 · “Acredite no seu potencial”</b><p class="muted" style="margin:2px 0 8px">${done} de ${total} etapas concluídas</p><div class="af-bar"><i style="width:${Math.round(done/total*100)}%"></i></div><div class="acts" style="margin-top:12px"><a class="btn" href="#aula">${done?'Continuar':'Começar'}</a><a class="btn af-btn2" href="#aulas">Vídeo-aulas</a></div>`;
+    $('#atProg').innerHTML=`<b>Kit 01 · “Acredite no seu potencial”</b><p class="muted" style="margin:2px 0 8px">${done} de ${total} etapas concluídas</p><div class="af-bar"><i style="width:${Math.round(done/total*100)}%"></i></div><div class="acts" style="margin-top:12px"><a class="btn" href="#aula">${done?'Continuar':'Começar'}</a></div>`;
     const lib=L()?await L().load():[], by=id=>lib.find(x=>x.id===id);
     const fav=(L()?L().favs():[]).map(by).filter(Boolean), hist=(L()?L().history():[]).map(by).filter(Boolean).slice(0,8);
     $('#atFav').innerHTML=fav.length?fav.map(tile).join(''):'<p class="af-empty" style="grid-column:1/-1">Nenhum favorito ainda. Toque no coração ♡ de um risco para guardar aqui.</p>';
@@ -4911,8 +4922,8 @@ function htmlPonto(id){const P=PONTOS[id];
 const PG_EXTRA={margarida:'p. 25',corrente:'p. 23',paralelo:'p. 19',espinha:'p. 28',rosa:'p. 34',mosca:'p. 32'};
 function linkPonto(nome){const e=PONTO_ETAPA(nome);if(e)return `<button type="button" class="tr-link" data-ir="${e}">Aula: ${esc(NOME_ETAPA(e))}</button>`;
   const t=(nome||'').toLowerCase(), k=Object.keys(PG_EXTRA).find(x=>t.includes(x));
-  if(/rosa tecida/.test(t))return '<a class="tr-link" href="#aulas">Vídeo-aula: rosa tecida</a>';
-  if(/espinha/.test(t))return '<a class="tr-link" href="#aulas">Vídeo-aula: folhas</a>';
+  if(/rosa tecida/.test(t))return '<a class="tr-link" href="#aula">Kit 01: etapa Rosa</a>';
+  if(/espinha/.test(t))return '<a class="tr-link" href="#aula">Kit 01: etapa Folhas</a>';
   return k?`<span class="tr-novo">Ponto novo · e-book, ${PG_EXTRA[k]}</span>`:'<span class="tr-novo">Ponto novo · pergunte à Flora</span>'}
 let JD=null,RG=null;
 async function dadosJardim(){if(JD)return JD;const L=window.JP_LIB?await (JP_LIB.todos||JP_LIB.load)():[];JD=L.find(r=>r.id==='af-jardim-petalas')||L.find(r=>r.id==='jdp')||null;return JD}
@@ -5299,7 +5310,7 @@ if(!location.hash||location.hash==='#inicio')homeRender();
     bindStep();
     $('#ptBack').onclick=()=>{cur=null;$('#ptDet').classList.add('hide');$('#ptList').classList.remove('hide');list();window.scrollTo(0,0)};
     $('#ptOk').onchange=e=>{if(e.target.checked){ST.ok[p.id]=Date.now();toast('Muito bem! Ponto marcado como praticado.');try{window.setFlora&&setFlora('celebrating')}catch(x){}}else delete ST.ok[p.id];persist()};
-    if(p.vid)$('#ptVid').onclick=()=>{location.hash='aulas';setTimeout(()=>{try{openLesson(p.vid,true)}catch(e){}},80)};
+    if(p.vid)$('#ptVid').onclick=e=>window.tocarAulaAqui&&tocarAulaAqui(p.vid,e.currentTarget);
     $('#ptAsk').onclick=()=>{location.hash='tutor';setTimeout(()=>{const q=$('#q');if(q){q.value=`Estou aprendendo o ${p.nome.toLowerCase()} (passo ${step+1}: "${p.passos[step]}"). Pode me ajudar?`;q.focus()}},80)};
     $('#ptSay').onclick=()=>{try{speak(`${p.nome}. ${p.serve} ${p.passos.map((s,i)=>'Passo '+(i+1)+'. '+s).join(' ')}`)}catch(e){}};
     const nb=$('#ptNx');if(nb)nb.onclick=()=>open(P[P.indexOf(p)+1].id,true);

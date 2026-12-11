@@ -5180,6 +5180,7 @@ if(!location.hash||location.hash==='#inicio')homeRender();
    {id:'no_frances',nome:'Nó francês',grp:1,nivel:'Iniciante',cel:[2,2],
     serve:'Miolos de flor, lavandas, frutinhas, pontinhos e texturas.',
     tags:['3 fios','2 voltas na agulha','Cerca de 1,5 mm entre os nós'],eb:'p. 26',vid:'aula8',vidT:'Vídeo-aula 8: lavanda em nós franceses',
+    video:{src:'videos/ponto-no-frances.mp4',poster:'videos/ponto-no-frances.jpg',dur:'2 min 33 s',t:'Vídeo do ponto: nó francês no Jardim de Pontos, com um close no fim'},
     passos:['Saia em 1, onde você quer o nó. Segure a linha esticada com a mão que não está com a agulha e encoste a agulha na linha, deitada.',
       'Enrole a linha 2 vezes ao redor da agulha, sem soltar a linha.',
       'Levante a agulha e encoste a ponta em 2, bem pertinho de 1, a um ou dois fios da trama. Nunca no mesmo furo. Desça as voltas até o tecido.',
@@ -5197,6 +5198,7 @@ if(!location.hash||location.hash==='#inicio')homeRender();
    {id:'margarida',nome:'Pontinho pétala (margarida)',grp:2,nivel:'Iniciante',cel:[1,2],
     serve:'Pétalas e folhinhas pequenas, botões de flor e flores rápidas de 5 ou 6 pétalas.',
     tags:['2 fios','Agulha nº 6','Pétalas de 5 a 10 mm'],eb:'p. 25',vid:null,
+    video:{src:'videos/ponto-margarida.mp4',poster:'videos/ponto-margarida.jpg',dur:'1 min 21 s',t:'Vídeo do ponto: pontinho pétala no Jardim de Pontos'},
     passos:['Saia em 1, na base da pétala. Entre em 2, bem pertinho do 1, mas não no mesmo furo, e puxe só até sobrar uma alça.',
       'Saia em 3, na ponta da pétala, por dentro da alça. Puxe com delicadeza até a alça desenhar a pétala.',
       'Entre em 4, logo depois da alça, passando por cima dela: é o pontinho que prende a pétala no lugar.',
@@ -5267,6 +5269,7 @@ if(!location.hash||location.hash==='#inicio')homeRender();
       <div class="pt-head"><h2 style="margin:0">${esc(p.nome)}</h2><span class="nv nv${p.nivel==='Iniciante'?1:2}" style="display:inline-block;font-size:12px;border-radius:6px;padding:2px 8px;font-weight:600;background:${p.nivel==='Iniciante'?'#e5f0dc;color:#3f6a2c':'#f8ebcd;color:#7a5a12'}">${p.nivel}</span></div>
       <p style="margin:0">${esc(p.serve)}</p>
       <div class="pt-tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}${p.eb?`<span class="ebook">E-book Jardim de Pontos, ${esc(p.eb)}</span>`:''}</div>
+      ${p.video?`<figure class="pt-vid" style="display:block;margin:14px 0 0;padding:12px;background:#fff;border:1px solid var(--line);border-radius:18px"><video controls playsinline preload="none" poster="${esc(p.video.poster)}" src="${esc(p.video.src)}" style="width:100%;max-width:560px;aspect-ratio:1;display:block;margin:0 auto;border-radius:12px;background:#f3ece4"></video><figcaption class="muted" style="font-size:13px;margin-top:6px;text-align:center">${esc(p.video.t)} · ${esc(p.video.dur)}</figcaption></figure>`:''}
       <div class="pt-det"><div id="ptStep">${stepHTML(p)}</div>
       <div class="pt-side">
         <div class="af-card"><h3>Erros comuns</h3><ul class="pt-err">${p.erros.map(([e,f])=>`<li><b>${esc(e)}</b>${esc(f)}</li>`).join('')}</ul></div>
@@ -5274,7 +5277,7 @@ if(!location.hash||location.hash==='#inicio')homeRender();
           <label><input type="checkbox" id="ptOk" ${ST.ok[p.id]?'checked':''}> Já pratiquei este ponto</label></div>
         <div class="af-card"><h3>Como fica</h3><span class="pt-sim pt-sim-big" style="${cell(...p.cel)}" role="img" aria-label="Simulação digital do ${esc(p.nome)}"></span>
           <p class="muted" style="margin:6px 0 0;font-size:13px">Simulação digital, não é foto de peça bordada. É o mesmo desenho que o app usa nos riscos.</p></div>
-        <div class="acts">${p.vid?`<button type="button" class="ghost" id="ptVid">▶ ${esc(p.vidT)}</button>`:'<span class="pt-tags" style="margin:0"><span>Vídeo deste ponto em produção</span></span>'}
+        <div class="acts">${p.vid?`<button type="button" class="ghost" id="ptVid">▶ ${esc(p.vidT)}</button>`:p.video?'':'<span class="pt-tags" style="margin:0"><span>Vídeo deste ponto em produção</span></span>'}
           <button type="button" class="ghost" id="ptAsk">Perguntar à Flora</button><button type="button" class="ghost" id="ptSay">Ouvir</button></div>
       </div></div>
       <div id="ptPr"></div>

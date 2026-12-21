@@ -405,12 +405,12 @@
    "arquivos": {
     "pdf": "riscos/atelie/girassol-abelha.pdf",
     "previa": "riscos/atelie/girassol-abelha-b.jpg",
-    "simulacao": "riscos/atelie/girassol-abelha-s.jpg",
+    "simulacao": "riscos/atelie/girassol-abelha-r.jpg",
     "risco": "riscos/atelie/girassol-abelha-risco.png",
     "cor_preenchido": "riscos/atelie/girassol-abelha-s.jpg"
    },
    "rotulos": {
-    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    },
    "selo": "Motor novo",
@@ -4355,12 +4355,12 @@
    "arquivos": {
     "pdf": "riscos/flores/miosotis.pdf",
     "previa": "riscos/flores/miosotis-b.jpg",
-    "simulacao": "riscos/flores/miosotis-s.jpg",
+    "simulacao": "riscos/flores/miosotis-r.jpg",
     "risco": "riscos/flores/miosotis-risco.png",
     "cor_preenchido": "riscos/flores/miosotis-s.jpg"
    },
    "rotulos": {
-    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    },
    "selo": "Novo",
@@ -4436,12 +4436,12 @@
    "arquivos": {
     "pdf": "riscos/flores/papoula.pdf",
     "previa": "riscos/flores/papoula-b.jpg",
-    "simulacao": "riscos/flores/papoula-s.jpg",
+    "simulacao": "riscos/flores/papoula-r.jpg",
     "risco": "riscos/flores/papoula-risco.png",
     "cor_preenchido": "riscos/flores/papoula-s.jpg"
    },
    "rotulos": {
-    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    },
    "selo": "Novo",
@@ -4674,12 +4674,12 @@
    "arquivos": {
     "pdf": "riscos/flores/camomila.pdf",
     "previa": "riscos/flores/camomila-b.jpg",
-    "simulacao": "riscos/flores/camomila-s.jpg",
+    "simulacao": "riscos/flores/camomila-r.jpg",
     "risco": "riscos/flores/camomila-risco.png",
     "cor_preenchido": "riscos/flores/camomila-s.jpg"
    },
    "rotulos": {
-    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    },
    "selo": "Novo",
@@ -4755,12 +4755,12 @@
    "arquivos": {
     "pdf": "riscos/flores/iris.pdf",
     "previa": "riscos/flores/iris-b.jpg",
-    "simulacao": "riscos/flores/iris-s.jpg",
+    "simulacao": "riscos/flores/iris-r.jpg",
     "risco": "riscos/flores/iris-risco.png",
     "cor_preenchido": "riscos/flores/iris-s.jpg"
    },
    "rotulos": {
-    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    },
    "selo": "Novo",
@@ -4836,12 +4836,12 @@
    "arquivos": {
     "pdf": "riscos/flores/narciso.pdf",
     "previa": "riscos/flores/narciso-b.jpg",
-    "simulacao": "riscos/flores/narciso-s.jpg",
+    "simulacao": "riscos/flores/narciso-r.jpg",
     "risco": "riscos/flores/narciso-risco.png",
     "cor_preenchido": "riscos/flores/narciso-s.jpg"
    },
    "rotulos": {
-    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    },
    "selo": "Novo",
@@ -4917,12 +4917,12 @@
    "arquivos": {
     "pdf": "riscos/flores/rosa.pdf",
     "previa": "riscos/flores/rosa-b.jpg",
-    "simulacao": "riscos/flores/rosa-s.jpg",
+    "simulacao": "riscos/flores/rosa-r.jpg",
     "risco": "riscos/flores/rosa-risco.png",
     "cor_preenchido": "riscos/flores/rosa-s.jpg"
    },
    "rotulos": {
-    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    },
    "selo": "Novo",
@@ -4987,12 +4987,12 @@
    "arquivos": {
     "pdf": "riscos/composicoes/f-broto.pdf",
     "previa": "riscos/composicoes/f-broto-b.jpg",
-    "simulacao": "riscos/composicoes/f-broto-s.jpg",
+    "simulacao": "riscos/composicoes/f-broto-r.jpg",
     "risco": "riscos/composicoes/f-broto-risco.png",
     "cor_preenchido": "riscos/composicoes/f-broto-s.jpg"
    },
    "rotulos": {
-    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    },
    "selo": "Novo",
@@ -5056,12 +5056,12 @@
    "arquivos": {
     "pdf": "riscos/composicoes/f-margarida.pdf",
     "previa": "riscos/composicoes/f-margarida-b.jpg",
-    "simulacao": "riscos/composicoes/f-margarida-s.jpg",
+    "simulacao": "riscos/composicoes/f-margarida-r.jpg",
     "risco": "riscos/composicoes/f-margarida-risco.png",
     "cor_preenchido": "riscos/composicoes/f-margarida-s.jpg"
    },
    "rotulos": {
-    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    },
    "selo": "Novo",
@@ -5118,12 +5118,12 @@
    "arquivos": {
     "pdf": "riscos/composicoes/f-tulipa.pdf",
     "previa": "riscos/composicoes/f-tulipa-b.jpg",
-    "simulacao": "riscos/composicoes/f-tulipa-s.jpg",
+    "simulacao": "riscos/composicoes/f-tulipa-r.jpg",
     "risco": "riscos/composicoes/f-tulipa-risco.png",
     "cor_preenchido": "riscos/composicoes/f-tulipa-s.jpg"
    },
    "rotulos": {
-    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    },
    "selo": "Novo",
@@ -5180,12 +5180,12 @@
    "arquivos": {
     "pdf": "riscos/composicoes/f-lavanda.pdf",
     "previa": "riscos/composicoes/f-lavanda-b.jpg",
-    "simulacao": "riscos/composicoes/f-lavanda-s.jpg",
+    "simulacao": "riscos/composicoes/f-lavanda-r.jpg",
     "risco": "riscos/composicoes/f-lavanda-risco.png",
     "cor_preenchido": "riscos/composicoes/f-lavanda-s.jpg"
    },
    "rotulos": {
-    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    },
    "selo": "Novo",
@@ -5242,12 +5242,12 @@
    "arquivos": {
     "pdf": "riscos/composicoes/f-eucalipto.pdf",
     "previa": "riscos/composicoes/f-eucalipto-b.jpg",
-    "simulacao": "riscos/composicoes/f-eucalipto-s.jpg",
+    "simulacao": "riscos/composicoes/f-eucalipto-r.jpg",
     "risco": "riscos/composicoes/f-eucalipto-risco.png",
     "cor_preenchido": "riscos/composicoes/f-eucalipto-s.jpg"
    },
    "rotulos": {
-    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    },
    "selo": "Novo",
@@ -5311,12 +5311,12 @@
    "arquivos": {
     "pdf": "riscos/composicoes/f-coracao.pdf",
     "previa": "riscos/composicoes/f-coracao-b.jpg",
-    "simulacao": "riscos/composicoes/f-coracao-s.jpg",
+    "simulacao": "riscos/composicoes/f-coracao-r.jpg",
     "risco": "riscos/composicoes/f-coracao-risco.png",
     "cor_preenchido": "riscos/composicoes/f-coracao-s.jpg"
    },
    "rotulos": {
-    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    },
    "selo": "Novo",
@@ -5384,12 +5384,12 @@
    "arquivos": {
     "pdf": "riscos/composicoes/f-hibisco.pdf",
     "previa": "riscos/composicoes/f-hibisco-b.jpg",
-    "simulacao": "riscos/composicoes/f-hibisco-s.jpg",
+    "simulacao": "riscos/composicoes/f-hibisco-r.jpg",
     "risco": "riscos/composicoes/f-hibisco-risco.png",
     "cor_preenchido": "riscos/composicoes/f-hibisco-s.jpg"
    },
    "rotulos": {
-    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    },
    "selo": "Novo",
@@ -5453,12 +5453,12 @@
    "arquivos": {
     "pdf": "riscos/composicoes/f-florescer.pdf",
     "previa": "riscos/composicoes/f-florescer-b.jpg",
-    "simulacao": "riscos/composicoes/f-florescer-s.jpg",
+    "simulacao": "riscos/composicoes/f-florescer-r.jpg",
     "risco": "riscos/composicoes/f-florescer-risco.png",
     "cor_preenchido": "riscos/composicoes/f-florescer-s.jpg"
    },
    "rotulos": {
-    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    },
    "selo": "Novo",
@@ -5537,12 +5537,12 @@
    "arquivos": {
     "pdf": "riscos/composicoes/f-cacto.pdf",
     "previa": "riscos/composicoes/f-cacto-b.jpg",
-    "simulacao": "riscos/composicoes/f-cacto-s.jpg",
+    "simulacao": "riscos/composicoes/f-cacto-r.jpg",
     "risco": "riscos/composicoes/f-cacto-risco.png",
     "cor_preenchido": "riscos/composicoes/f-cacto-s.jpg"
    },
    "rotulos": {
-    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    },
    "selo": "Novo",
@@ -5621,12 +5621,12 @@
    "arquivos": {
     "pdf": "riscos/composicoes/f-regador.pdf",
     "previa": "riscos/composicoes/f-regador-b.jpg",
-    "simulacao": "riscos/composicoes/f-regador-s.jpg",
+    "simulacao": "riscos/composicoes/f-regador-r.jpg",
     "risco": "riscos/composicoes/f-regador-risco.png",
     "cor_preenchido": "riscos/composicoes/f-regador-s.jpg"
    },
    "rotulos": {
-    "sim": "Referência colorida · ilustração usada para gerar o risco",
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração",
     "risco": "Risco para transferir · baixe o PDF em tamanho real"
    },
    "selo": "Novo",
@@ -12598,7 +12598,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 20 cm, círculo-guia de 19 cm · baixe o PDF em tamanho real",
-    "sim": "Simulação digital, não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 104",
@@ -12674,7 +12674,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 20 cm, círculo-guia de 19 cm · baixe o PDF em tamanho real",
-    "sim": "Simulação digital, não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 105",
@@ -12750,7 +12750,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 20 cm, círculo-guia de 19 cm · baixe o PDF em tamanho real",
-    "sim": "Simulação digital, não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 106",
@@ -12826,7 +12826,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 20 cm, círculo-guia de 19 cm · baixe o PDF em tamanho real",
-    "sim": "Simulação digital, não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 107",
@@ -12898,7 +12898,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 20 cm, círculo-guia de 19 cm · baixe o PDF em tamanho real",
-    "sim": "Simulação digital, não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 108",
@@ -12970,7 +12970,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 20 cm, círculo-guia de 19 cm · baixe o PDF em tamanho real",
-    "sim": "Simulação digital, não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 109",
@@ -13046,7 +13046,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 20 cm, círculo-guia de 19 cm · baixe o PDF em tamanho real",
-    "sim": "Simulação digital, não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 110",
@@ -13092,7 +13092,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 20 cm, círculo-guia de 19 cm · baixe o PDF em tamanho real",
-    "sim": "Simulação digital, não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 111",
@@ -13146,7 +13146,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 20 cm, círculo-guia de 19 cm · baixe o PDF em tamanho real",
-    "sim": "Simulação digital, não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 112",
@@ -14566,7 +14566,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
-    "sim": "Estudo de cor (ilustração), não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 131",
@@ -14612,7 +14612,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
-    "sim": "Estudo de cor (ilustração), não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 132",
@@ -14666,7 +14666,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
-    "sim": "Estudo de cor (ilustração), não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 133",
@@ -14728,7 +14728,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
-    "sim": "Estudo de cor (ilustração), não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 134",
@@ -14790,7 +14790,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
-    "sim": "Estudo de cor (ilustração), não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 135",
@@ -14848,7 +14848,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
-    "sim": "Estudo de cor (ilustração), não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 136",
@@ -14906,7 +14906,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
-    "sim": "Estudo de cor (ilustração), não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 137",
@@ -14960,7 +14960,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
-    "sim": "Estudo de cor (ilustração), não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 138",
@@ -15010,7 +15010,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
-    "sim": "Estudo de cor (ilustração), não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 139",
@@ -15068,7 +15068,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
-    "sim": "Estudo de cor (ilustração), não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 140",
@@ -15126,7 +15126,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
-    "sim": "Estudo de cor (ilustração), não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 141",
@@ -15184,7 +15184,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
-    "sim": "Estudo de cor (ilustração), não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 142",
@@ -15242,7 +15242,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
-    "sim": "Estudo de cor (ilustração), não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 143",
@@ -15296,7 +15296,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
-    "sim": "Estudo de cor (ilustração), não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 144",
@@ -15350,7 +15350,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
-    "sim": "Estudo de cor (ilustração), não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 145",
@@ -15400,7 +15400,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
-    "sim": "Estudo de cor (ilustração), não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 146",
@@ -15450,7 +15450,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
-    "sim": "Estudo de cor (ilustração), não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 147",
@@ -15504,7 +15504,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
-    "sim": "Estudo de cor (ilustração), não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 148",
@@ -15558,7 +15558,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
-    "sim": "Estudo de cor (ilustração), não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 149",
@@ -15620,7 +15620,7 @@
    },
    "rotulos": {
     "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
-    "sim": "Estudo de cor (ilustração), não é foto de peça bordada"
+    "sim": "Simulação digital realista, não é foto de peça bordada · cores da ilustração"
    },
    "selo": "Novo",
    "rotulo": "Molde 150",

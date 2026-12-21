@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FloraIA · Aprenda a bordar, desacelere a mente</title>
-<meta name="claude:search" content="FloraIA, aplicativo para aprender bordado livre do zero com a Flora, professora virtual criada com IA: trilha guiada, vídeo-aulas, nove pontos passo a passo, biblioteca de riscos autorais (Composições e Ateliê Flora) e Laboratório de cores. Ofertas: Primeiro Ponto grátis, Flora Essencial (pagamento único, 12 meses) e Kit Jardim de Pontos em pré-venda. Visual de linho com rosa antigo e verde botânico.">
+<meta name="claude:search" content="FloraIA, aplicativo para aprender bordado livre do zero com a Flora, professora virtual criada com IA: trilha guiada, vídeo-aulas, nove pontos passo a passo, biblioteca de riscos autorais (150 moldes Jardim de Pontos, Composições e Ateliê Flora) e Laboratório de cores. Ofertas: Primeiro Ponto grátis, Flora Essencial (pagamento único, 12 meses) e Kit Jardim de Pontos em pré-venda. Visual de linho com rosa antigo e verde botânico.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -3677,7 +3677,7 @@ window.JP_REND = { renderizarRisco };
 /* Biblioteca de riscos: dados em riscos/biblioteca.json */
 (()=>{
   const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const CATS=['Todas','Composições','♥ Favoritos','🧵 Com minhas linhas'], NIVS=['Todos','Fácil','Intermediário','Avançado'];
+  const CATS=['Todas','Composições','Flores e folhas','Amostruários de pontos','Natal','Bichinhos e afetos','Paisagens','Frases','Contemporâneos','♥ Favoritos','🧵 Com minhas linhas'] /* seções dos 150 moldes (20/12) */, NIVS=['Todos','Fácil','Intermediário','Avançado'];
   const HEX={'verde-folha':'#6f9a52'};
   let LIB=[], ALL=[], CAPAS={}, cat='Todas', niv='Todos', q='', loaded=null;
   /* favoritos e histórico: neste aparelho e, quando há conta, também em data/users/{id}/biblioteca */
@@ -3738,7 +3738,7 @@ window.JP_REND = { renderizarRisco };
       <h2 style="margin:2px 0 6px">${esc(r.titulo)}</h2>
       <p style="margin:0 0 8px">${nv(r)} <b>Tempo:</b> ${esc(r.tempo)}</p>
       <div class="cols"><div>
-        <div class="tabs">${Object.entries(r.arquivos.preenchido?{fill:'Como pode ficar',sim:'Pontos do livro',cont:'Só contorno',cor:'Cores',risco:'Risco'}:r.colecao?{sim:'Como pode ficar',...(r.arquivos.cor_preenchido&&r.arquivos.cor_preenchido!==r.arquivos.simulacao?{cor:'Cores'}:{}),risco:'Risco'}:{sim:'Como pode ficar',cor:'Cores',risco:'Risco'}).filter(([k])=>k!=='cont'||(r.n>0&&window.JP_REND)).map(([k,t],i)=>`<button type="button" data-v="${k}" class="${i?'':'on'}">${t}</button>`).join('')}</div>
+        <div class="tabs">${Object.entries(r.arquivos.preenchido?{fill:'Como pode ficar',sim:'Pontos do livro',cont:'Só contorno',cor:'Cores',risco:'Risco'}:r.colecao?{sim:'Como pode ficar',...(r.arquivos.cor_preenchido&&r.arquivos.cor_preenchido!==r.arquivos.simulacao?{cor:'Cores'}:{}),risco:'Risco'}:{sim:'Como pode ficar',cor:'Cores',risco:'Risco'}).filter(([k])=>(k!=='cont'||(r.n>0&&window.JP_REND))&&(k!=='sim'||r.arquivos.simulacao)).map(([k,t],i)=>`<button type="button" data-v="${k}" class="${i?'':'on'}">${t}</button>`).join('')}</div>
         <div class="vis"><img id="rImg" alt=""><svg id="rSvg" class="hide" role="img" style="width:100%;display:block;aspect-ratio:1"></svg><span class="lbl" id="rLbl"></span></div>
       </div><div>
         <h3 style="margin:4px 0">Combinação de cores</h3>
@@ -3758,7 +3758,7 @@ window.JP_REND = { renderizarRisco };
       if(k==='cont'){$('#rLbl').textContent=l0;sv.setAttribute('aria-label','Só contorno: '+r.titulo);$('#rBox').querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.v===k));
         contornoDe(r).then(D=>{JP_REND.renderizarRisco(sv,D,'contorno');sv.querySelectorAll('text').forEach(t=>t.remove())}).catch(()=>{sv.classList.add('hide');im.classList.remove('hide');$('#rLbl').textContent='Não consegui montar o contorno deste risco.'});return}const l=(r.rotulos&&r.rotulos[k])||(r.colecao&&k==='sim'?'Simulação digital, não é foto de peça bordada':r.colecao&&k==='risco'?'Risco para transferir · baixe o PDF em tamanho real':VE&&k==='fill'?'Simulação digital, não é foto de peça bordada · versão enriquecida':VE&&k==='risco'?'Risco para transferir · versão enriquecida':l0);$('#rImg').src=(VE&&k==='risco')?VE.risco:(r.arquivos[f]||r.arquivos[k==='cor'?'cor':f]||(k==='sim'?r.arquivos.previa:''));$('#rImg').alt=l+': '+r.titulo;$('#rLbl').textContent=l;
       $('#rBox').querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.v===k))};
-    $('#rBox').querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>set(b.dataset.v)); set(r.arquivos.preenchido?'fill':'sim');
+    $('#rBox').querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>set(b.dataset.v)); set(r.arquivos.preenchido?'fill':r.arquivos.simulacao?'sim':'risco'); /* riscos sem estudo de cor abrem direto no Risco (20/12) */
     $('#rBox .x').onclick=close; if($('#rPdf'))$('#rPdf').onclick=()=>baixar(r); const mdBox=()=>{const el=$('#rMd');if(!el||!window.JP_MEADAS)return;const M=JP_MEADAS;
       if(!M.count()){el.innerHTML=`<p style="font-size:13px;color:#7a6654;margin:0 0 8px">Anote suas linhas em <a href="#meadas">Minhas meadas</a> para saber o que falta para este risco.</p>`;return}
       const miss=M.missing(r.cores);el.innerHTML=miss.length?`<p style="font-size:13.5px;margin:0 0 6px"><b>Faltam ${miss.length} de ${r.cores.length} cores nas suas meadas:</b></p><div class="acts" style="margin:0 0 10px">${miss.map(c=>`<button type="button" class="btn ghost" data-mdadd="${esc(c.hex)}" data-mdn="${esc(c.nome)}" style="min-height:38px;font-size:13px"><i style="width:16px;height:16px;border-radius:50%;background:${esc(c.hex)};display:inline-block;border:1px solid #0002"></i>Já tenho ${esc(c.nome)}</button>`).join('')}</div>`:
@@ -3885,7 +3885,10 @@ window.JP_REND = { renderizarRisco };
     TRI=Object.fromEntries(COMECE_LIB.filter(c=>c.etapa).map(c=>[c.id,c.etapa]));COM=new Set(COMECE_LIB.filter(c=>!c.fora).map(c=>c.id));
     ALL=L;LIB=ALL.filter(r=>!r.oculto&&(SOUDONA||!r.so_dona))}
   function load(){ if(loaded) return loaded;
-    loaded=(async()=>{try{const d=await (await fetch('riscos/biblioteca.json?v=20261210b',{cache:'no-cache'})).json(); BASE=d.riscos; aplicar(null); CAPAS=d.colecoes||{}; draw(); colecao();
+    loaded=(async()=>{try{const d=await (await fetch('riscos/biblioteca.json?v=20261220a',{cache:'no-cache'})).json();
+      /* 150 moldes (20/12): no artefato do Claude os arquivos ficam como ativos (limite de 512 arquivos por versão); na plataforma própria, são arquivos comuns */
+      if(!window.FLORA_PLATAFORMA){try{const M=await (await fetch('riscos/jardim150-ativos.json?v=20261220a')).json();for(const r of d.riscos)for(const k in r.arquivos){const v=r.arquivos[k];if(typeof v==='string'&&M[v])r.arquivos[k]=M[v]}}catch(e){}}
+      BASE=d.riscos; aplicar(null); CAPAS=d.colecoes||{}; draw(); colecao();
       (async()=>{try{if(window.claude&&claude.use){const [u,db]=await Promise.all([claude.use('user'),claude.use('db')]);SOUDONA=!!(u&&u.isOwner&&await u.isOwner());
         let c=null;if(db){try{const sn=await db.doc('conteudo/biblioteca').get();if(sn&&sn.exists)c=sn.data()}catch(e){}}
         if(c||SOUDONA){aplicar(c);draw()}}}catch(e){}})(); return LIB}
@@ -5210,6 +5213,7 @@ if(!location.hash||location.hash==='#inicio')homeRender();
     serve:'Pétalas e folhinhas pequenas, botões de flor e flores rápidas de 5 ou 6 pétalas.',
     tags:['2 fios','Agulha nº 6','Pétalas de 5 a 10 mm'],eb:'p. 25',vid:null,
     video:{src:'videos/ponto-margarida.mp4',poster:'videos/ponto-margarida.jpg',dur:'1 min 21 s',t:'Vídeo do ponto: pontinho pétala no Jardim de Pontos'},
+    video2:{src:'videos/ponto-margarida-aberta.mp4',poster:'videos/ponto-margarida-aberta.jpg',dur:'1 min 21 s',t:'Vista aberta: o mesmo ponto visto de cima, com o bastidor inteiro',ar:'16/9'}, /* IMG_3410, pedido da Renata 20/12 */
     passos:['Saia em 1, na base da pétala. Entre em 2, bem pertinho do 1, mas não no mesmo furo, e puxe só até sobrar uma alça.',
       'Saia em 3, na ponta da pétala, por dentro da alça. Puxe com delicadeza até a alça desenhar a pétala.',
       'Entre em 4, logo depois da alça, passando por cima dela: é o pontinho que prende a pétala no lugar.',
@@ -5280,7 +5284,7 @@ if(!location.hash||location.hash==='#inicio')homeRender();
       <div class="pt-head"><h2 style="margin:0">${esc(p.nome)}</h2><span class="nv nv${p.nivel==='Iniciante'?1:2}" style="display:inline-block;font-size:12px;border-radius:6px;padding:2px 8px;font-weight:600;background:${p.nivel==='Iniciante'?'#e5f0dc;color:#3f6a2c':'#f8ebcd;color:#7a5a12'}">${p.nivel}</span></div>
       <p style="margin:0">${esc(p.serve)}</p>
       <div class="pt-tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}${p.eb?`<span class="ebook">E-book Jardim de Pontos, ${esc(p.eb)}</span>`:''}</div>
-      ${p.video?`<figure class="pt-vid" style="display:block;margin:14px 0 0;padding:12px;background:#fff;border:1px solid var(--line);border-radius:18px"><video controls playsinline preload="none" poster="${esc(p.video.poster)}" src="${esc(p.video.src)}" style="width:100%;max-width:560px;aspect-ratio:1;display:block;margin:0 auto;border-radius:12px;background:#f3ece4"></video><figcaption class="muted" style="font-size:13px;margin-top:6px;text-align:center">${esc(p.video.t)} · ${esc(p.video.dur)}</figcaption></figure>`:''}
+      ${[p.video,p.video2].filter(Boolean).map(V=>`<figure class="pt-vid" style="display:block;margin:14px 0 0;padding:12px;background:#fff;border:1px solid var(--line);border-radius:18px"><video controls playsinline preload="none" poster="${esc(V.poster)}" src="${esc(V.src)}" style="width:100%;max-width:560px;aspect-ratio:${esc(V.ar||'1')};display:block;margin:0 auto;border-radius:12px;background:#f3ece4"></video><figcaption class="muted" style="font-size:13px;margin-top:6px;text-align:center">${esc(V.t)} · ${esc(V.dur)}</figcaption></figure>`).join('')}
       <div class="pt-det"><div id="ptStep">${stepHTML(p)}</div>
       <div class="pt-side">
         <div class="af-card"><h3>Erros comuns</h3><ul class="pt-err">${p.erros.map(([e,f])=>`<li><b>${esc(e)}</b>${esc(f)}</li>`).join('')}</ul></div>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Entrar · FloraIA</title><link rel="stylesheet" href="/plataforma/estilo.css"></head>
+<body><main class="wrap">
+  <p class="marca">FloraIA<small>APRENDA A BORDAR, DESACELERE A MENTE</small></p>
+  <div class="card">
+    <h1>Entrar</h1>
+    <p class="muted">Sem senha: enviamos um link para o e-mail usado na compra.</p>
+    <!--AVISO-->
+    <form id="f">
+      <label for="email">E-mail da compra</label>
+      <input id="email" type="email" autocomplete="email" required>
+      <button type="submit">Receber link de acesso</button>
+    </form>
+    <p id="msg" class="ok" hidden></p>
+    <p class="muted" style="margin-top:18px">Ainda não comprou? <a href="/comprar">Conheça o FloraIA</a></p>
+  </div>
+</main>
+<script>
+  document.getElementById('f').onsubmit = async e => {
+    e.preventDefault(); const msg = document.getElementById('msg'), b = e.target.querySelector('button');
+    b.disabled = true;
+    try {
+      const r = await fetch('/api/auth/link', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: document.getElementById('email').value }) });
+      const j = await r.json(); msg.hidden = false; msg.className = r.ok ? 'ok' : 'aviso'; msg.textContent = j.mensagem || j.erro;
+      if (j.devLink) { const a = document.createElement('a'); a.href = j.devLink; a.id = 'devLink'; a.textContent = ' [modo de desenvolvimento: entrar agora]'; msg.appendChild(a); }
+    } catch { msg.hidden = false; msg.className = 'aviso'; msg.textContent = 'Sem conexão. Tente de novo.'; }
+    b.disabled = false;
+  };
+</script></body></html>

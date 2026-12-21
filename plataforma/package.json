@@ -1,0 +1,15 @@
+{
+  "name": "atelie-flora-plataforma",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Servidor do Ateliê Flora: compra, login, acesso e o app de bordado",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "dev": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env src/server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test testes/*.test.js",
+    "liberar": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env scripts/liberar.js"
+  },
+  "dependencies": { "stripe": "^23.2.0" }
+}

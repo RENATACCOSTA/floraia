@@ -1,0 +1,404 @@
+<!-- ===== Modo de edição da dona (10/12/2026) =====
+     Só a dona vê o botão. As mudanças ficam no db (conteudo/biblioteca e conteudo/textos) e valem para todas as alunas.
+     Imagens novas vão para os assets do artefato. O JSON e o HTML publicados continuam sendo a base. -->
+<style>
+#edBtn{position:fixed;left:14px;bottom:calc(92px + env(safe-area-inset-bottom));z-index:9000;border:0;border-radius:999px;padding:10px 16px;background:#5b3b6e;color:#fff;font:600 14px/1 inherit;box-shadow:0 4px 14px rgba(60,30,70,.3);cursor:pointer}
+#edBtn.on{background:#b4547a}
+#edTxtBar{position:fixed;left:0;right:0;top:0;z-index:9001;background:#b4547a;color:#fff;padding:10px 14px;font:600 14px/1.3 inherit;display:flex;gap:10px;align-items:center;justify-content:space-between}
+#edTxtBar button{background:#fff;color:#b4547a;border:0;border-radius:999px;padding:7px 14px;font-weight:700;cursor:pointer}
+body.ed-txt [data-ed-ok]{outline:2px dashed rgba(180,84,122,.55);outline-offset:2px;cursor:text}
+#edDlg{position:fixed;inset:0;z-index:9002;background:rgba(40,28,36,.45);display:flex;align-items:flex-end;justify-content:center}
+#edDlg.hide,#edTxtBar.hide,#edBtn.hide{display:none}
+#edBox{background:#fffaf4;width:min(860px,100%);max-height:92vh;border-radius:18px 18px 0 0;display:flex;flex-direction:column;overflow:hidden;color:#3b2a20}
+@media(min-width:760px){#edDlg{align-items:center}#edBox{border-radius:18px}}
+#edBox header{display:flex;align-items:center;justify-content:space-between;padding:14px 16px 6px}
+#edBox header h2{margin:0;font-size:19px}
+#edBox .x{border:0;background:none;font-size:28px;line-height:1;cursor:pointer;color:#6b5546}
+#edTabs{display:flex;gap:6px;padding:4px 16px 10px;overflow-x:auto;flex-shrink:0}
+#edBox header,#edFoot{flex-shrink:0}
+#edTabs button{border:1px solid #e5d6c6;background:#fff;border-radius:999px;padding:7px 13px;font:600 13.5px inherit;white-space:nowrap;cursor:pointer;color:#5b4536}
+#edTabs button.on{background:#5b3b6e;color:#fff;border-color:#5b3b6e}
+#edBody{overflow:auto;padding:0 16px 12px;flex:1}
+#edFoot{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:10px 16px calc(12px + env(safe-area-inset-bottom));border-top:1px solid #eee0d2;background:#fff}
+#edFoot small{color:#7a6654}
+.edBtn{border:0;border-radius:999px;padding:10px 18px;background:#5b3b6e;color:#fff;font:700 14px inherit;cursor:pointer}
+.edBtn.ghost{background:#fff;color:#5b3b6e;border:1px solid #cdb9d8}
+.edBtn:disabled{opacity:.5;cursor:default}
+.edRow{display:grid;grid-template-columns:56px 1fr;gap:10px;align-items:start;padding:10px 0;border-bottom:1px solid #f0e4d8}
+.edRow img{width:56px;height:56px;object-fit:cover;border-radius:8px;background:#f3ece4}
+.edRow.off img{opacity:.35}
+.edF{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.edF input[type=text],.edF select,.edIn,.edTa{border:1px solid #e0cfbf;border-radius:8px;padding:7px 9px;font:14px inherit;background:#fff;color:#3b2a20;min-width:0}
+.edF input[type=text]{flex:1 1 200px}
+.edTa{width:100%;min-height:64px;box-sizing:border-box}
+.edIn{width:100%;box-sizing:border-box}
+.edMini{border:1px solid #e0cfbf;background:#fff;border-radius:8px;padding:6px 9px;cursor:pointer;font:13px inherit;color:#5b4536}
+.edChk{display:inline-flex;gap:5px;align-items:center;font-size:13.5px}
+.edMais{margin-top:6px;display:grid;gap:6px}
+.edNote{background:#f6eefa;border-radius:10px;padding:9px 12px;font-size:13.5px;margin:4px 0 10px}
+.edWarn{background:#fdf0e3;border-radius:10px;padding:9px 12px;font-size:13.5px;margin:8px 0}
+.edLbl{display:block;font-weight:700;font-size:13.5px;margin:10px 0 4px}
+.edPrev{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px;margin-top:8px}
+.edPrev figure{margin:0;text-align:center;font-size:12px;color:#7a6654}
+.edPrev img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;border:1px solid #eee0d2;border-radius:10px}
+.edCores{display:flex;flex-wrap:wrap;gap:6px}
+.edCores span{display:inline-flex;gap:4px;align-items:center;border:1px solid #eadbcc;border-radius:999px;padding:3px 8px 3px 4px;background:#fff}
+.edCores input[type=color]{width:26px;height:26px;border:0;padding:0;background:none}
+.edCores input[type=text]{width:110px;border:0;font:13px inherit}
+#edTxtEd{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom));width:min(560px,94vw);z-index:9003;background:#fff;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.25);padding:12px}
+#edTxtEd.hide,#edImgEd.hide{display:none}
+.edCardBar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;background:#f6eefa;border-radius:10px;padding:8px 10px;margin-top:12px;font-size:13px;color:#5b3b6e}
+#edImgEd{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom));width:min(560px,94vw);z-index:9003;background:#fff;border-radius:14px;box-shadow:0 10px 30px rgba(0,0,0,.25);padding:12px;color:#3b2a20}
+#edImgEd .edF{justify-content:flex-end;margin-top:8px}
+body.ed-txt img{outline:2px dashed rgba(91,59,110,.6);outline-offset:-2px;cursor:pointer}
+#edTxtEd .edF{justify-content:flex-end;margin-top:8px}
+#edAsk{position:fixed;inset:0;z-index:9010;background:rgba(40,28,36,.4);display:flex;align-items:center;justify-content:center;padding:16px}
+.edAskBox{background:#fff;border-radius:14px;padding:16px;width:min(440px,100%);color:#3b2a20;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.edAskBox p{margin:0 0 6px;font-size:15px}
+</style>
+<button id="edBtn" class="hide" type="button" aria-haspopup="dialog">✎ Editar app</button>
+<div id="edTxtBar" class="hide" role="status"><span>Toque num texto ou numa foto para mudar.</span><button type="button" id="edTxtSair">Concluir</button></div>
+<div id="edTxtEd" class="hide" role="dialog" aria-label="Editar texto">
+  <label class="edLbl" for="edTxtVal" style="margin-top:0">Texto</label>
+  <textarea id="edTxtVal" class="edTa"></textarea>
+  <div class="edF"><button type="button" class="edMini" id="edTxtVolta">Voltar ao original</button><button type="button" class="edMini" id="edTxtCan">Cancelar</button><button type="button" class="edBtn" id="edTxtOk">Salvar</button></div>
+</div>
+<div id="edImgEd" class="hide" role="dialog" aria-label="Editar foto">
+  <b>Foto</b><img id="edImgPrev" alt="" style="display:block;max-width:100%;max-height:180px;margin:8px auto;border-radius:10px">
+  <input type="file" id="edImgArq" accept="image/png,image/jpeg,image/webp">
+  <div class="edF"><button type="button" class="edMini" id="edImgVolta">Voltar à original</button><button type="button" class="edMini" id="edImgTira" style="color:#a2402a">Remover foto</button><button type="button" class="edMini" id="edImgCan">Fechar</button><button type="button" class="edBtn" id="edImgOk" disabled>Trocar foto</button></div>
+</div>
+<div id="edDlg" class="hide" role="dialog" aria-modal="true" aria-labelledby="edTit">
+  <div id="edBox">
+    <header><h2 id="edTit">Editar o FloraIA</h2><button class="x" type="button" aria-label="Fechar">×</button></header>
+    <nav id="edTabs"><button type="button" data-t="lib" class="on">Biblioteca</button><button type="button" data-t="com">Comece por aqui</button><button type="button" data-t="novo">Novo risco</button><button type="button" data-t="txt">Textos e fotos</button></nav>
+    <div id="edBody"></div>
+    <footer id="edFoot"><small id="edMsg">As mudanças valem para todas as alunas depois de salvar.</small><button type="button" class="edBtn" id="edSalvar">Salvar</button></footer>
+  </div>
+</div>
+<script id="editor-dona">
+(()=>{
+  const $=s=>document.querySelector(s), esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const toast=m=>((window.JP_APP||{}).toast||(x=>alert(x)))(m);
+  const NIVS=['Fácil','Intermediário','Avançado'];
+  let DB=null, ASSETS=null, DONA=false;
+  /* janelas próprias: o artefato roda num quadro que pode bloquear confirm() e prompt() */
+  function pergunta(texto,{campo=false,valor='',ok='Confirmar',perigo=false}={}){return new Promise(res=>{const w=document.createElement('div');w.id='edAsk';
+    w.innerHTML=`<div class="edAskBox" role="alertdialog" aria-modal="true"><p></p>${campo?'<input class="edIn" type="text">':''}<div class="edF" style="justify-content:flex-end;margin-top:10px"><button type="button" class="edMini" data-r="0">Cancelar</button><button type="button" class="edBtn" data-r="1"${perigo?' style="background:#a2402a"':''}></button></div></div>`;
+    w.querySelector('p').textContent=texto;w.querySelector('[data-r="1"]').textContent=ok;const inp=w.querySelector('input');if(inp)inp.value=valor;document.body.appendChild(w);(inp||w.querySelector('[data-r="1"]')).focus();
+    const fim=r=>{w.remove();res(r)};w.querySelector('[data-r="0"]').onclick=()=>fim(campo?null:false);w.querySelector('[data-r="1"]').onclick=()=>fim(campo?inp.value:true);
+    if(inp)inp.onkeydown=ev=>{if(ev.key==='Enter')fim(inp.value)}})}
+
+  /* ---------- Textos editados: valem para todo mundo ---------- */
+  let TX={}, REV={};               /* original -> novo; novo -> original */
+  const norm=s=>s.replace(/\s+/g,' ').trim();
+  const PULA=new Set(['SCRIPT','STYLE','TEXTAREA','INPUT','SELECT','OPTION','SVG','CODE','PRE']);
+  function trocaNo(n){const v=n.nodeValue;if(!v||v.length>600)return;const k=norm(v);if(!k)return;const novo=TX[k];if(novo!=null&&novo!==k){const ini=v.match(/^\s*/)[0],fim=v.match(/\s*$/)[0];n.nodeValue=ini+novo+fim}}
+  function varre(raiz){if(!Object.keys(TX).length||!raiz)return;if(raiz.nodeType===3){trocaNo(raiz);return}if(raiz.nodeType!==1||PULA.has(raiz.nodeName)||raiz.closest&&raiz.closest('#edDlg,#edTxtEd'))return;
+    const w=document.createTreeWalker(raiz,NodeFilter.SHOW_TEXT,{acceptNode:n=>{const p=n.parentElement;return !p||PULA.has(p.nodeName)||p.closest('#edDlg,#edTxtEd')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT}});
+    let n;while((n=w.nextNode()))trocaNo(n)}
+  let fila=new Set(), agendado=false;
+  const obs=new MutationObserver(ms=>{if(!Object.keys(TX).length&&!Object.keys(IMG).length)return;for(const m of ms){if(m.type==='characterData'||m.type==='attributes')fila.add(m.target);else m.addedNodes.forEach(n=>fila.add(n))}
+    if(!agendado){agendado=true;requestAnimationFrame(()=>{agendado=false;obs.disconnect();const f=[...fila];fila.clear();f.forEach(n=>{varre(n);varreImg(n)});liga()})}});
+  const liga=()=>obs.observe(document.body,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:['src']});
+  /* Fotos trocadas ou removidas pela dona: chave = endereço original da imagem */
+  let IMG={};
+  const chaveImg=el=>{if(el.dataset.edOrig)return el.dataset.edOrig;const a=el.getAttribute('src')||'';return a.replace(/^https?:\/\/[^/]+\//,'').replace(/^\.?\//,'').split('?')[0]};
+  function trocaImg(el){if(el.nodeName!=='IMG'||el.closest('#edDlg,#edImgEd'))return;const k=chaveImg(el);if(!k)return;const v=IMG[k];
+    if(v===undefined){if(el.dataset.edOrig){el.dataset.edVolta='1'}return}
+    if(!el.dataset.edOrig)el.dataset.edOrig=k;
+    if(v===''){if(el.style.display!=='none'){el.dataset.edDisp=el.style.display||'';el.style.display='none'}return}
+    if(el.style.display==='none'&&el.dataset.edDisp!==undefined)el.style.display=el.dataset.edDisp;
+    if(el.getAttribute('src')!==v){el.removeAttribute('srcset');el.setAttribute('src',v)}}
+  function varreImg(raiz){if(!Object.keys(IMG).length||!raiz||raiz.nodeType!==1)return;if(raiz.nodeName==='IMG')trocaImg(raiz);raiz.querySelectorAll&&raiz.querySelectorAll('img').forEach(trocaImg)}
+  function usaFotos(t){IMG={};if(t&&typeof t==='object')for(const [k,v] of Object.entries(t))if(typeof k==='string'&&k.length<=300&&typeof v==='string'&&(v===''||/^\/_blob\/[\w-]+$/.test(v)))IMG[k]=v;
+    obs.disconnect();varreImg(document.body);liga()}
+  function usaTextos(t){TX={};REV={};if(t&&typeof t==='object')for(const [k,v] of Object.entries(t))if(typeof k==='string'&&typeof v==='string'&&k.length<=600&&v.length<=600){TX[k]=v;REV[v]=k}
+    obs.disconnect();varre(document.body);liga()}
+  liga();
+
+  /* ---------- Início: db, dona, assets ---------- */
+  (async()=>{try{if(!(window.claude&&claude.use))return;const [db,user]=await Promise.all([claude.use('db'),claude.use('user')]);DB=db;
+    if(db){try{const sn=await db.doc('conteudo/textos').get();if(sn&&sn.exists){const dd=sn.data()||{};usaTextos(dd.t);usaFotos(dd.img)}}catch(e){}}
+    DONA=!!(user&&user.isOwner&&await user.isOwner());if(!DONA||!db)return;
+    $('#edBtn').classList.remove('hide');ASSETS=await claude.use('assets').catch(()=>null)}catch(e){}})();
+
+  /* ---------- Painel ---------- */
+  let aba='lib', C=null, BASE=[], sujo=false, busca='', filtroOcultos=false, verExcluidos=false;
+  const msg=(m,erro)=>{const e=$('#edMsg');e.textContent=m;e.style.color=erro?'#a2402a':''};
+  const marca=()=>{sujo=true;msg('Há mudanças não salvas.')};
+  async function abrir(){if(!window.JP_LIB){toast('A biblioteca ainda está carregando.');return}
+    BASE=await JP_LIB.base();const e=JP_LIB.edicoes();C=JSON.parse(JSON.stringify(e||{}));C.itens=C.itens||{};C.novos=C.novos||[];
+    if(!Array.isArray(C.comece))C.comece=JP_LIB.comece().filter(c=>!c.fora).map(c=>({id:c.id,t:c.t,sub:c.sub}));
+    sujo=false;msg('As mudanças valem para todas as alunas depois de salvar.');$('#edDlg').classList.remove('hide');document.body.style.overflow='hidden';desenha()}
+  async function fechar(){if(sujo&&!await pergunta('Sair sem salvar as mudanças?',{ok:'Sair'}))return;$('#edDlg').classList.add('hide');document.body.style.overflow=''}
+  $('#edBtn').onclick=abrir;$('#edBox .x').onclick=fechar;
+  $('#edDlg').addEventListener('click',e=>{if(e.target.id==='edDlg')fechar()});
+  $('#edTabs').onclick=e=>{const b=e.target.closest('[data-t]');if(!b)return;aba=b.dataset.t;document.querySelectorAll('#edTabs button').forEach(x=>x.classList.toggle('on',x===b));desenha()};
+
+  const todos=()=>{const L=BASE.map(r=>({...r,_novo:false}));for(const o of C.novos)L.push({...o,_novo:true});return L};
+  const val=(r,k)=>{const o=r._novo?r:(C.itens[r.id]||{});return o[k]!=null&&o[k]!==''?o[k]:r[k]};
+  const setv=(r,k,v)=>{if(r._novo){const o=C.novos.find(x=>x.id===r.id);if(o)o[k]=v}else{const o=C.itens[r.id]=C.itens[r.id]||{};if(v===r[k]||(v===''&&k!=='oculto'))delete o[k];else o[k]=v;if(!Object.keys(o).length)delete C.itens[r.id]}marca()};
+  const ordemAtual=()=>{const L=todos();const ord=Array.isArray(C.ordem)?C.ordem:[];const pos=new Map(ord.map((id,i)=>[id,i]));return L.map((r,i)=>[r,pos.has(r.id)?pos.get(r.id):1e4+i]).sort((a,b)=>a[1]-b[1]).map(x=>x[0])};
+  const secoes=()=>{const s=new Set(['Ateliê Flora','Composições']);todos().forEach(r=>{const c=val(r,'categoria');if(c)s.add(c)});return [...s]};
+
+  function desenha(){const B=$('#edBody');$('#edSalvar').classList.toggle('hide',aba==='txt');$('#edSalvar').textContent=aba==='novo'?'Publicar risco':'Salvar';
+    if(aba==='lib')return desLib(B);if(aba==='com')return desCom(B);if(aba==='novo')return desNovo(B);desTxt(B)}
+
+  /* Biblioteca */
+  function desLib(B){const L=ordemAtual(), secs=secoes();
+    const exc=r=>!r._novo&&!!(C.itens[r.id]||{}).excluido, nEx=L.filter(exc).length;
+    const vis=L.filter(r=>(verExcluidos?exc(r):!exc(r))&&(!filtroOcultos||val(r,'oculto'))&&(!busca||(val(r,'titulo')||'').toLowerCase().includes(busca.toLowerCase())));
+    const posDe=id=>L.filter(x=>!exc(x)).findIndex(x=>x.id===id)+1, total=L.filter(x=>!exc(x)).length;
+    B.innerHTML=`<div class="edF" style="justify-content:space-between;margin:2px 0 8px"><button type="button" class="edBtn" id="edIncluir">+ Incluir riscos</button><small style="color:#7a6654">${total} riscos</small></div>
+      <p class="edNote">Mude nome, nível e seção. Use as setas para mover (⤒ topo, ⤓ fim, ou <b>Posição</b> para ir a um número). <b>Na biblioteca</b> desmarcado esconde o risco; <b>Excluir</b> tira o risco do app, e dá para restaurar depois.</p>
+      <div class="edF" style="margin-bottom:6px"><input type="text" id="edBusca" placeholder="Buscar risco" value="${esc(busca)}"><label class="edChk"><input type="checkbox" id="edSoOc" ${filtroOcultos?'checked':''}> Só os escondidos</label>${nEx||verExcluidos?`<label class="edChk"><input type="checkbox" id="edVerEx" ${verExcluidos?'checked':''}> Ver excluídos (${nEx})</label>`:''}</div>
+      <div id="edLista">${vis.map(r=>{const oc=!!val(r,'oculto');return `<div class="edRow ${oc?'off':''}" data-id="${esc(r.id)}"><img src="${esc((r.arquivos||{}).previa_preenchido||(r.arquivos||{}).previa||'')}" alt="" loading="lazy">
+        <div><div class="edF"><input type="text" data-k="titulo" value="${esc(val(r,'titulo'))}" aria-label="Nome do risco">
+          <select data-k="nivel" aria-label="Nível">${NIVS.map(n=>`<option ${val(r,'nivel')===n?'selected':''}>${n}</option>`).join('')}</select>
+          <select data-k="categoria" aria-label="Seção">${secs.map(n=>`<option ${val(r,'categoria')===n?'selected':''}>${esc(n)}</option>`).join('')}<option value="__nova">Nova seção…</option></select></div>
+          ${exc(r)?`<div class="edF" style="margin-top:6px"><small style="color:#a2402a">Excluído</small><button type="button" class="edMini" data-a="restaura">Restaurar</button></div>`:`<div class="edF" style="margin-top:6px"><label class="edChk"><input type="checkbox" data-k="mostra" ${oc?'':'checked'}> Na biblioteca</label>
+          <small style="color:#7a6654">nº ${posDe(r.id)}</small><button type="button" class="edMini" data-a="topo" aria-label="Mover para o topo">⤒</button><button type="button" class="edMini" data-a="sobe" aria-label="Subir">↑</button><button type="button" class="edMini" data-a="desce" aria-label="Descer">↓</button><button type="button" class="edMini" data-a="fim" aria-label="Mover para o fim">⤓</button><button type="button" class="edMini" data-a="pos">Posição</button>
+          <button type="button" class="edMini" data-a="mais">Mais</button><button type="button" class="edMini" data-a="apaga" style="color:#a2402a">Excluir</button>`}${(C.comece||[]).some(c=>c.id===r.id)?'<small style="color:#5b3b6e">· Comece por aqui</small>':''}</div>
+          <div class="edMais hide"><input class="edIn" data-k="tempo" placeholder="Tempo (ex.: 2 a 3 h)" value="${esc(val(r,'tempo')||'')}"><textarea class="edTa" data-k="dica" placeholder="Dica">${esc(val(r,'dica')||'')}</textarea>
+            <div class="edF"><button type="button" class="edMini" data-up="foto">Trocar foto</button><button type="button" class="edMini" data-up="risco">Trocar risco</button><button type="button" class="edMini" data-up="pdf">Trocar PDF</button></div></div></div></div>`}).join('')||'<p>Nenhum risco encontrado.</p>'}</div>`;
+    $('#edBusca').oninput=e=>{busca=e.target.value;const p=e.target.selectionStart;desLib(B);const n=$('#edBusca');n.focus();n.setSelectionRange(p,p)};
+    $('#edSoOc').onchange=e=>{filtroOcultos=e.target.checked;desLib(B)};
+    const ve=$('#edVerEx');if(ve)ve.onchange=e=>{verExcluidos=e.target.checked;desLib(B)};
+    $('#edIncluir').onclick=()=>{aba='novo';document.querySelectorAll('#edTabs button').forEach(x=>x.classList.toggle('on',x.dataset.t==='novo'));desenha()};
+    /* move dentro da lista visível (sem excluídos); os excluídos ficam no fim da ordem */
+    const mover=(id,n)=>{const O=ordemAtual(),v=O.filter(x=>!exc(x)).map(x=>x.id),ex=O.filter(exc).map(x=>x.id);const i=v.indexOf(id);if(i<0)return;v.splice(i,1);v.splice(Math.max(0,Math.min(n,v.length)),0,id);C.ordem=[...v,...ex];marca();desLib(B)};
+    B.querySelectorAll('.edRow').forEach(row=>{const r=todos().find(x=>x.id===row.dataset.id);
+      row.querySelectorAll('[data-k]').forEach(el=>el.onchange=async()=>{const k=el.dataset.k;
+        if(k==='mostra'){setv(r,'oculto',!el.checked);row.classList.toggle('off',!el.checked);return}
+        if(k==='categoria'&&el.value==='__nova'){const n=((await pergunta('Nome da nova seção:',{campo:true,ok:'Criar'}))||'').trim().slice(0,40);if(!n){el.value=val(r,'categoria');return}setv(r,'categoria',n);desLib(B);return}
+        setv(r,k,el.value.trim())});
+      const on=(a,f)=>{const b=row.querySelector('[data-a='+a+']');if(b)b.onclick=f};
+      on('mais',()=>row.querySelector('.edMais').classList.toggle('hide'));
+      row.querySelectorAll('[data-up]').forEach(b=>b.onclick=()=>{if(sujo){msg('Salve as outras mudanças antes de trocar arquivos.',1);return}const t=b.dataset.up;seletor(t==='pdf'?'application/pdf':'image/png,image/jpeg,image/webp',async f=>{b.disabled=true;try{if(await trocaArq(r.id,t==='pdf'?'risco':t,f)){BASE=await JP_LIB.base();desLib(B)}}catch(x){msg('Não consegui enviar.',1)}b.disabled=false})});
+      const p0=posDe(r.id)-1;
+      on('sobe',()=>{if(p0>0)mover(r.id,p0-1)});on('desce',()=>{if(p0<total-1)mover(r.id,p0+1)});
+      on('topo',()=>mover(r.id,0));on('fim',()=>mover(r.id,1e6));
+      on('pos',async()=>{const n=parseInt(await pergunta('Mover para qual posição? (1 a '+total+')',{campo:true,valor:String(p0+1),ok:'Mover'}),10);if(n>=1&&n<=total)mover(r.id,n-1)});
+      on('restaura',()=>{const o=C.itens[r.id]||{};delete o.excluido;if(!Object.keys(o).length)delete C.itens[r.id];marca();desLib(B)});
+      on('apaga',async()=>{if(r._novo){if(!await pergunta('Excluir "'+val(r,'titulo')+'"? Este risco foi incluído por você e será apagado de vez.',{ok:'Excluir',perigo:true}))return;C.novos=C.novos.filter(x=>x.id!==r.id)}
+        else{if(!await pergunta('Excluir "'+val(r,'titulo')+'" do app? As alunas deixam de ver. Você pode restaurar em "Ver excluídos".',{ok:'Excluir',perigo:true}))return;const o=C.itens[r.id]=C.itens[r.id]||{};o.excluido=true}
+        C.comece=(C.comece||[]).filter(c=>c.id!==r.id);marca();desLib(B)})})}
+
+  /* Comece por aqui */
+  function desCom(B){const L=todos().filter(r=>!val(r,'oculto'));const nome=id=>{const r=L.find(x=>x.id===id)||todos().find(x=>x.id===id);return r?val(r,'titulo'):id};
+    B.innerHTML=`<p class="edNote">Escolha quais riscos aparecem no topo da biblioteca, em que ordem, e o texto de cada botão. O Kit 03 · Jardim de Pontos e o Kit 02 · Regador florido continuam abrindo a Trilha.</p>
+      ${C.comece.map((c,i)=>`<div class="edRow" data-i="${i}"><img src="${esc(((todos().find(x=>x.id===c.id)||{}).arquivos||{}).previa||'')}" alt="">
+        <div><small style="color:#7a6654">${esc(nome(c.id))}</small><input class="edIn" data-k="t" value="${esc(c.t)}" placeholder="Título do botão" style="margin:4px 0"><input class="edIn" data-k="sub" value="${esc(c.sub)}" placeholder="Frase curta">
+        <div class="edF" style="margin-top:6px"><button type="button" class="edMini" data-a="sobe">↑</button><button type="button" class="edMini" data-a="desce">↓</button><button type="button" class="edMini" data-a="tira" style="color:#a2402a">Tirar</button></div></div></div>`).join('')||'<p>Nenhum projeto no Comece por aqui. A seção some da biblioteca.</p>'}
+      <label class="edLbl" for="edAddCom">Adicionar um risco</label><div class="edF"><select id="edAddCom" class="edIn" style="flex:1"><option value="">Escolha…</option>${L.filter(r=>!C.comece.some(c=>c.id===r.id)).map(r=>`<option value="${esc(r.id)}">${esc(val(r,'titulo'))}</option>`).join('')}</select><button type="button" class="edMini" id="edAddOk">Adicionar</button></div>`;
+    B.querySelectorAll('.edRow').forEach(row=>{const i=+row.dataset.i,c=C.comece[i];
+      row.querySelectorAll('[data-k]').forEach(el=>el.onchange=()=>{c[el.dataset.k]=el.value.trim();marca()});
+      row.querySelector('[data-a=tira]').onclick=()=>{C.comece.splice(i,1);marca();desCom(B)};
+      row.querySelectorAll('[data-a=sobe],[data-a=desce]').forEach(b=>b.onclick=()=>{const j=i+(b.dataset.a==='sobe'?-1:1);if(j<0||j>=C.comece.length)return;[C.comece[i],C.comece[j]]=[C.comece[j],C.comece[i]];marca();desCom(B)})});
+    $('#edAddOk').onclick=()=>{const id=$('#edAddCom').value;if(!id||C.comece.length>=8)return;C.comece.push({id,t:'Projeto '+(C.comece.length+1)+' · '+nome(id),sub:''});marca();desCom(B)}}
+
+  /* Novo risco */
+  let NV=null;
+  const nvVazio=()=>({titulo:'',categoria:'Composições',nivel:'Fácil',tempo:'',dica:'',elementos:'',cores:[],ilu:null,riscoArq:null,pdfArq:null,risco:null,previa:null,auto:true,orig:null,corte:0});
+  function desNovo(B){NV=NV||nvVazio();const secs=secoes();
+    if(!ASSETS){B.innerHTML='<p class="edWarn">O envio de imagens não está disponível nesta tela. Abra o app no claude.ai para criar um risco novo.</p>';return}
+    B.innerHTML=`<p class="edNote">Envie a sua ilustração colorida. O app gera o card, a referência colorida e, se o desenho tiver contorno preto, o risco e o PDF em A4. Confira o risco antes de publicar.</p>
+      <div class="edWarn"><b>Várias de uma vez:</b> escolha a seção e o nível abaixo e envie as ilustrações juntas. Cada uma vira um risco com o nome do arquivo; depois você ajusta nome e ficha na aba Biblioteca.<br><input type="file" id="nvVarias" accept="image/png,image/jpeg,image/webp" multiple style="margin-top:6px"></div>
+      <label class="edLbl" for="nvIlu">Ou uma ilustração, com ficha completa (PNG ou JPG)</label><input type="file" id="nvIlu" accept="image/png,image/jpeg,image/webp">
+      <div class="edF" style="margin-top:6px"><label class="edChk"><input type="checkbox" id="nvAuto" ${NV.auto?'checked':''}> Gerar o risco a partir do contorno preto</label></div>
+      <div id="nvManual" class="${NV.auto?'hide':''}"><label class="edLbl" for="nvRisco">Imagem do risco (opcional)</label><input type="file" id="nvRisco" accept="image/png,image/jpeg"></div>
+      <label class="edLbl" for="nvPdf">PDF pronto (opcional, substitui o PDF gerado)</label><input type="file" id="nvPdf" accept="application/pdf">
+      ${NV.orig?`<label class="edLbl" for="nvCorte">Cortar embaixo (tira legenda ou guia de cores): <span id="nvCorteV">${NV.corte}%</span></label><input type="range" id="nvCorte" min="0" max="45" step="1" value="${NV.corte}" style="width:100%">`:''}
+      <div class="edPrev" id="nvPrev">${NV.previa?`<figure><img src="${NV.previa}" alt="Card"><figcaption>Card</figcaption></figure>`:''}${NV.risco?`<figure><img src="${NV.risco}" alt="Risco"><figcaption>Risco</figcaption></figure>`:''}</div>
+      <label class="edLbl" for="nvTit">Nome</label><input class="edIn" id="nvTit" value="${esc(NV.titulo)}" placeholder="Ex.: Árvore da vida">
+      <div class="edF" style="margin-top:8px"><select id="nvSec" class="edIn" style="flex:1" aria-label="Seção">${secs.map(n=>`<option ${NV.categoria===n?'selected':''}>${esc(n)}</option>`).join('')}<option value="__nova">Nova seção…</option></select>
+        <select id="nvNiv" class="edIn" style="flex:1" aria-label="Nível">${NIVS.map(n=>`<option ${NV.nivel===n?'selected':''}>${n}</option>`).join('')}</select></div>
+      <label class="edLbl" for="nvTempo">Tempo estimado</label><input class="edIn" id="nvTempo" value="${esc(NV.tempo)}" placeholder="Ex.: 3 a 4 h (estimativa)">
+      <label class="edLbl">Cores (saem da ilustração; mude nome e cor se quiser)</label><div class="edCores" id="nvCores">${NV.cores.map((c,i)=>`<span><input type="color" data-i="${i}" value="${c.hex}"><input type="text" data-i="${i}" value="${esc(c.nome)}" aria-label="Nome da cor"><button type="button" class="edMini" data-x="${i}" aria-label="Tirar cor">×</button></span>`).join('')||'<small>Envie a ilustração para ver as cores.</small>'}</div>
+      <label class="edLbl" for="nvEl">Elementos e pontos (um por linha: elemento; ponto; cor; fios)</label><textarea class="edTa" id="nvEl" placeholder="Tronco; ponto cheio; marrom; 2 fios">${esc(NV.elementos)}</textarea>
+      <label class="edLbl" for="nvDica">Dica</label><textarea class="edTa" id="nvDica">${esc(NV.dica)}</textarea>`;
+    const bind=(id,k)=>$(id).oninput=e=>{NV[k]=e.target.value};
+    bind('#nvTit','titulo');bind('#nvTempo','tempo');bind('#nvEl','elementos');bind('#nvDica','dica');
+    $('#nvNiv').onchange=e=>NV.nivel=e.target.value;
+    $('#nvSec').onchange=async e=>{if(e.target.value==='__nova'){const n=((await pergunta('Nome da nova seção:',{campo:true,ok:'Criar'}))||'').trim().slice(0,40);if(n)NV.categoria=n;desNovo(B)}else NV.categoria=e.target.value};
+    $('#nvAuto').onchange=async e=>{NV.auto=e.target.checked;$('#nvManual').classList.toggle('hide',NV.auto);if(NV.auto&&NV.ilu){NV.risco=await gerarRisco(NV.ilu);desNovo(B)}};
+    const refaz=async()=>{NV.ilu=recorta(NV.orig,NV.corte);NV.previa=card(NV.ilu);NV.cores=coresDe(NV.ilu);if(NV.auto&&!NV.riscoArq)NV.risco=await gerarRisco(NV.ilu)};
+    $('#nvIlu').onchange=async e=>{const f=e.target.files[0];if(!f)return;msg('Lendo a ilustração…');try{NV.orig=await carrega(f);NV.corte=0;await refaz();msg('Confira o card e o risco abaixo.')}catch(x){msg('Não consegui ler essa imagem.',1)}desNovo(B)};
+    const cr=$('#nvCorte');if(cr){cr.oninput=()=>$('#nvCorteV').textContent=cr.value+'%';cr.onchange=async()=>{NV.corte=+cr.value;msg('Refazendo…');await refaz();msg('Confira o card e o risco abaixo.');desNovo(B)}}
+    $('#nvVarias').onchange=async e=>{const fs=[...e.target.files].slice(0,30);if(!fs.length)return;
+      if(!await pergunta('Publicar '+fs.length+' risco(s) em "'+NV.categoria+'", nível '+NV.nivel+'?',{ok:'Publicar'})){e.target.value='';return}
+      const b=$('#edSalvar');b.disabled=true;let ok=0;
+      for(const [i,f] of fs.entries()){msg('Publicando '+(i+1)+' de '+fs.length+'…');try{const im=await carrega(f);const prev=card(im),risco=await gerarRisco(im),nome=f.name.replace(/\.[^.]+$/,'').replace(/[-_]+/g,' ').trim().slice(0,80)||'Risco novo';
+        const arq={previa:await sobe(await blobDe(prev)),simulacao:await sobe(await blobDe(quadrado(im,1000,40).toDataURL('image/jpeg',.88))),risco:await sobe(await blobDe(risco))};arq.pdf=await sobe(await pdfDe(risco,nome));
+        const nid='ed-'+Date.now().toString(36)+i;C.novos.push({id:nid,titulo:nome.charAt(0).toUpperCase()+nome.slice(1),categoria:NV.categoria,nivel:NV.nivel,tempo:'',dica:'',elementos:[],cores:coresDe(im),arquivos:arq,criado:new Date().toISOString()});naSequencia(nid,NV.categoria);ok++}catch(x){}}
+      try{const doc={itens:C.itens,novos:C.novos,comece:C.comece,atualizado:new Date().toISOString()};if(Array.isArray(C.ordem))doc.ordem=C.ordem;await DB.doc('conteudo/biblioteca').set(doc);JP_LIB.reaplicar(doc);sujo=false;
+        toast(ok+' risco(s) publicado(s).');aba='lib';document.querySelectorAll('#edTabs button').forEach(x=>x.classList.toggle('on',x.dataset.t==='lib'));desenha();msg(ok+' de '+fs.length+' publicados. Confira os riscos e ajuste as fichas.',ok<fs.length)}
+      catch(x){msg('Não consegui salvar: '+((x&&x.message)||'tente de novo')+'.',1)}b.disabled=false};
+    $('#nvRisco').onchange=async e=>{const f=e.target.files[0];if(!f)return;NV.riscoArq=f;NV.risco=URL.createObjectURL(f);desNovo(B)};
+    $('#nvPdf').onchange=e=>{NV.pdfArq=e.target.files[0]||null};
+    B.querySelectorAll('#nvCores input').forEach(el=>el.oninput=()=>{const c=NV.cores[+el.dataset.i];if(el.type==='color')c.hex=el.value;else c.nome=el.value});
+    B.querySelectorAll('#nvCores [data-x]').forEach(b=>b.onclick=()=>{NV.cores.splice(+b.dataset.x,1);desNovo(B)})}
+
+  const carrega=f=>new Promise((ok,no)=>{const im=new Image();im.onload=()=>ok(im);im.onerror=no;im.src=URL.createObjectURL(f)});
+  function recorta(im,pct){const h=Math.max(1,Math.round(im.height*(1-pct/100)));const c=tela(im.width,h);c.getContext('2d').drawImage(im,0,0);return c}
+  function tela(w,h){const c=document.createElement('canvas');c.width=w;c.height=h;return c}
+  function quadrado(im,lado,marg){const c=tela(lado,lado),x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,lado,lado);const k=Math.min((lado-2*marg)/im.width,(lado-2*marg)/im.height);const w=im.width*k,h=im.height*k;x.drawImage(im,(lado-w)/2,(lado-h)/2,w,h);return c}
+  /* Card no layout da biblioteca: ilustração sobre tecido, dentro do bastidor de madeira clara, fundo creme (mesmo desenho de cartao.py) */
+  function card(im){const N=480,c=N/2,Rin=N*.462,ring=N*.028;
+    const k0=Math.min(1,1200/Math.max(im.width,im.height)),sw=Math.round(im.width*k0),sh=Math.round(im.height*k0),s=tela(sw,sh),sx=s.getContext('2d');sx.fillStyle='#fff';sx.fillRect(0,0,sw,sh);sx.drawImage(im,0,0,sw,sh);
+    const sd=sx.getImageData(0,0,sw,sh).data;let x0=sw,x1=0,y0=sh,y1=0;
+    for(let y=0;y<sh;y++)for(let x=0;x<sw;x++){const q=(y*sw+x)*4;if(Math.min(sd[q],sd[q+1],sd[q+2])<235){if(x<x0)x0=x;if(x>x1)x1=x;if(y<y0)y0=y;if(y>y1)y1=y}}
+    if(x1<x0){x0=0;y0=0;x1=sw-1;y1=sh-1}const w=x1-x0+1,h=y1-y0+1,D=Rin*2*.86;let k=D/Math.hypot(w,h)*1.18;k=Math.min(k,D/Math.max(w,h));
+    const nw=Math.round(w*k),nh=Math.round(h*k),L=tela(N,N),lx=L.getContext('2d');lx.fillStyle='#fff';lx.fillRect(0,0,N,N);lx.imageSmoothingQuality='high';lx.drawImage(s,x0,y0,w,h,(N-nw)/2,(N-nh)/2,nw,nh);
+    const ly=lx.getImageData(0,0,N,N).data,o=tela(N,N),ox=o.getContext('2d'),O=ox.createImageData(N,N),od=O.data;let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647-.5};
+    for(let y=0;y<N;y++)for(let x=0;x<N;x++){const q=(y*N+x)*4,d=Math.hypot(x-c,y-c);let r,g,b;
+      if(d<=Rin){const wv=(Math.sin(x/2.6*Math.PI)**2+Math.sin(y/2.6*Math.PI)**2)*.5,f=.96+.04*wv,n=rnd()*2.5,m=d>N*.45?1:0;
+        r=(241*f+n)*(m?1:ly[q]/255);g=(233*f+n)*(m?1:ly[q+1]/255);b=(216*f+n)*(m?1:ly[q+2]/255);const sh2=1-.16*Math.max(0,Math.min(1,1-(Rin-d)/(N*.02)));r*=sh2;g*=sh2;b*=sh2}
+      else if(d<Rin+ring){const rr=(d-Rin)/ring,f=.86+.2*Math.cos((rr-.4)*Math.PI);r=222*f;g=190*f;b=140*f}
+      else{const n=rnd()*2.4;r=243+n;g=236+n;b=226+n;if(d<Rin+ring+N*.012){const f=.9+.1*((d-Rin-ring)/(N*.012));r*=f;g*=f;b*=f}}
+      od[q]=r;od[q+1]=g;od[q+2]=b;od[q+3]=255}
+    ox.putImageData(O,0,0);const top=c-Rin-ring;ox.fillStyle='rgb(196,164,104)';ox.fillRect(c-N*.03,top-N*.035,N*.06,N*.035+2);ox.fillStyle='rgb(170,138,80)';ox.fillRect(c-N*.045,top-N*.022,N*.09,N*.012);
+    return o.toDataURL('image/jpeg',.88)}
+  /* risco novo entra logo depois do último risco da mesma seção */
+  function naSequencia(id,cat){const O=ordemAtual().map(x=>x.id).filter(x=>x!==id);const T=todos();let pos=-1;O.forEach((x,i)=>{const r=T.find(t=>t.id===x);if(r&&val(r,'categoria')===cat)pos=i});O.splice(pos<0?O.length:pos+1,0,id);C.ordem=O}
+  function coresDe(im){const c=quadrado(im,120,0),d=c.getContext('2d').getImageData(0,0,120,120).data,h=new Map();
+    for(let i=0;i<d.length;i+=4){const r=d[i],g=d[i+1],b=d[i+2],mx=Math.max(r,g,b),mn=Math.min(r,g,b);if(mx-mn<22)continue;if(mx<70)continue;const k=(r>>5)+','+(g>>5)+','+(b>>5);const o=h.get(k)||{n:0,r:0,g:0,b:0};o.n++;o.r+=r;o.g+=g;o.b+=b;h.set(k,o)}
+    const L=[...h.values()].sort((a,b)=>b.n-a.n),out=[];
+    for(const o of L){const r=o.r/o.n|0,g=o.g/o.n|0,b=o.b/o.n|0;if(o.n<25)break;if(out.some(c=>Math.abs(c.r-r)+Math.abs(c.g-g)+Math.abs(c.b-b)<70))continue;out.push({r,g,b});if(out.length>=8)break}
+    return out.map((c,i)=>({nome:'cor '+(i+1),hex:'#'+[c.r,c.g,c.b].map(v=>v.toString(16).padStart(2,'0')).join('')}))}
+  /* Risco automático: só os pixels quase pretos (o contorno), afinados, num círculo de bastidor, 1200 px */
+  /* k-médias nas cores da própria imagem (amostra), com o branco do fundo fixo; centros parecidos se juntam */
+  function paleta(d){const A=[];for(let i=0;i<d.length;i+=4*37){const r=d[i],g=d[i+1],b=d[i+2];if(Math.min(r,g,b)>238)continue;A.push([r,g,b])}
+    if(!A.length)return [[255,255,255]];let K=Math.min(12,A.length),C=[];for(let k=0;k<K;k++)C.push(A[Math.floor((k+.5)*A.length/K)].slice());
+    for(let it=0;it<12;it++){const S=C.map(()=>[0,0,0,0]);for(const a of A){let bk=0,bd=1e9;for(let k=0;k<K;k++){const c=C[k],dd=(a[0]-c[0])**2+(a[1]-c[1])**2+(a[2]-c[2])**2;if(dd<bd){bd=dd;bk=k}}const s=S[bk];s[0]+=a[0];s[1]+=a[1];s[2]+=a[2];s[3]++}
+      C=S.filter(s=>s[3]>A.length*0.004).map(s=>[s[0]/s[3],s[1]/s[3],s[2]/s[3]]);K=C.length}
+    const out=[[255,255,255]];for(const c of C){if(out.some(o=>Math.hypot(o[0]-c[0],o[1]-c[1],o[2]-c[2])<34))continue;out.push(c)}return out}
+  /* Sem contorno preto (ilustração em cores chapadas): o risco sai das bordas entre as áreas de cor */
+  function bordasDeCor(d,L,pal){const n=L*L,lab=new Uint8Array(n);
+    for(let p=0,i=0;p<n;p++,i+=4){let bk=0,bd=1e9;for(let k=0;k<pal.length;k++){const c=pal[k],dd=(d[i]-c[0])**2+(d[i+1]-c[1])**2+(d[i+2]-c[2])**2;if(dd<bd){bd=dd;bk=k}}lab[p]=bk}
+    for(let it=0;it<2;it++){const cp=lab.slice();for(let y=1;y<L-1;y++)for(let x=1;x<L-1;x++){const p=y*L+x,cnt=new Uint8Array(pal.length);let best=cp[p],bc=0;
+      for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){const v=cp[p+dy*L+dx];if(++cnt[v]>bc){bc=cnt[v];best=v}}lab[p]=bc>=5?best:cp[p]}}
+    /* manchas pequenas (antisserrilhado, cores parecidas) viram a cor vizinha */
+    const comp=new Int32Array(n).fill(-1),fila=new Int32Array(n),MIN=Math.round(n*0.00004);
+    for(let s0=0;s0<n;s0++){if(comp[s0]>=0)continue;let h=0,t=0;fila[t++]=s0;comp[s0]=s0;const v=lab[s0];let viz=-1;
+      while(h<t){const p=fila[h++],x=p%L;for(const q of [x>0?p-1:-1,x<L-1?p+1:-1,p-L,p+L]){if(q<0||q>=n)continue;if(lab[q]===v){if(comp[q]<0){comp[q]=s0;fila[t++]=q}}else if(viz<0)viz=lab[q]}}
+      if(t<MIN&&viz>=0)for(let k=0;k<t;k++)lab[fila[k]]=viz}
+    const m=new Uint8Array(n);for(let y=0;y<L-1;y++)for(let x=0;x<L-1;x++){const p=y*L+x;if(lab[p]!==lab[p+1]||lab[p]!==lab[p+L])m[p]=1}
+    /* engrossa 1 px e afina: vira uma linha só */
+    const g=new Uint8Array(n);for(let y=1;y<L-1;y++)for(let x=1;x<L-1;x++){const p=y*L+x;if(m[p]||m[p-1]||m[p+1]||m[p-L]||m[p+L])g[p]=1}return g}
+  async function gerarRisco(im){const L=1200,c=quadrado(im,L,150),x=c.getContext('2d'),D=x.getImageData(0,0,L,L),d=D.data;
+    let m=new Uint8Array(L*L),esc=0,cor=0;for(let i=0,p=0;i<d.length;i+=4,p++){const mx=Math.max(d[i],d[i+1],d[i+2]),mn=Math.min(d[i],d[i+1],d[i+2]);if(mx<75){m[p]=1;esc++}else if(mn<235)cor++}
+    if(esc<0.03*(esc+cor)){m=bordasDeCor(d,L,paleta(d))}
+    afina(m,L,L);
+    const o=tela(L,L),y=o.getContext('2d');y.fillStyle='#fff';y.fillRect(0,0,L,L);const E=y.getImageData(0,0,L,L),e=E.data;
+    for(let p=0;p<m.length;p++)if(m[p]){const px=p%L,py=p/L|0;for(let dy=-1;dy<=1;dy++)for(let dx=-1;dx<=1;dx++){const q=((py+dy)*L+px+dx)*4;if(q>=0&&q<e.length){e[q]=e[q+1]=e[q+2]=25}}}
+    y.putImageData(E,0,0);y.strokeStyle='#222';y.lineWidth=2;y.beginPath();y.arc(L/2,L/2,L/2-24,0,Math.PI*2);y.stroke();return o.toDataURL('image/png')}
+  function afina(m,W,H){/* Zhang-Suen */let mud=true;const idx=(x,y)=>y*W+x;const del=[];
+    while(mud){mud=false;for(let pass=0;pass<2;pass++){del.length=0;
+      for(let y=1;y<H-1;y++)for(let x=1;x<W-1;x++){const p=idx(x,y);if(!m[p])continue;
+        const p2=m[p-W],p3=m[p-W+1],p4=m[p+1],p5=m[p+W+1],p6=m[p+W],p7=m[p+W-1],p8=m[p-1],p9=m[p-W-1];
+        const B=p2+p3+p4+p5+p6+p7+p8+p9;if(B<2||B>6)continue;
+        const A=(!p2&&p3)+(!p3&&p4)+(!p4&&p5)+(!p5&&p6)+(!p6&&p7)+(!p7&&p8)+(!p8&&p9)+(!p9&&p2);if(A!==1)continue;
+        if(pass===0?(p2*p4*p6||p4*p6*p8):(p2*p4*p8||p2*p6*p8))continue;del.push(p)}
+      if(del.length){mud=true;for(const p of del)m[p]=0}}}}
+  /* PDF A4 com o risco em JPEG, 18 cm, título e régua de 5 cm */
+  function latin1(s){return s.normalize('NFC').replace(/[^\x20-\xff]/g,'?').replace(/[\\()]/g,'\\$&')}
+  async function pdfDe(dataUrl,titulo){const im=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=no;i.src=dataUrl});
+    const c=tela(im.width,im.height),x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0);
+    const jpg=Uint8Array.from(atob(c.toDataURL('image/jpeg',.92).split(',')[1]),ch=>ch.charCodeAt(0));
+    /* o círculo do risco gerado (raio L/2-24 numa imagem de L px) fica com 145 mm, como nos outros moldes (bastidor de 15 cm) */
+    const cm=28.3465,lado=14.5*cm*im.width/(im.width-48),X=(595.28-lado)/2,Y=(841.89-lado)/2-20,CX=595.28/2,CY=Y+lado/2,R=7.25*cm,K=.5523*R;
+    const conteudo=`BT /F1 16 Tf 56 790 Td (${latin1(titulo)}) Tj ET BT /F1 9 Tf 56 772 Td (${latin1('FloraIA · Jardim de Pontos · imprima em escala 100% e confira a régua de 5 cm')}) Tj ET q ${lado.toFixed(2)} 0 0 ${lado.toFixed(2)} ${X.toFixed(2)} ${Y.toFixed(2)} cm /Im1 Do Q 0.6 w ${(CX+R).toFixed(2)} ${CY.toFixed(2)} m ${(CX+R).toFixed(2)} ${(CY+K).toFixed(2)} ${(CX+K).toFixed(2)} ${(CY+R).toFixed(2)} ${CX.toFixed(2)} ${(CY+R).toFixed(2)} c ${(CX-K).toFixed(2)} ${(CY+R).toFixed(2)} ${(CX-R).toFixed(2)} ${(CY+K).toFixed(2)} ${(CX-R).toFixed(2)} ${CY.toFixed(2)} c ${(CX-R).toFixed(2)} ${(CY-K).toFixed(2)} ${(CX-K).toFixed(2)} ${(CY-R).toFixed(2)} ${CX.toFixed(2)} ${(CY-R).toFixed(2)} c ${(CX+K).toFixed(2)} ${(CY-R).toFixed(2)} ${(CX+R).toFixed(2)} ${(CY-K).toFixed(2)} ${(CX+R).toFixed(2)} ${CY.toFixed(2)} c S 0.6 w 56 60 m ${(56+5*cm).toFixed(2)} 60 l S 56 56 m 56 64 l S ${(56+5*cm).toFixed(2)} 56 m ${(56+5*cm).toFixed(2)} 64 l S BT /F1 8 Tf 56 44 Td (${latin1('Confira: esta régua deve medir 5 cm. Bastidor de 15 cm.')}) Tj ET`;
+    const enc=new TextEncoder(),partes=[],offs=[];let tam=0;const add=b=>{const u=typeof b==='string'?Uint8Array.from(b,ch=>ch.charCodeAt(0)&255):b;partes.push(u);tam+=u.length};
+    add('%PDF-1.4\n%\xe2\xe3\xcf\xd3\n');
+    const obj=(n,s,bin)=>{offs[n]=tam;add(n+' 0 obj\n');add(s);if(bin){add(bin);add('\nendstream')}add('\nendobj\n')};
+    obj(1,'<< /Type /Catalog /Pages 2 0 R >>');obj(2,'<< /Type /Pages /Kids [3 0 R] /Count 1 >>');
+    obj(3,'<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 5 0 R >> /XObject << /Im1 6 0 R >> >> /Contents 4 0 R >>');
+    const cb=Uint8Array.from(conteudo,ch=>ch.charCodeAt(0)&255);obj(4,'<< /Length '+cb.length+' >>\nstream\n',cb);
+    obj(5,'<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>');
+    obj(6,`<< /Type /XObject /Subtype /Image /Width ${c.width} /Height ${c.height} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length ${jpg.length} >>\nstream\n`,jpg);
+    const xref=tam;let t='xref\n0 7\n0000000000 65535 f \n';for(let n=1;n<=6;n++)t+=String(offs[n]).padStart(10,'0')+' 00000 n \n';
+    add(t+'trailer\n<< /Size 7 /Root 1 0 R >>\nstartxref\n'+xref+'\n%%EOF\n');return new Blob(partes,{type:'application/pdf'})}
+  const blobDe=async u=>{const [h,d]=u.split(',');const bin=atob(d);const a=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)a[i]=bin.charCodeAt(i);return new Blob([a],{type:(h.match(/data:([^;]+)/)||[])[1]||'application/octet-stream'})};
+  async function sobe(b){const a=await ASSETS.upload(b);return '/_blob/'+a.id}
+  async function publicaNovo(){if(!NV||!NV.ilu){msg('Envie a ilustração primeiro.',1);return false}if(!NV.titulo.trim()){msg('Dê um nome ao risco.',1);return false}
+    msg('Enviando imagens…');
+    const id='ed-'+Date.now().toString(36);
+    const sim=quadrado(NV.ilu,1000,40).toDataURL('image/jpeg',.88);
+    const arq={previa:await sobe(await blobDe(NV.previa)),simulacao:await sobe(await blobDe(sim))};
+    if(NV.risco){arq.risco=await sobe(NV.riscoArq||await blobDe(NV.risco));arq.pdf=await sobe(NV.pdfArq||await pdfDe(NV.risco,NV.titulo.trim()))}else if(NV.pdfArq)arq.pdf=await sobe(NV.pdfArq);
+    const el=NV.elementos.split('\n').map(l=>l.split(';').map(x=>x.trim())).filter(p=>p[0]).map(([nome,ponto='',cor='',fios='2 fios'])=>({nome,ponto,cor,fios}));
+    C.novos.push({id,titulo:NV.titulo.trim(),categoria:NV.categoria,nivel:NV.nivel,tempo:NV.tempo.trim(),dica:NV.dica.trim(),elementos:el,cores:NV.cores,arquivos:arq,criado:new Date().toISOString()});naSequencia(id,NV.categoria);
+    return id}
+
+  /* Textos */
+  function desTxt(B){const ks=Object.keys(TX);
+    const fs=Object.keys(IMG);
+    B.innerHTML=`<p class="edNote">Toque em <b>Editar na tela</b> e depois no texto ou na foto que quer mudar. Uma foto pode ser trocada por outra enviada por você ou removida. A mudança vale para todas as alunas.</p>
+      <button type="button" class="edBtn" id="edTxtGo">Editar na tela</button>
+      <label class="edLbl">Fotos trocadas ou removidas (${fs.length})</label>
+      ${fs.map(k=>`<div class="edRow" style="grid-template-columns:56px 1fr auto"><img src="${esc(k)}" alt=""><div><small style="color:#7a6654">${IMG[k]===''?'Removida':'Trocada'}</small></div><button type="button" class="edMini" data-f="${esc(k)}">Voltar à original</button></div>`).join('')||'<p>Nenhuma ainda.</p>'}
+      <label class="edLbl">Textos já mudados (${ks.length})</label>
+      ${ks.map(k=>`<div class="edRow" style="grid-template-columns:1fr auto"><div><small style="color:#7a6654;text-decoration:line-through">${esc(k)}</small><div>${esc(TX[k])}</div></div><button type="button" class="edMini" data-k="${esc(k)}">Desfazer</button></div>`).join('')||'<p>Nenhum ainda.</p>'}`;
+    $('#edTxtGo').onclick=async()=>{if(sujo&&!await pergunta('Há mudanças não salvas na biblioteca. Continuar sem salvar?',{ok:'Continuar'}))return;sujo=false;$('#edDlg').classList.add('hide');document.body.style.overflow='';modoTexto(true)};
+    B.querySelectorAll('[data-k]').forEach(b=>b.onclick=async()=>{const k=b.dataset.k;const t={...TX};delete t[k];if(await salvaTextos(t)){desfazTela(k);desTxt(B)}});
+    B.querySelectorAll('[data-f]').forEach(b=>b.onclick=async()=>{const k=b.dataset.f;const t={...IMG};delete t[k];if(await salvaFotos(t)){document.querySelectorAll('img').forEach(el=>{if(el.dataset.edOrig===k){el.setAttribute('src',k);if(el.dataset.edDisp!==undefined){el.style.display=el.dataset.edDisp;delete el.dataset.edDisp}delete el.dataset.edOrig}});desTxt(B)}})}
+  function desfazTela(orig){const novo=TX[orig];usaTextos({...TX,[orig]:undefined});if(novo==null)return;
+    const w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;while((n=w.nextNode()))if(norm(n.nodeValue)===novo)n.nodeValue=n.nodeValue.replace(novo,orig)}
+  async function salvaTextos(t){try{const limpo={};for(const [k,v] of Object.entries(t))if(v!=null)limpo[k]=v;await DB.doc('conteudo/textos').set({t:limpo,img:IMG,atualizado:new Date().toISOString()});usaTextos(limpo);toast('Texto salvo para todas as alunas.');return true}
+    catch(e){toast('Não consegui salvar o texto. Tente de novo.');return false}}
+  let alvo=null, alvoOrig='';
+  const folha=el=>el&&el.nodeType===1&&!el.closest('#edDlg,#edTxtEd,#edTxtBar,#edBtn,input,textarea,select')&&[...el.childNodes].length&&[...el.childNodes].every(n=>n.nodeType===3||(n.nodeType===1&&/^(B|I|EM|STRONG|SMALL|BR|SPAN|IMG)$/.test(n.nodeName)&&!n.children.length))&&norm(el.textContent).length>0&&norm(el.textContent).length<=600;
+  let imgAlvo=null,imgArq=null;
+  async function salvaFotos(novo){try{const limpo={};for(const [k,v] of Object.entries(novo))if(v!=null)limpo[k]=v;await DB.doc('conteudo/textos').set({t:TX,img:limpo,atualizado:new Date().toISOString()});usaFotos(limpo);return true}
+    catch(e){toast('Não consegui salvar a foto. Tente de novo.');return false}}
+  function abreFoto(el){imgAlvo=el;imgArq=null;$('#edImgPrev').src=el.currentSrc||el.src;$('#edImgArq').value='';$('#edImgOk').disabled=true;$('#edImgEd').classList.remove('hide')}
+  $('#edImgArq').onchange=e=>{imgArq=e.target.files[0]||null;$('#edImgOk').disabled=!imgArq||!ASSETS;if(imgArq)$('#edImgPrev').src=URL.createObjectURL(imgArq);if(!ASSETS)toast('O envio de fotos não está disponível nesta tela.')};
+  $('#edImgCan').onclick=()=>$('#edImgEd').classList.add('hide');
+  $('#edImgOk').onclick=async()=>{if(!imgAlvo||!imgArq)return;const b=$('#edImgOk');b.disabled=true;try{const k=chaveImg(imgAlvo);const url=await sobe(imgArq);if(await salvaFotos({...IMG,[k]:url}))toast('Foto trocada para todas as alunas.');$('#edImgEd').classList.add('hide')}catch(x){toast('Não consegui enviar a foto.')}b.disabled=false};
+  $('#edImgTira').onclick=async()=>{if(!imgAlvo)return;if(!await pergunta('Remover esta foto do app? Dá para trazer de volta em Editar app › Textos e fotos.',{ok:'Remover',perigo:true}))return;const k=chaveImg(imgAlvo);if(await salvaFotos({...IMG,[k]:''}))toast('Foto removida.');$('#edImgEd').classList.add('hide')};
+  $('#edImgVolta').onclick=async()=>{if(!imgAlvo)return;const k=chaveImg(imgAlvo);const t={...IMG};delete t[k];if(await salvaFotos(t)){document.querySelectorAll('img').forEach(el=>{if(el.dataset.edOrig===k){el.setAttribute('src',k);if(el.dataset.edDisp!==undefined){el.style.display=el.dataset.edDisp;delete el.dataset.edDisp}delete el.dataset.edOrig}});toast('Foto original de volta.')}$('#edImgEd').classList.add('hide')};
+  function clique(e){if(!document.body.classList.contains('ed-txt'))return;if(e.target.closest('#edTxtBar,#edTxtEd,#edImgEd,#edAsk'))return;
+    const im=e.target.nodeName==='IMG'?e.target:null;if(im){e.preventDefault();e.stopPropagation();abreFoto(im);return}
+    let el=e.target;while(el&&el!==document.body&&!folha(el))el=el.parentElement;if(!el||el===document.body)return;
+    if(el.closest('#edTxtBar,#edTxtEd'))return;e.preventDefault();e.stopPropagation();
+    const atual=norm(el.textContent);alvo=el;alvoOrig=REV[atual]||atual;$('#edTxtVal').value=atual;$('#edTxtEd').classList.remove('hide');$('#edTxtVal').focus()}
+  function modoTexto(on){document.body.classList.toggle('ed-txt',on);$('#edTxtBar').classList.toggle('hide',!on);$('#edBtn').classList.toggle('hide',on);if(!on){$('#edTxtEd').classList.add('hide');$('#edImgEd').classList.add('hide')}}
+  document.addEventListener('click',clique,true);
+  $('#edTxtSair').onclick=()=>modoTexto(false);
+  $('#edTxtCan').onclick=()=>$('#edTxtEd').classList.add('hide');
+  $('#edTxtVolta').onclick=async()=>{const t={...TX};delete t[alvoOrig];if(await salvaTextos(t))desfazTela(alvoOrig);$('#edTxtEd').classList.add('hide')};
+  $('#edTxtOk').onclick=async()=>{const v=norm($('#edTxtVal').value);if(!v){toast('O texto não pode ficar vazio.');return}const t={...TX};if(v===alvoOrig)delete t[alvoOrig];else t[alvoOrig]=v;
+    if(alvo&&await salvaTextos(t)){for(const n of alvo.childNodes)if(n.nodeType===3&&norm(n.nodeValue)){n.nodeValue=v;break}}$('#edTxtEd').classList.add('hide')};
+
+  /* Trocar a foto ou o risco de um risco já publicado (botões no cartão aberto e em Mais) */
+  const lerUrl=f=>new Promise((ok,no)=>{const r=new FileReader();r.onload=()=>ok(r.result);r.onerror=no;r.readAsDataURL(f)});
+  async function trocaArq(id,tipo,file){if(!ASSETS||!DB){toast('O envio não está disponível nesta tela.');return false}
+    const base=await JP_LIB.base(),e=JSON.parse(JSON.stringify(JP_LIB.edicoes()||{}));e.itens=e.itens||{};e.novos=e.novos||[];
+    const novo=e.novos.find(x=>x.id===id),orig=base.find(x=>x.id===id);if(!novo&&!orig)return false;
+    const arq={};toast(tipo==='foto'?'Enviando a foto…':'Enviando o risco…');
+    if(tipo==='foto'){const im=await carrega(file);const prev=await sobe(await blobDe(card(im))),sim=await sobe(await blobDe(quadrado(im,1000,40).toDataURL('image/jpeg',.88)));
+      Object.assign(arq,{previa:prev,simulacao:sim,cor_preenchido:sim});if(orig&&orig.arquivos.previa_preenchido)arq.previa_preenchido=prev;if(orig&&orig.arquivos.preenchido)arq.preenchido=sim}
+    else if(/pdf/.test(file.type))arq.pdf=await sobe(file);
+    else{const u=await lerUrl(file);arq.risco=await sobe(file);const tit=(novo||orig).titulo;arq.pdf=await sobe(await pdfDe(u,tit))}
+    if(novo)novo.arquivos={...novo.arquivos,...arq};else{const o=e.itens[id]=e.itens[id]||{};o.arquivos={...(o.arquivos||{}),...arq}}
+    e.atualizado=new Date().toISOString();await DB.doc('conteudo/biblioteca').set(e);JP_LIB.reaplicar(e);
+    if(C){C.itens=e.itens;C.novos=e.novos}toast(tipo==='foto'?'Foto trocada para todas as alunas.':'Risco trocado para todas as alunas.');return true}
+  function seletor(accept,fn){const i=document.createElement('input');i.type='file';i.accept=accept;i.onchange=()=>{const f=i.files[0];if(f)fn(f)};i.click()}
+  window.JP_EDIT={noCard(r,box){if(!DONA||!box)return;const d=document.createElement('div');d.className='edCardBar';
+    d.innerHTML='<b>Só você vê:</b><button type="button" class="edMini" data-t="foto">Trocar foto</button><button type="button" class="edMini" data-t="risco">Trocar risco</button><button type="button" class="edMini" data-t="pdf">Trocar PDF</button>';
+    const acts=box.querySelector('.acts');(acts||box).insertAdjacentElement(acts?'beforebegin':'beforeend',d);
+    d.querySelectorAll('button').forEach(b=>b.onclick=()=>seletor(b.dataset.t==='pdf'?'application/pdf':'image/png,image/jpeg,image/webp',async f=>{b.disabled=true;try{if(await trocaArq(r.id,b.dataset.t==='pdf'?'risco':b.dataset.t,f))JP_LIB.open(r.id)}catch(x){toast('Não consegui enviar. Tente de novo.')}b.disabled=false}))}};
+
+  /* Salvar biblioteca / comece / novo */
+  $('#edSalvar').onclick=async()=>{const b=$('#edSalvar');b.disabled=true;
+    try{let novoId=null;if(aba==='novo'){novoId=await publicaNovo();if(!novoId){b.disabled=false;return}}
+      const doc={itens:C.itens,novos:C.novos,comece:C.comece,atualizado:new Date().toISOString()};if(Array.isArray(C.ordem))doc.ordem=C.ordem;
+      await DB.doc('conteudo/biblioteca').set(doc);JP_LIB.reaplicar(doc);sujo=false;
+      if(novoId){NV=null;msg('Risco publicado. Ele já aparece na biblioteca.');aba='lib';document.querySelectorAll('#edTabs button').forEach(x=>x.classList.toggle('on',x.dataset.t==='lib'));desenha()}else msg('Salvo. As alunas já veem as mudanças.');
+      toast('Mudanças salvas.')}
+    catch(e){msg('Não consegui salvar: '+((e&&e.message)||'tente de novo')+'.',1)}
+    b.disabled=false;b.textContent='Salvar'};
+})();
+</script>

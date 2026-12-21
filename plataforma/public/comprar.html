@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{PRODUTO_NOME}}</title><link rel="stylesheet" href="/plataforma/estilo.css"></head>
+<body><main class="wrap">
+  <p class="marca">FloraIA<small>APRENDA A BORDAR, DESACELERE A MENTE</small></p>
+  <div class="card">
+    <h1>Aprenda a bordar e desacelere a mente</h1>
+    <ul>
+      <li>11 riscos autorais selecionados do livro Jardim de Pontos, nos níveis fácil, intermediário e avançado, e o mostruário Jardim dos Pontos</li>
+      <li>Laboratório de cores: teste combinações em cada parte do desenho</li>
+      <li>Molde em PDF A4 no tamanho real, com régua para conferir a impressão</li>
+      <li>Aulas em vídeo e passo a passo</li>
+    </ul>
+    <p class="preco">{{PRODUTO_PRECO}}</p>
+    <p class="muted">Pagamento único. O acesso é liberado assim que o pagamento é confirmado, e o link chega no seu e-mail.</p>
+    <label for="email">Seu e-mail</label>
+    <input id="email" type="email" autocomplete="email" placeholder="voce@exemplo.com">
+    <button id="comprar" type="button">Comprar e acessar</button>
+    <p id="msg" class="aviso" hidden></p>
+    <p class="muted" style="margin-top:18px">Já comprou? <a href="/entrar">Entrar com seu e-mail</a></p>
+  </div>
+  <p id="semAcesso" class="aviso" hidden>A conta <b>{{SEM_ACESSO}}</b> ainda não tem acesso. Se você já pagou, aguarde a confirmação ou fale com o ateliê.</p>
+  <p id="cancel" class="aviso" hidden>O pagamento foi cancelado. Nada foi cobrado.</p>
+</main>
+<script>
+  const q = new URLSearchParams(location.search);
+  if ('{{SEM_ACESSO}}') document.getElementById('semAcesso').hidden = false;
+  if (q.get('cancelado')) document.getElementById('cancel').hidden = false;
+  document.getElementById('comprar').onclick = async e => {
+    const b = e.target, msg = document.getElementById('msg'), email = document.getElementById('email').value.trim();
+    if (!/^\S+@\S+\.\S+$/.test(email)) { msg.hidden = false; msg.textContent = 'Digite seu e-mail para receber o acesso.'; return; }
+    b.disabled = true; b.textContent = 'Abrindo o pagamento…';
+    try {
+      const r = await fetch('/api/checkout', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email }) });
+      const j = await r.json(); if (!r.ok) throw new Error(j.erro);
+      location.href = j.url;
+    } catch (err) { msg.hidden = false; msg.textContent = err.message || 'Não foi possível abrir o pagamento.'; b.disabled = false; b.textContent = 'Comprar e acessar'; }
+  };
+</script></body></html>

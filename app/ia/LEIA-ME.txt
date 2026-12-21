@@ -19,3 +19,12 @@ face-api.js, face/
 
 neural-worker.mjs
   Código do Jardim de Pontos: roda o modelo num Web Worker para não travar a tela.
+
+traco-fino-teed.onnx (motor "Traço fino com detalhes")
+  TEED, Tiny and Efficient Edge Detector: Xavier Soria, Yachuan Li, Mohammad Rouhani e Angel D. Sappa,
+  ICCV 2023 Workshops. Código e pesos (checkpoints/BIPED/7/7_model.pth): github.com/xavysp/TEED,
+  licença MIT (LICENSE-teed.txt). 58 mil parâmetros, 250 KB.
+  Exportado para ONNX pelo Jardim de Pontos com o pré-processamento dentro do modelo: entrada RGB 0-255,
+  troca para BGR, subtração da média do treino, média das 4 saídas e sigmoide. A saída é recalibrada
+  (1 - limite((e - 0,35) / 0,5)) para seguir a mesma convenção do modelo de contorno: 1 = papel, 0 = traço.
+  SHA-256 do .onnx: 589df4e16d605cc3f1899ad7ae3fe0630b8b44b59562ceaf46ef397af1022a4f

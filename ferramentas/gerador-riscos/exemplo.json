@@ -1,0 +1,29 @@
+{
+  "titulo": "Tulipa com duas folhas",
+  "viewBox": [0, 0, 1000, 1000],
+  "diametroCm": 15,
+  "pecas": [
+    {"id": "folha-esquerda", "nome": "Folha da esquerda", "tipo": "regiao",
+     "d": "M495 770 C430 730 372 650 352 560 C420 590 478 668 495 770 Z",
+     "cor": "#5F8F4E", "cheio": "espinha-de-peixe", "contorno": "haste"},
+    {"id": "folha-direita", "nome": "Folha da direita", "tipo": "regiao",
+     "d": "M505 720 C548 690 606 632 640 575 C590 588 528 640 505 720 Z",
+     "cor": "#6E9C55", "cheio": "espinha-de-peixe", "contorno": "haste"},
+    {"id": "caule", "nome": "Caule", "tipo": "linha",
+     "d": "M500 505 C494 600 506 700 500 820",
+     "cor": "#4F7A3E", "cheio": "haste", "contorno": "haste"},
+    {"id": "petala-esquerda", "nome": "Pétala da esquerda", "tipo": "regiao",
+     "d": "M432 432 C384 410 362 340 382 288 C422 308 452 338 468 362 C448 382 434 404 432 432 Z",
+     "cor": "#D9707F", "cheio": "longo-e-curto", "contorno": "atras"},
+    {"id": "petala-direita", "nome": "Pétala da direita", "tipo": "regiao",
+     "d": "M568 432 C616 410 638 340 618 288 C578 308 548 338 532 362 C552 382 566 404 568 432 Z",
+     "cor": "#D9707F", "cheio": "longo-e-curto", "contorno": "atras"},
+    {"id": "petala-central", "nome": "Pétala do meio", "tipo": "regiao",
+     "d": "M500 248 C560 282 590 362 568 432 L432 432 C410 362 440 282 500 248 Z",
+     "risco": "M432 432 C410 362 440 282 500 248 C560 282 590 362 568 432",
+     "cor": "#E58A96", "cheio": "longo-e-curto", "contorno": "atras"},
+    {"id": "base-flor", "nome": "Base da flor", "tipo": "regiao",
+     "d": "M432 432 C442 480 470 505 500 505 C530 505 558 480 568 432 Z",
+     "cor": "#C95E6E", "cheio": "longo-e-curto", "contorno": "atras"}
+  ]
+}

@@ -1,0 +1,106 @@
+{
+ "atualizado": "2026-12-10T17:05:00.000Z",
+ "comece": [],
+ "itens": {
+  "af-gatinhos": {
+   "excluido": true
+  },
+  "af-jardim-petalas": {
+   "excluido": true
+  },
+  "af-mar-surf": {
+   "excluido": true
+  },
+  "af-prado-abelha": {
+   "excluido": true
+  },
+  "af-regador": {
+   "excluido": true
+  },
+  "af-trio-tulipas": {
+   "excluido": true
+  },
+  "cb-i01": {
+   "excluido": true
+  },
+  "cf-arvore": {
+   "excluido": true
+  },
+  "fl-margarida": {
+   "excluido": true
+  },
+  "fl-tulipa": {
+   "excluido": true
+  },
+  "jp-44": {
+   "excluido": true
+  },
+  "jp-52": {
+   "excluido": true
+  },
+  "jp-63": {
+   "excluido": true
+  },
+  "jp-66": {
+   "excluido": true
+  },
+  "jp-70": {
+   "excluido": true
+  },
+  "jp-72": {
+   "excluido": true
+  }
+ },
+ "novos": [
+  {
+   "arquivos": {
+    "pdf": "/_blob/8dff8569fd1fc4369639861cd834c332",
+    "previa": "/_blob/64319ce128037e1dd6dd0863c7cdac76",
+    "risco": "/_blob/b41277da81745d71e0846411a00e1b21",
+    "simulacao": "/_blob/9b7d80e6464312ef1ea620f2f2883a52"
+   },
+   "categoria": "Composições",
+   "cores": [
+    {
+     "hex": "#ebad28",
+     "nome": "cor 1"
+    },
+    {
+     "hex": "#f9a3b2",
+     "nome": "cor 2"
+    },
+    {
+     "hex": "#910d36",
+     "nome": "cor 3"
+    },
+    {
+     "hex": "#a87cc4",
+     "nome": "cor 4"
+    },
+    {
+     "hex": "#f36157",
+     "nome": "cor 5"
+    },
+    {
+     "hex": "#d4184f",
+     "nome": "cor 6"
+    },
+    {
+     "hex": "#fdf6e3",
+     "nome": "cor 7"
+    },
+    {
+     "hex": "#b33a07",
+     "nome": "cor 8"
+    }
+   ],
+   "criado": "2026-12-10T13:22:27.180Z",
+   "dica": "",
+   "elementos": [],
+   "id": "ed-mxhl6x9l0",
+   "nivel": "Fácil",
+   "tempo": "",
+   "titulo": "Corações"
+  }
+ ]
+}

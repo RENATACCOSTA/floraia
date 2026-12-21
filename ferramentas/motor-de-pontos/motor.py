@@ -179,7 +179,7 @@ def st_longo_curto(t, poly_pts, col, fios=1, comprimento_mm=4.5, desencontro=0.5
     poly = Polygon(poly_pts).buffer(0)
     if poly.is_empty: return
     if origem is None: origem = (poly.centroid.x, poly.centroid.y)
-    w = thread_w(t, fios) * 1.15; gap = (w / t.ppmm) * 0.62; rng = np.random.default_rng(len(poly_pts) + int(origem[0] * 7))
+    w = thread_w(t, fios) * 1.15; gap = (w / t.ppmm) * 0.62; rng = np.random.default_rng(len(poly_pts) + abs(int(origem[0] * 7)))
     far = max(Point(origem).distance(Point(p)) for p in poly.exterior.coords); rows = max(1, int(math.ceil(far / (comprimento_mm * 0.72))))
     for row in range(rows):
         inner = poly.buffer(-row * comprimento_mm * 0.72)

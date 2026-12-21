@@ -5801,10 +5801,12 @@
    "arquivos": {
     "pdf": "riscos/amostruarios/seis-margaridas.pdf",
     "previa": "riscos/amostruarios/seis-margaridas-b.jpg",
-    "risco": "riscos/amostruarios/seis-margaridas-risco.png"
+    "risco": "riscos/amostruarios/seis-margaridas-risco.png",
+    "simulacao": "riscos/amostruarios/seis-margaridas-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "origem": "Mostruário de pontos desenhado por Renata Cerqueira da Costa (2026). Risco redesenhado a partir da folha impressa",
@@ -5871,10 +5873,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/001.pdf",
     "risco": "riscos/jardim150/001-risco.png",
-    "previa": "riscos/jardim150/001-b.jpg"
+    "previa": "riscos/jardim150/001-b.jpg",
+    "simulacao": "riscos/jardim150/001-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 001",
@@ -5944,10 +5948,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/002.pdf",
     "risco": "riscos/jardim150/002-risco.png",
-    "previa": "riscos/jardim150/002-b.jpg"
+    "previa": "riscos/jardim150/002-b.jpg",
+    "simulacao": "riscos/jardim150/002-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 002",
@@ -5995,10 +6001,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/004.pdf",
     "risco": "riscos/jardim150/004-risco.png",
-    "previa": "riscos/jardim150/004-b.jpg"
+    "previa": "riscos/jardim150/004-b.jpg",
+    "simulacao": "riscos/jardim150/004-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 004",
@@ -6053,10 +6061,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/006.pdf",
     "risco": "riscos/jardim150/006-risco.png",
-    "previa": "riscos/jardim150/006-b.jpg"
+    "previa": "riscos/jardim150/006-b.jpg",
+    "simulacao": "riscos/jardim150/006-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 006",
@@ -6104,10 +6114,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/008.pdf",
     "risco": "riscos/jardim150/008-risco.png",
-    "previa": "riscos/jardim150/008-b.jpg"
+    "previa": "riscos/jardim150/008-b.jpg",
+    "simulacao": "riscos/jardim150/008-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 008",
@@ -6155,10 +6167,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/009.pdf",
     "risco": "riscos/jardim150/009-risco.png",
-    "previa": "riscos/jardim150/009-b.jpg"
+    "previa": "riscos/jardim150/009-b.jpg",
+    "simulacao": "riscos/jardim150/009-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 009",
@@ -6202,10 +6216,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/011.pdf",
     "risco": "riscos/jardim150/011-risco.png",
-    "previa": "riscos/jardim150/011-b.jpg"
+    "previa": "riscos/jardim150/011-b.jpg",
+    "simulacao": "riscos/jardim150/011-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 011",
@@ -6275,10 +6291,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/012.pdf",
     "risco": "riscos/jardim150/012-risco.png",
-    "previa": "riscos/jardim150/012-b.jpg"
+    "previa": "riscos/jardim150/012-b.jpg",
+    "simulacao": "riscos/jardim150/012-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 012",
@@ -6337,10 +6355,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/013.pdf",
     "risco": "riscos/jardim150/013-risco.png",
-    "previa": "riscos/jardim150/013-b.jpg"
+    "previa": "riscos/jardim150/013-b.jpg",
+    "simulacao": "riscos/jardim150/013-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 013",
@@ -6399,10 +6419,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/015.pdf",
     "risco": "riscos/jardim150/015-risco.png",
-    "previa": "riscos/jardim150/015-b.jpg"
+    "previa": "riscos/jardim150/015-b.jpg",
+    "simulacao": "riscos/jardim150/015-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 015",
@@ -6461,10 +6483,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/017.pdf",
     "risco": "riscos/jardim150/017-risco.png",
-    "previa": "riscos/jardim150/017-b.jpg"
+    "previa": "riscos/jardim150/017-b.jpg",
+    "simulacao": "riscos/jardim150/017-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 017",
@@ -6523,10 +6547,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/018.pdf",
     "risco": "riscos/jardim150/018-risco.png",
-    "previa": "riscos/jardim150/018-b.jpg"
+    "previa": "riscos/jardim150/018-b.jpg",
+    "simulacao": "riscos/jardim150/018-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 018",
@@ -6585,10 +6611,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/019.pdf",
     "risco": "riscos/jardim150/019-risco.png",
-    "previa": "riscos/jardim150/019-b.jpg"
+    "previa": "riscos/jardim150/019-b.jpg",
+    "simulacao": "riscos/jardim150/019-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 019",
@@ -6654,10 +6682,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/020.pdf",
     "risco": "riscos/jardim150/020-risco.png",
-    "previa": "riscos/jardim150/020-b.jpg"
+    "previa": "riscos/jardim150/020-b.jpg",
+    "simulacao": "riscos/jardim150/020-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 020",
@@ -6712,10 +6742,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/021.pdf",
     "risco": "riscos/jardim150/021-risco.png",
-    "previa": "riscos/jardim150/021-b.jpg"
+    "previa": "riscos/jardim150/021-b.jpg",
+    "simulacao": "riscos/jardim150/021-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 021",
@@ -6774,10 +6806,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/022.pdf",
     "risco": "riscos/jardim150/022-risco.png",
-    "previa": "riscos/jardim150/022-b.jpg"
+    "previa": "riscos/jardim150/022-b.jpg",
+    "simulacao": "riscos/jardim150/022-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 022",
@@ -6836,10 +6870,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/023.pdf",
     "risco": "riscos/jardim150/023-risco.png",
-    "previa": "riscos/jardim150/023-b.jpg"
+    "previa": "riscos/jardim150/023-b.jpg",
+    "simulacao": "riscos/jardim150/023-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 023",
@@ -6898,10 +6934,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/024.pdf",
     "risco": "riscos/jardim150/024-risco.png",
-    "previa": "riscos/jardim150/024-b.jpg"
+    "previa": "riscos/jardim150/024-b.jpg",
+    "simulacao": "riscos/jardim150/024-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 024",
@@ -6960,10 +6998,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/025.pdf",
     "risco": "riscos/jardim150/025-risco.png",
-    "previa": "riscos/jardim150/025-b.jpg"
+    "previa": "riscos/jardim150/025-b.jpg",
+    "simulacao": "riscos/jardim150/025-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 025",
@@ -7022,10 +7062,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/026.pdf",
     "risco": "riscos/jardim150/026-risco.png",
-    "previa": "riscos/jardim150/026-b.jpg"
+    "previa": "riscos/jardim150/026-b.jpg",
+    "simulacao": "riscos/jardim150/026-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 026",
@@ -7084,10 +7126,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/027.pdf",
     "risco": "riscos/jardim150/027-risco.png",
-    "previa": "riscos/jardim150/027-b.jpg"
+    "previa": "riscos/jardim150/027-b.jpg",
+    "simulacao": "riscos/jardim150/027-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 027",
@@ -7157,10 +7201,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/028.pdf",
     "risco": "riscos/jardim150/028-risco.png",
-    "previa": "riscos/jardim150/028-b.jpg"
+    "previa": "riscos/jardim150/028-b.jpg",
+    "simulacao": "riscos/jardim150/028-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 028",
@@ -7219,10 +7265,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/030.pdf",
     "risco": "riscos/jardim150/030-risco.png",
-    "previa": "riscos/jardim150/030-b.jpg"
+    "previa": "riscos/jardim150/030-b.jpg",
+    "simulacao": "riscos/jardim150/030-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 030",
@@ -7281,10 +7329,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/031.pdf",
     "risco": "riscos/jardim150/031-risco.png",
-    "previa": "riscos/jardim150/031-b.jpg"
+    "previa": "riscos/jardim150/031-b.jpg",
+    "simulacao": "riscos/jardim150/031-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 031",
@@ -7354,10 +7404,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/032.pdf",
     "risco": "riscos/jardim150/032-risco.png",
-    "previa": "riscos/jardim150/032-b.jpg"
+    "previa": "riscos/jardim150/032-b.jpg",
+    "simulacao": "riscos/jardim150/032-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 032",
@@ -7416,10 +7468,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/033.pdf",
     "risco": "riscos/jardim150/033-risco.png",
-    "previa": "riscos/jardim150/033-b.jpg"
+    "previa": "riscos/jardim150/033-b.jpg",
+    "simulacao": "riscos/jardim150/033-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 033",
@@ -7478,10 +7532,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/034.pdf",
     "risco": "riscos/jardim150/034-risco.png",
-    "previa": "riscos/jardim150/034-b.jpg"
+    "previa": "riscos/jardim150/034-b.jpg",
+    "simulacao": "riscos/jardim150/034-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 034",
@@ -7540,10 +7596,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/035.pdf",
     "risco": "riscos/jardim150/035-risco.png",
-    "previa": "riscos/jardim150/035-b.jpg"
+    "previa": "riscos/jardim150/035-b.jpg",
+    "simulacao": "riscos/jardim150/035-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 035",
@@ -7598,10 +7656,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/036.pdf",
     "risco": "riscos/jardim150/036-risco.png",
-    "previa": "riscos/jardim150/036-b.jpg"
+    "previa": "riscos/jardim150/036-b.jpg",
+    "simulacao": "riscos/jardim150/036-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 036",
@@ -7660,10 +7720,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/037.pdf",
     "risco": "riscos/jardim150/037-risco.png",
-    "previa": "riscos/jardim150/037-b.jpg"
+    "previa": "riscos/jardim150/037-b.jpg",
+    "simulacao": "riscos/jardim150/037-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 037",
@@ -7722,10 +7784,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/038.pdf",
     "risco": "riscos/jardim150/038-risco.png",
-    "previa": "riscos/jardim150/038-b.jpg"
+    "previa": "riscos/jardim150/038-b.jpg",
+    "simulacao": "riscos/jardim150/038-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 038",
@@ -7784,10 +7848,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/039.pdf",
     "risco": "riscos/jardim150/039-risco.png",
-    "previa": "riscos/jardim150/039-b.jpg"
+    "previa": "riscos/jardim150/039-b.jpg",
+    "simulacao": "riscos/jardim150/039-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 039",
@@ -7846,10 +7912,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/040.pdf",
     "risco": "riscos/jardim150/040-risco.png",
-    "previa": "riscos/jardim150/040-b.jpg"
+    "previa": "riscos/jardim150/040-b.jpg",
+    "simulacao": "riscos/jardim150/040-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 040",
@@ -7908,10 +7976,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/041.pdf",
     "risco": "riscos/jardim150/041-risco.png",
-    "previa": "riscos/jardim150/041-b.jpg"
+    "previa": "riscos/jardim150/041-b.jpg",
+    "simulacao": "riscos/jardim150/041-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 041",
@@ -7970,10 +8040,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/043.pdf",
     "risco": "riscos/jardim150/043-risco.png",
-    "previa": "riscos/jardim150/043-b.jpg"
+    "previa": "riscos/jardim150/043-b.jpg",
+    "simulacao": "riscos/jardim150/043-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 043",
@@ -8032,10 +8104,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/044.pdf",
     "risco": "riscos/jardim150/044-risco.png",
-    "previa": "riscos/jardim150/044-b.jpg"
+    "previa": "riscos/jardim150/044-b.jpg",
+    "simulacao": "riscos/jardim150/044-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 044",
@@ -8094,10 +8168,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/045.pdf",
     "risco": "riscos/jardim150/045-risco.png",
-    "previa": "riscos/jardim150/045-b.jpg"
+    "previa": "riscos/jardim150/045-b.jpg",
+    "simulacao": "riscos/jardim150/045-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 045",
@@ -8156,10 +8232,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/046.pdf",
     "risco": "riscos/jardim150/046-risco.png",
-    "previa": "riscos/jardim150/046-b.jpg"
+    "previa": "riscos/jardim150/046-b.jpg",
+    "simulacao": "riscos/jardim150/046-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 046",
@@ -8229,10 +8307,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/047.pdf",
     "risco": "riscos/jardim150/047-risco.png",
-    "previa": "riscos/jardim150/047-b.jpg"
+    "previa": "riscos/jardim150/047-b.jpg",
+    "simulacao": "riscos/jardim150/047-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 047",
@@ -8298,10 +8378,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/048.pdf",
     "risco": "riscos/jardim150/048-risco.png",
-    "previa": "riscos/jardim150/048-b.jpg"
+    "previa": "riscos/jardim150/048-b.jpg",
+    "simulacao": "riscos/jardim150/048-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 048",
@@ -8356,10 +8438,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/049.pdf",
     "risco": "riscos/jardim150/049-risco.png",
-    "previa": "riscos/jardim150/049-b.jpg"
+    "previa": "riscos/jardim150/049-b.jpg",
+    "simulacao": "riscos/jardim150/049-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 049",
@@ -8425,10 +8509,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/050.pdf",
     "risco": "riscos/jardim150/050-risco.png",
-    "previa": "riscos/jardim150/050-b.jpg"
+    "previa": "riscos/jardim150/050-b.jpg",
+    "simulacao": "riscos/jardim150/050-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 050",
@@ -8487,10 +8573,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/051.pdf",
     "risco": "riscos/jardim150/051-risco.png",
-    "previa": "riscos/jardim150/051-b.jpg"
+    "previa": "riscos/jardim150/051-b.jpg",
+    "simulacao": "riscos/jardim150/051-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 051",
@@ -8545,10 +8633,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/052.pdf",
     "risco": "riscos/jardim150/052-risco.png",
-    "previa": "riscos/jardim150/052-b.jpg"
+    "previa": "riscos/jardim150/052-b.jpg",
+    "simulacao": "riscos/jardim150/052-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 052",
@@ -8607,10 +8697,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/053.pdf",
     "risco": "riscos/jardim150/053-risco.png",
-    "previa": "riscos/jardim150/053-b.jpg"
+    "previa": "riscos/jardim150/053-b.jpg",
+    "simulacao": "riscos/jardim150/053-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 053",
@@ -8665,10 +8757,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/054.pdf",
     "risco": "riscos/jardim150/054-risco.png",
-    "previa": "riscos/jardim150/054-b.jpg"
+    "previa": "riscos/jardim150/054-b.jpg",
+    "simulacao": "riscos/jardim150/054-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 054",
@@ -8727,10 +8821,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/055.pdf",
     "risco": "riscos/jardim150/055-risco.png",
-    "previa": "riscos/jardim150/055-b.jpg"
+    "previa": "riscos/jardim150/055-b.jpg",
+    "simulacao": "riscos/jardim150/055-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 055",
@@ -8800,10 +8896,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/056.pdf",
     "risco": "riscos/jardim150/056-risco.png",
-    "previa": "riscos/jardim150/056-b.jpg"
+    "previa": "riscos/jardim150/056-b.jpg",
+    "simulacao": "riscos/jardim150/056-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 056",
@@ -8862,10 +8960,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/057.pdf",
     "risco": "riscos/jardim150/057-risco.png",
-    "previa": "riscos/jardim150/057-b.jpg"
+    "previa": "riscos/jardim150/057-b.jpg",
+    "simulacao": "riscos/jardim150/057-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 057",
@@ -8924,10 +9024,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/058.pdf",
     "risco": "riscos/jardim150/058-risco.png",
-    "previa": "riscos/jardim150/058-b.jpg"
+    "previa": "riscos/jardim150/058-b.jpg",
+    "simulacao": "riscos/jardim150/058-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 058",
@@ -8997,10 +9099,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/059.pdf",
     "risco": "riscos/jardim150/059-risco.png",
-    "previa": "riscos/jardim150/059-b.jpg"
+    "previa": "riscos/jardim150/059-b.jpg",
+    "simulacao": "riscos/jardim150/059-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 059",
@@ -9070,10 +9174,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/060.pdf",
     "risco": "riscos/jardim150/060-risco.png",
-    "previa": "riscos/jardim150/060-b.jpg"
+    "previa": "riscos/jardim150/060-b.jpg",
+    "simulacao": "riscos/jardim150/060-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 060",
@@ -9139,10 +9245,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/061.pdf",
     "risco": "riscos/jardim150/061-risco.png",
-    "previa": "riscos/jardim150/061-b.jpg"
+    "previa": "riscos/jardim150/061-b.jpg",
+    "simulacao": "riscos/jardim150/061-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 061",
@@ -9197,10 +9305,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/062.pdf",
     "risco": "riscos/jardim150/062-risco.png",
-    "previa": "riscos/jardim150/062-b.jpg"
+    "previa": "riscos/jardim150/062-b.jpg",
+    "simulacao": "riscos/jardim150/062-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 062",
@@ -9259,10 +9369,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/063.pdf",
     "risco": "riscos/jardim150/063-risco.png",
-    "previa": "riscos/jardim150/063-b.jpg"
+    "previa": "riscos/jardim150/063-b.jpg",
+    "simulacao": "riscos/jardim150/063-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 063",
@@ -9332,10 +9444,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/064.pdf",
     "risco": "riscos/jardim150/064-risco.png",
-    "previa": "riscos/jardim150/064-b.jpg"
+    "previa": "riscos/jardim150/064-b.jpg",
+    "simulacao": "riscos/jardim150/064-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 064",
@@ -9405,10 +9519,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/065.pdf",
     "risco": "riscos/jardim150/065-risco.png",
-    "previa": "riscos/jardim150/065-b.jpg"
+    "previa": "riscos/jardim150/065-b.jpg",
+    "simulacao": "riscos/jardim150/065-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 065",
@@ -9467,10 +9583,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/066.pdf",
     "risco": "riscos/jardim150/066-risco.png",
-    "previa": "riscos/jardim150/066-b.jpg"
+    "previa": "riscos/jardim150/066-b.jpg",
+    "simulacao": "riscos/jardim150/066-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 066",
@@ -9529,10 +9647,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/067.pdf",
     "risco": "riscos/jardim150/067-risco.png",
-    "previa": "riscos/jardim150/067-b.jpg"
+    "previa": "riscos/jardim150/067-b.jpg",
+    "simulacao": "riscos/jardim150/067-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 067",
@@ -9591,10 +9711,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/068.pdf",
     "risco": "riscos/jardim150/068-risco.png",
-    "previa": "riscos/jardim150/068-b.jpg"
+    "previa": "riscos/jardim150/068-b.jpg",
+    "simulacao": "riscos/jardim150/068-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 068",
@@ -9653,10 +9775,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/069.pdf",
     "risco": "riscos/jardim150/069-risco.png",
-    "previa": "riscos/jardim150/069-b.jpg"
+    "previa": "riscos/jardim150/069-b.jpg",
+    "simulacao": "riscos/jardim150/069-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 069",
@@ -9715,10 +9839,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/070.pdf",
     "risco": "riscos/jardim150/070-risco.png",
-    "previa": "riscos/jardim150/070-b.jpg"
+    "previa": "riscos/jardim150/070-b.jpg",
+    "simulacao": "riscos/jardim150/070-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 070",
@@ -9777,10 +9903,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/071.pdf",
     "risco": "riscos/jardim150/071-risco.png",
-    "previa": "riscos/jardim150/071-b.jpg"
+    "previa": "riscos/jardim150/071-b.jpg",
+    "simulacao": "riscos/jardim150/071-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 071",
@@ -9835,10 +9963,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/072.pdf",
     "risco": "riscos/jardim150/072-risco.png",
-    "previa": "riscos/jardim150/072-b.jpg"
+    "previa": "riscos/jardim150/072-b.jpg",
+    "simulacao": "riscos/jardim150/072-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 072",
@@ -9897,10 +10027,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/073.pdf",
     "risco": "riscos/jardim150/073-risco.png",
-    "previa": "riscos/jardim150/073-b.jpg"
+    "previa": "riscos/jardim150/073-b.jpg",
+    "simulacao": "riscos/jardim150/073-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 073",
@@ -9966,10 +10098,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/074.pdf",
     "risco": "riscos/jardim150/074-risco.png",
-    "previa": "riscos/jardim150/074-b.jpg"
+    "previa": "riscos/jardim150/074-b.jpg",
+    "simulacao": "riscos/jardim150/074-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 074",
@@ -10035,10 +10169,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/075.pdf",
     "risco": "riscos/jardim150/075-risco.png",
-    "previa": "riscos/jardim150/075-b.jpg"
+    "previa": "riscos/jardim150/075-b.jpg",
+    "simulacao": "riscos/jardim150/075-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 075",
@@ -10097,10 +10233,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/077.pdf",
     "risco": "riscos/jardim150/077-risco.png",
-    "previa": "riscos/jardim150/077-b.jpg"
+    "previa": "riscos/jardim150/077-b.jpg",
+    "simulacao": "riscos/jardim150/077-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 077",
@@ -10170,10 +10308,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/078.pdf",
     "risco": "riscos/jardim150/078-risco.png",
-    "previa": "riscos/jardim150/078-b.jpg"
+    "previa": "riscos/jardim150/078-b.jpg",
+    "simulacao": "riscos/jardim150/078-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 078",
@@ -10232,10 +10372,12 @@
    "arquivos": {
     "pdf": "riscos/jardim150/080.pdf",
     "risco": "riscos/jardim150/080-risco.png",
-    "previa": "riscos/jardim150/080-b.jpg"
+    "previa": "riscos/jardim150/080-b.jpg",
+    "simulacao": "riscos/jardim150/080-s.jpg"
    },
    "rotulos": {
-    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real"
+    "risco": "Risco para transferir · bastidor de 15 cm, círculo-guia de 14 cm · baixe o PDF em tamanho real",
+    "sim": "Simulação digital, não é foto de peça bordada · cores da ficha de pontos"
    },
    "selo": "Novo",
    "rotulo": "Molde 080",

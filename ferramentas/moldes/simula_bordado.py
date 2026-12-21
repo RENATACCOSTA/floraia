@@ -12,7 +12,7 @@ MIOLO = r'miolo|centro|n[óo]|bolinh|semente|frutinh|pólen|polen|ponto de luz|p
 
 def rgb(h): h = h.lstrip('#'); return np.array([int(h[i:i+2], 16) for i in (0, 2, 4)], np.float32)
 
-def simular(risco_png, elementos, cores_hex, overrides=None):
+def simular(risco_png, elementos, cores_hex, overrides=None, dados=False):
     g = np.asarray(Image.open(risco_png).convert('L').resize((1200, 1200), Image.LANCZOS))
     S = 1200; yy, xx = np.mgrid[:S, :S]; dentro = np.hypot(xx - 600, yy - 600) < 565
     tinta = (g < 170) & dentro
@@ -68,7 +68,7 @@ def simular(risco_png, elementos, cores_hex, overrides=None):
         if r['tipo'] == 'no': r['cor'] = c_miolo if tem_bot else lista[-1]; continue
         m = lab == r['i']
         cy_, cx_ = np.argwhere(m).mean(0)
-        hit = [c[3] for c in OV.get('c', []) if math.hypot(cx_ - c[0], cy_ - c[1]) <= c[2] and (r['a'] <= 52000 or c[3] == 'baga')]
+        hit = [c[3] for c in OV.get('c', []) if math.hypot(cx_ - c[0], cy_ - c[1]) <= c[2] and (r['a'] <= 52000 or c[3] in ('baga', 'animal'))]
         if hit:
             r['cor'] = {'flor': c_flor, 'folha': c_folha, 'baga': c_baga, 'animal': c_animal if c_animal is not None else c_flor, 'miolo': c_miolo, 'escura': escura}[hit[0]]
             continue
@@ -119,6 +119,8 @@ def simular(risco_png, elementos, cores_hex, overrides=None):
     cores = np.tile(padrao, (len(ly), 1))
     py, px = pos[idx[ly, lx]].T
     cores[viz] = rotulo_cor[py[viz], px[viz]] * 0.72
+    if dados:
+        return dict(lab=lab, reg=reg, ly=ly, lx=lx, cores=cores, tinta=tinta)
     torc = 0.82 + 0.18 * (0.5 + 0.5 * np.cos((lx + ly) * 2 * math.pi / 7.0))
     out[ly, lx] = cores * torc[:, None]
     img = Image.fromarray(out.clip(0, 255).astype(np.uint8))

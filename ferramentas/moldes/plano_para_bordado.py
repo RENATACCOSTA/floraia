@@ -5,7 +5,7 @@ import bordado_real as R
 from PIL import Image
 S = 1200
 
-def conteudo(img):
+def conteudo(img, aro=True):
     a = np.asarray(img.convert('RGB')).astype(np.uint8); H, W = a.shape[:2]
     hsv = cv2.cvtColor(a, cv2.COLOR_RGB2HSV)
     # fundo = cor mais comum na borda interna (creme)
@@ -13,7 +13,8 @@ def conteudo(img):
     fundo = np.median(amostra, 0)
     dif = np.abs(a.astype(np.float32) - fundo).sum(2)
     m = (dif > 45).astype(np.uint8)
-    yy, xx = np.mgrid[:H, :W]; m[np.hypot(xx - W/2, yy - H/2) > min(H, W) * 0.44] = 0   # fora do aro
+    yy, xx = np.mgrid[:H, :W]
+    if aro: m[np.hypot(xx - W/2, yy - H/2) > min(H, W) * 0.44] = 0   # fora do aro (só quando a ilustração tem círculo-guia)
     m = cv2.morphologyEx(m, cv2.MORPH_OPEN, np.ones((3, 3), np.uint8))
     n, lab, st, _ = cv2.connectedComponentsWithStats(m)
     keep = np.zeros_like(m)
@@ -24,8 +25,8 @@ def conteudo(img):
         keep[lab == i] = 1
     return a, keep, fundo
 
-def converter(img, k=7, seed=3):
-    a, m, fundo = conteudo(img)
+def converter(img, k=7, seed=3, aro=True):
+    a, m, fundo = conteudo(img, aro)
     ys, xs = np.nonzero(m); x0, x1, y0, y1 = xs.min(), xs.max(), ys.min(), ys.max()
     # cabe inteiro no tecido visível do aro (raio ~580 de 1200): círculo mínimo que envolve o desenho -> raio 515
     pts = np.column_stack([xs, ys]).astype(np.float32)
@@ -71,8 +72,8 @@ def converter(img, k=7, seed=3):
     lc = tab[lab[ly, lx]] * 0.62
     return dict(lab=lab, reg=reg, ly=ly, lx=lx, cores=lc)
 
-def gerar(src, seed=3):
-    d = converter(Image.open(src))
+def gerar(src, seed=3, aro=True):
+    d = converter(Image.open(src), aro=aro)
     return R.bastidor(R.render(d, seed))
 
 def foto_no_bastidor(src):

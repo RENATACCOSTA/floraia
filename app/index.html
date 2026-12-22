@@ -3885,9 +3885,9 @@ window.JP_REND = { renderizarRisco };
     TRI=Object.fromEntries(COMECE_LIB.filter(c=>c.etapa).map(c=>[c.id,c.etapa]));COM=new Set(COMECE_LIB.filter(c=>!c.fora).map(c=>c.id));
     ALL=L;LIB=ALL.filter(r=>!r.oculto&&(SOUDONA||!r.so_dona))}
   function load(){ if(loaded) return loaded;
-    loaded=(async()=>{try{const d=await (await fetch('riscos/biblioteca.json?v=20261222a',{cache:'no-cache'})).json();
+    loaded=(async()=>{try{const d=await (await fetch('riscos/biblioteca.json?v=20261222b',{cache:'no-cache'})).json();
       /* 150 moldes (20/12): no artefato do Claude os arquivos ficam como ativos (limite de 512 arquivos por versão); na plataforma própria, são arquivos comuns */
-      if(!window.FLORA_PLATAFORMA){try{const M=await (await fetch('riscos/jardim150-ativos.json?v=20261222a')).json();for(const r of d.riscos)for(const k in r.arquivos){const v=r.arquivos[k];if(typeof v==='string'&&M[v])r.arquivos[k]=M[v]}}catch(e){}}
+      if(!window.FLORA_PLATAFORMA){try{const M=await (await fetch('riscos/jardim150-ativos.json?v=20261222b')).json();for(const r of d.riscos)for(const k in r.arquivos){const v=r.arquivos[k];if(typeof v==='string'&&M[v])r.arquivos[k]=M[v]}}catch(e){}}
       BASE=d.riscos; aplicar(null); CAPAS=d.colecoes||{}; draw(); colecao();
       (async()=>{try{if(window.claude&&claude.use){const [u,db]=await Promise.all([claude.use('user'),claude.use('db')]);SOUDONA=!!(u&&u.isOwner&&await u.isOwner());
         let c=null;if(db){try{const sn=await db.doc('conteudo/biblioteca').get();if(sn&&sn.exists)c=sn.data()}catch(e){}}

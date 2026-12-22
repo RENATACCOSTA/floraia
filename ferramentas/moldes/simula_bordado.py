@@ -7,7 +7,7 @@ from PIL import Image
 import cartao as C
 
 FLOR = r'flor|p[ée]tal|rosa|margarid|tulip|lavand|hort[êe]n|papoul|girass|bot[ãa]o|bot[õo]es|cam[ée]lia|lírio|lirio|cerejeira|peônia|peonia|violet|campânul|buqu|guirlanda de flores|coroa de flores'
-FOLHA = r'folh|caule|haste|ramo|galho|grama|eucalip|talo|cabo|vegeta|samambai|capim|pinheir|azevinho'
+FOLHA = r'folh|caule|haste|ramo|galho|grama|eucalip|talo|cabo|vegeta|samambai|capim|pinheir|azevinho|cact|agave|suculent|trevo|musgo'
 MIOLO = r'miolo|centro|n[óo]|bolinh|semente|frutinh|pólen|polen|ponto de luz|pingo|estrel'
 
 def rgb(h): h = h.lstrip('#'); return np.array([int(h[i:i+2], 16) for i in (0, 2, 4)], np.float32)
@@ -24,7 +24,10 @@ def simular(risco_png, elementos, cores_hex, overrides=None, dados=False):
             if c is not None and re.search(rx, n.lower()): return c
         return padrao
     tem_bot = any(re.search(FLOR, n.lower()) or re.search(FOLHA, n.lower()) for n, _ in els)
-    c_flor = cor_de(FLOR, rgb('#d79a9e')); c_folha = cor_de(FOLHA, rgb('#6f9a52')); c_miolo = cor_de(MIOLO, rgb('#f2d16b'))
+    c_folha = cor_de(FOLHA, rgb('#6f9a52')); c_miolo = cor_de(MIOLO, rgb('#f2d16b'))
+    # sem flor na ficha (trevos, samambaia, eucalipto...): o que não for classificado fica verde, nunca rosa inventado
+    c_flor = cor_de(FLOR, c_folha)
+    c_caule = cor_de(r'caule|haste|ramo|talo|galho', c_folha)
     lista = [c for _, c in els if c is not None] or [rgb('#c56a48'), rgb('#6f9a52'), rgb('#f2d16b')]
     escura = min(lista, key=lambda c: c.sum())
     # regiões fechadas
@@ -34,7 +37,7 @@ def simular(risco_png, elementos, cores_hex, overrides=None, dados=False):
     reg = []
     for i in range(1, n):
         a = st[i, 4]
-        if i in borda or a < 60 or a > 160000: continue
+        if i in borda or a < 60 or a > 450000: continue
         m = (lab == i).astype(np.uint8)
         cs, _ = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE); p = cv2.arcLength(cs[0], True)
         circ = 4 * math.pi * a / (p * p + 1e-6)
@@ -43,6 +46,25 @@ def simular(risco_png, elementos, cores_hex, overrides=None, dados=False):
         el = math.sqrt((l1 + l2) / max(l1 - l2, 1e-6))
         tipo = 'no' if (a < 1400 and circ > 0.5) else 'cheio'
         reg.append(dict(i=i, a=a, th=th, el=el, tipo=tipo))
+    # áreas grandes que "vazam" para o fundo por pequenas falhas no traço (corpo da vela, da meia, da joaninha...):
+    # fecha as falhas com um traço mais grosso, acha as áreas fechadas e devolve a elas o tamanho original
+    ocup = np.isin(lab, [r['i'] for r in reg]) | (tinta > 0)
+    for kk in (9, 15):
+        selo = ((cv2.dilate(tinta, np.ones((kk, kk), np.uint8)) == 0) & dentro & ~ocup).astype(np.uint8)
+        n2, lab2, st2, _ = cv2.connectedComponentsWithStats(selo, connectivity=4)
+        borda2 = set(np.unique(lab2[(np.hypot(xx - 600, yy - 600) > 540) & dentro]))
+        for j in range(1, n2):
+            if j in borda2 or st2[j, 4] < 2500: continue
+            mm = cv2.dilate((lab2 == j).astype(np.uint8), np.ones((kk, kk), np.uint8)) > 0
+            mm &= ~ocup & dentro & (tinta == 0)
+            # não pode ser o fundo: precisa estar cercada de traço em quase toda a volta
+            anel = cv2.dilate(mm.astype(np.uint8), np.ones((kk + 6, kk + 6), np.uint8)) > 0
+            anel &= ~mm
+            if (tinta[anel] > 0).mean() < 0.35: continue
+            novo = lab.max() + 1; lab[mm] = novo; ocup |= mm
+            a = int(mm.sum()); mu = cv2.moments(mm.astype(np.uint8), True); th = 0.5 * math.atan2(2 * mu['mu11'], mu['mu20'] - mu['mu02'])
+            l1 = mu['mu20'] + mu['mu02']; l2 = math.sqrt(4 * mu['mu11'] ** 2 + (mu['mu20'] - mu['mu02']) ** 2)
+            reg.append(dict(i=novo, a=a, th=th, el=math.sqrt((l1 + l2) / max(l1 - l2, 1e-6)), tipo='cheio', selado=True))
     nos = np.isin(lab, [r['i'] for r in reg if r['tipo'] == 'no']).astype(np.uint8)
     dist_no = cv2.distanceTransform(1 - nos, cv2.DIST_L2, 5) if nos.any() else np.full((S, S), 999, np.float32)
     # pontas de traço soltas dentro de uma região = nervura de folha
@@ -65,14 +87,25 @@ def simular(risco_png, elementos, cores_hex, overrides=None, dados=False):
     OV = overrides or {}
     k = 0
     for r in sorted(reg, key=lambda r: -r['a']):
-        if r['tipo'] == 'no': r['cor'] = c_miolo if tem_bot else lista[-1]; continue
         m = lab == r['i']
         cy_, cx_ = np.argwhere(m).mean(0)
-        hit = [c[3] for c in OV.get('c', []) if math.hypot(cx_ - c[0], cy_ - c[1]) <= c[2] and (r['a'] <= 52000 or c[3] in ('baga', 'animal'))]
+        hit = [c[3] for c in OV.get('c', []) if math.hypot(cx_ - c[0], cy_ - c[1]) <= c[2] and (r['a'] <= 52000 or c[3] in ('baga', 'animal') or str(c[3])[:1] in '#e')]
+        if r['tipo'] == 'no':
+            h0 = hit[0] if hit else OV.get(str(r['i']))
+            if isinstance(h0, str) and (h0.startswith('#') or re.fullmatch(r'e\d+', h0)):
+                r['cor'] = rgb(h0) if h0.startswith('#') else (els[int(h0[1:])][1] if els[int(h0[1:])][1] is not None else c_folha)
+            else: r['cor'] = c_miolo if tem_bot else lista[-1]
+            continue
+        if hit and isinstance(hit[0], str) and (hit[0].startswith('#') or re.fullmatch(r'e\d+', hit[0])):
+            h0 = hit[0]; r['cor'] = rgb(h0) if h0.startswith('#') else (els[int(h0[1:])][1] if els[int(h0[1:])][1] is not None else c_folha)
+            continue
         if hit:
             r['cor'] = {'flor': c_flor, 'folha': c_folha, 'baga': c_baga, 'animal': c_animal if c_animal is not None else c_flor, 'miolo': c_miolo, 'escura': escura}[hit[0]]
             continue
         if r['a'] > 52000: r['cor'] = None; continue
+        if str(r['i']) in OV and isinstance(OV[str(r['i'])], str) and (OV[str(r['i'])].startswith('#') or re.fullmatch(r'e\d+', OV[str(r['i'])])):
+            h0 = OV[str(r['i'])]; r['cor'] = rgb(h0) if h0.startswith('#') else (els[int(h0[1:])][1] if els[int(h0[1:])][1] is not None else c_folha)
+            continue
         if str(r['i']) in OV:
             r['cor'] = OV[str(r['i'])] if not isinstance(OV[str(r['i'])], str) else {'flor': c_flor, 'folha': c_folha, 'baga': c_baga, 'animal': c_animal if c_animal is not None else escura, 'miolo': c_miolo, 'escura': escura, 'nada': None}[OV[str(r['i'])]]
             if isinstance(OV[str(r['i'])], int): r['cor'] = lista[OV[str(r['i'])] % len(lista)]
@@ -115,7 +148,9 @@ def simular(risco_png, elementos, cores_hex, overrides=None, dados=False):
     linha = cv2.dilate(tinta, np.ones((2, 2), np.uint8)) > 0
     ly, lx = np.nonzero(linha)
     viz = dist[ly, lx] < 7
-    padrao = c_folha if tem_bot else escura
+    padrao = c_caule if tem_bot else escura
+    if isinstance(OV.get('linha'), str):
+        h0 = OV['linha']; padrao = rgb(h0) if h0.startswith('#') else els[int(h0[1:])][1]
     cores = np.tile(padrao, (len(ly), 1))
     py, px = pos[idx[ly, lx]].T
     cores[viz] = rotulo_cor[py[viz], px[viz]] * 0.72

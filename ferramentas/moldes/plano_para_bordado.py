@@ -27,8 +27,10 @@ def conteudo(img):
 def converter(img, k=7, seed=3):
     a, m, fundo = conteudo(img)
     ys, xs = np.nonzero(m); x0, x1, y0, y1 = xs.min(), xs.max(), ys.min(), ys.max()
-    cx, cy = (x0 + x1) / 2, (y0 + y1) / 2; esc = 920 / max(x1 - x0, y1 - y0, 1)
-    esc = min(esc, 1080 / math.hypot(x1 - x0, y1 - y0) * 1.25)
+    # cabe inteiro no tecido visível do aro (raio ~580 de 1200): círculo mínimo que envolve o desenho -> raio 515
+    pts = np.column_stack([xs, ys]).astype(np.float32)
+    (cx, cy), rr = cv2.minEnclosingCircle(pts)
+    esc = min(515 / max(rr, 1), 920 / max(x1 - x0, y1 - y0, 1))
     M = np.float32([[esc, 0, 600 - cx * esc], [0, esc, 600 - cy * esc]])
     A = cv2.warpAffine(a, M, (S, S), flags=cv2.INTER_AREA, borderValue=tuple(int(v) for v in fundo))
     Mm = cv2.warpAffine(m * 255, M, (S, S), flags=cv2.INTER_LINEAR) > 127
@@ -83,14 +85,33 @@ def foto_no_bastidor(src):
         if cs is not None: best = cs[0][0]; break
     if best is None: return None
     cx, cy, r = best
-    # anda para dentro até sair da madeira (tom mais saturado/escuro que o tecido)
-    hsv = cv2.cvtColor(a, cv2.COLOR_RGB2HSV).astype(np.float32)
-    rin = r * 0.90
-    for f in np.linspace(0.98, 0.80, 40):
-        t = np.linspace(0, 2 * np.pi, 120); xs = np.clip(cx + r * f * np.cos(t), 0, W - 1).astype(int); ys = np.clip(cy + r * f * np.sin(t), 0, H - 1).astype(int)
-        sat = np.median(hsv[ys, xs, 1])
-        if sat < 60: rin = r * (f - 0.02); break
-    k = 580 / (rin * 0.95)
+    # raio interno do aro: em cada raio a partir do centro, primeiro pixel de madeira (tom quente e saturado)
+    hsv = cv2.cvtColor(a, cv2.COLOR_RGB2HSV)
+    madeira = (hsv[..., 0] >= 6) & (hsv[..., 0] <= 30) & (hsv[..., 1] > 70) & (hsv[..., 2] > 110)
+    madeira = cv2.morphologyEx(madeira.astype(np.uint8), cv2.MORPH_OPEN, np.ones((3, 3), np.uint8)) > 0
+    ds = []
+    for t in np.linspace(0, 2 * np.pi, 240, endpoint=False):
+        for rr in np.arange(r * 0.75, r * 1.25, 1.0):
+            x = int(cx + rr * np.cos(t)); y = int(cy + rr * np.sin(t))
+            if not (0 <= x < W and 0 <= y < H): break
+            if madeira[y, x] and madeira[min(H-1, y+1), x]:
+                ds.append(rr); break
+    rin = float(np.percentile(ds, 60)) if len(ds) > 40 else r * 0.92
+    k = 584 / rin
     M = np.float32([[k, 0, 600 - cx * k], [0, k, 600 - cy * k]])
     img = cv2.warpAffine(a, M, (S, S), flags=cv2.INTER_AREA, borderValue=(236, 226, 205)).astype(np.float32)
     return R.bastidor(img)
+
+def foto_cartao(src, N=480):
+    """Cartão a partir da foto de bastidor: a foto inteira (nada cortado), com o fundo claro de fora do aro trocado pelo creme dos cartões."""
+    im = Image.open(src).convert('RGB'); w, h = im.size; s = min(w, h)
+    im = im.crop(((w - s) // 2, (h - s) // 2, (w - s) // 2 + s, (h - s) // 2 + s)).resize((N, N), Image.LANCZOS)
+    a = np.asarray(im).astype(np.float32); hsv = cv2.cvtColor(a.astype(np.uint8), cv2.COLOR_RGB2HSV)
+    y, x = np.mgrid[:N, :N]; d = np.hypot(x - N / 2, y - N / 2)
+    claro = (hsv[..., 2] > 215) & (hsv[..., 1] < 40)
+    n, lab = cv2.connectedComponents(claro.astype(np.uint8))
+    canto = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
+    fora = np.isin(lab, list(canto)) & (d > N * 0.40)
+    m = cv2.GaussianBlur(fora.astype(np.float32), (0, 0), 1.2)[..., None]
+    bg = np.array([243, 236, 226], np.float32)
+    return (a * (1 - m) + bg * m).clip(0, 255).astype(np.uint8)

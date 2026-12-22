@@ -17,6 +17,8 @@ def simular(risco_png, elementos, cores_hex, overrides=None, dados=False):
     S = 1200; yy, xx = np.mgrid[:S, :S]; dentro = np.hypot(xx - 600, yy - 600) < 565
     tinta = (g < 170) & dentro
     tinta = cv2.morphologyEx(tinta.astype(np.uint8), cv2.MORPH_CLOSE, np.ones((3, 3), np.uint8))
+    for pl in (overrides or {}).get('fechar', []):   # fecha a base de folhas abertas no risco (só na simulação)
+        cv2.polylines(tinta, [np.array(pl, np.int32)], False, 1, 4, cv2.LINE_AA)
     # cores da ficha
     els = [(e.get('nome', ''), cores_hex.get(e.get('cor', ''), None)) for e in elementos]
     def cor_de(rx, padrao):
@@ -34,10 +36,11 @@ def simular(risco_png, elementos, cores_hex, overrides=None, dados=False):
     livre = ((cv2.dilate(tinta, np.ones((3, 3), np.uint8)) == 0) & dentro).astype(np.uint8)
     n, lab, st, cen = cv2.connectedComponentsWithStats(livre, connectivity=4)
     borda = set(np.unique(lab[(np.hypot(xx - 600, yy - 600) > 555) & (np.hypot(xx - 600, yy - 600) < 565)]))
+    incl = {int(lab[y, x]) for x, y in (overrides or {}).get('incluir', [])}   # áreas abertas junto ao aro que são desenho
     reg = []
     for i in range(1, n):
         a = st[i, 4]
-        if i in borda or a < 60 or a > 450000: continue
+        if (i in borda and i not in incl) or a < 60 or a > 450000: continue
         m = (lab == i).astype(np.uint8)
         cs, _ = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE); p = cv2.arcLength(cs[0], True)
         circ = 4 * math.pi * a / (p * p + 1e-6)
@@ -65,6 +68,25 @@ def simular(risco_png, elementos, cores_hex, overrides=None, dados=False):
             a = int(mm.sum()); mu = cv2.moments(mm.astype(np.uint8), True); th = 0.5 * math.atan2(2 * mu['mu11'], mu['mu20'] - mu['mu02'])
             l1 = mu['mu20'] + mu['mu02']; l2 = math.sqrt(4 * mu['mu11'] ** 2 + (mu['mu20'] - mu['mu02']) ** 2)
             reg.append(dict(i=novo, a=a, th=th, el=math.sqrt((l1 + l2) / max(l1 - l2, 1e-6)), tipo='cheio', selado=True))
+    # sementes manuais: áreas abertas no traço (folhas abertas na base, caules de traço duplo)
+    for sx, sy, scor, kk0 in (overrides or {}).get("sementes", []):
+        ocup = np.isin(lab, [r['i'] for r in reg]) | (tinta > 0)
+        mm = None
+        for kk in (kk0, kk0 + 6, kk0 + 12, kk0 + 18, kk0 + 26):
+            selo = ((cv2.dilate(tinta, np.ones((kk, kk), np.uint8)) == 0) & dentro & ~ocup).astype(np.uint8)
+            n2, lab2 = cv2.connectedComponents(selo, connectivity=4)
+            win = lab2[max(0, sy - 25):sy + 26, max(0, sx - 25):sx + 26]
+            cand = [j for j in np.unique(win) if j]
+            if not cand: break
+            j = max(cand, key=lambda j: (win == j).sum())
+            if (lab2 == j).sum() > 70000: continue   # ainda vaza para o fundo: fecha mais
+            mm = cv2.dilate((lab2 == j).astype(np.uint8), np.ones((kk, kk), np.uint8)) > 0
+            mm &= ~ocup & dentro & (tinta == 0); break
+        if mm is None or mm.sum() < 300: continue
+        novo = lab.max() + 1; lab[mm] = novo; a = int(mm.sum())
+        mu = cv2.moments(mm.astype(np.uint8), True); th = 0.5 * math.atan2(2 * mu['mu11'], mu['mu20'] - mu['mu02'])
+        l1 = mu['mu20'] + mu['mu02']; l2 = math.sqrt(4 * mu['mu11'] ** 2 + (mu['mu20'] - mu['mu02']) ** 2)
+        reg.append(dict(i=novo, a=a, th=th, el=math.sqrt((l1 + l2) / max(l1 - l2, 1e-6)), tipo='cheio', selado=True, semente=scor))
     nos = np.isin(lab, [r['i'] for r in reg if r['tipo'] == 'no']).astype(np.uint8)
     dist_no = cv2.distanceTransform(1 - nos, cv2.DIST_L2, 5) if nos.any() else np.full((S, S), 999, np.float32)
     # pontas de traço soltas dentro de uma região = nervura de folha
@@ -85,8 +107,13 @@ def simular(risco_png, elementos, cores_hex, overrides=None, dados=False):
         cs, _ = cv2.findContours(m, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE); c0 = max(cs, key=cv2.contourArea)
         r['sol'] = r['a'] / (cv2.contourArea(cv2.convexHull(c0)) + 1e-6); r['nerv'] = nerv.get(r['i'], 0)
     OV = overrides or {}
+    pts_cor = {int(lab[y, x]): c for x, y, c in OV.get('pontos', [])}   # cor forçada para a área que contém o ponto
     k = 0
     for r in sorted(reg, key=lambda r: -r['a']):
+        if r['i'] in pts_cor:
+            h0 = pts_cor[r['i']]; r['cor'] = rgb(h0) if h0.startswith('#') else (c_folha if h0 == 'folha' else els[int(h0[1:])][1]); continue
+        if r.get('semente'):
+            h0 = r['semente']; r['cor'] = rgb(h0) if h0.startswith('#') else els[int(h0[1:])][1]; continue
         m = lab == r['i']
         cy_, cx_ = np.argwhere(m).mean(0)
         hit = [c[3] for c in OV.get('c', []) if math.hypot(cx_ - c[0], cy_ - c[1]) <= c[2] and (r['a'] <= 52000 or c[3] in ('baga', 'animal') or str(c[3])[:1] in '#e')]

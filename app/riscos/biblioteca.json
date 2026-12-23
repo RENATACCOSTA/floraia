@@ -327,7 +327,7 @@
    "id": "af-girassol",
    "n": 0,
    "titulo": "Girassol com abelha",
-   "categoria": "Ateliê Flora",
+   "categoria": "Flores e folhas",
    "nivel": "Fácil",
    "nivel_n": 1,
    "tempo": "4 a 6 h (estimativa)",
@@ -4366,7 +4366,8 @@
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
    "colecao": "Flores",
-   "oculto": false
+   "oculto": true,
+   "oculto_motivo": "Curadoria 23/12/2026: molde genérico, igual ao da Papoula (reprovado; oculto, não apagado)."
   },
   {
    "id": "fl-papoula",
@@ -4447,7 +4448,8 @@
    "selo": "Novo",
    "origem": "Seção Flores do Jardim de Pontos, ilustrações de Renata Cerqueira da Costa (2026). Risco gerado a partir da ilustração pelo traço da FloraIA; revise antes de vender",
    "colecao": "Flores",
-   "oculto": false
+   "oculto": true,
+   "oculto_motivo": "Curadoria 23/12/2026: mesmo molde da Miosótis; tema já coberto pela jp-022 (reprovado; oculto, não apagado)."
   },
   {
    "id": "fl-girassol",
@@ -4621,7 +4623,7 @@
    "id": "fl-camomila",
    "n": 0,
    "titulo": "Camomila",
-   "categoria": "Flores",
+   "categoria": "Flores e folhas",
    "nivel": "Intermediário",
    "nivel_n": 2,
    "tempo": "2 a 3 h (estimativa)",
@@ -4691,7 +4693,7 @@
    "id": "fl-iris",
    "n": 0,
    "titulo": "Íris",
-   "categoria": "Flores",
+   "categoria": "Flores e folhas",
    "nivel": "Intermediário",
    "nivel_n": 2,
    "tempo": "2 a 3 h (estimativa)",
@@ -4772,7 +4774,7 @@
    "id": "fl-narciso",
    "n": 0,
    "titulo": "Narciso",
-   "categoria": "Flores",
+   "categoria": "Flores e folhas",
    "nivel": "Intermediário",
    "nivel_n": 2,
    "tempo": "2 a 3 h (estimativa)",
@@ -4853,7 +4855,7 @@
    "id": "fl-rosa",
    "n": 0,
    "titulo": "Rosa",
-   "categoria": "Flores",
+   "categoria": "Flores e folhas",
    "nivel": "Intermediário",
    "nivel_n": 2,
    "tempo": "3 a 4 h (estimativa)",
@@ -15017,7 +15019,9 @@
    "origem": "Jardim de Pontos · 150 moldes, de Renata Cerqueira da Costa (2026). Molde 139, bastidor de 15 cm",
    "colecao": "Jardim de Pontos · 150 moldes",
    "bastidor_cm": 15,
-   "circulo_mm": 139.5
+   "circulo_mm": 139.5,
+   "oculto": true,
+   "oculto_motivo": "Curadoria 23/12/2026: a forma não se reconhece como tênis (reprovado; oculto, não apagado)."
   },
   {
    "id": "jp-140",

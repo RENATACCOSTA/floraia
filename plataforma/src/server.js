@@ -10,6 +10,7 @@ import { carregarSemente } from './semente.js';
 import { criarEmail } from './email.js';
 import { criarAuth } from './auth.js';
 import { criarPagamentos } from './pagamentos.js';
+import { criarMotor, chamarAnthropic } from './ia/motor.js';
 
 const TIPOS = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
   '.json': 'application/json; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.svg': 'image/svg+xml', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png',
@@ -28,6 +29,9 @@ export async function criarServidor(opts = {}) {
   const enviarEmail = opts.enviarEmail || criarEmail(cfg, db);
   const auth = criarAuth(cfg, db, enviarEmail);
   const pag = criarPagamentos(cfg, db, auth, stripe);
+  const chamarIA = opts.chamarIA || chamarAnthropic({ chave: cfg.ia.chave, modelo: cfg.ia.modelo });
+  const motor = chamarIA ? criarMotor({ db, chamar: chamarIA, tentativas: cfg.ia.tentativas }) : null;
+  const titulosBiblioteca = () => { try { return JSON.parse(fs.readFileSync(path.join(cfg.appDir, 'riscos', 'biblioteca.json'), 'utf8')).riscos.filter(r => !r.oculto).map(r => r.titulo); } catch { return []; } };
   const shimTag = '<script src="/plataforma/claude-shim.js"></script>';
   carregarSemente(cfg, db);   // conteúdo e imagens exportados do Claude (pasta seed/), só se o banco ainda não tiver
 
@@ -189,6 +193,15 @@ export async function criarServidor(opts = {}) {
         return envia(res, 200, { ok: true });
       }
       return envia(res, 405, { erro: 'método não permitido' });
+    }
+    if (p.startsWith('/api/ia/')) {   // criação de riscos com os agentes designer + avaliador. Por enquanto só a dona usa; nada é publicado sem ela.
+      if (!sessao) return envia(res, 401, { erro: 'não conectada' });
+      if (!sessao.admin) return envia(res, 403, { erro: 'a criação por IA ainda está em teste com a administração' });
+      if (!motor) return envia(res, 503, { erro: 'A criação por IA ainda não está ligada: falta a chave ANTHROPIC_API_KEY no servidor.' });
+      if (p === '/api/ia/risco' && m === 'POST') { const b = await lerJson(req); return envia(res, 200, await motor.gerar({ pedido: b.pedido, autor: sessao.email, existentes: titulosBiblioteca() })); }
+      if (p === '/api/ia/fila' && m === 'GET') return envia(res, 200, { riscos: motor.fila(String(url.searchParams.get('status') || '') || null) });
+      if (p === '/api/ia/decidir' && m === 'POST') { const b = await lerJson(req); return envia(res, 200, motor.decidir(b.id, b.decisao, sessao.email)); }
+      return envia(res, 404, { erro: 'não encontrado' });
     }
     if (p.startsWith('/app/')) return arquivo(res, req, cfg.appDir, p.slice(4), { injetar: true, privado: true });
     return envia(res, 404, pagina('entrar.html').replace('<!--AVISO-->', '<p class="aviso">Página não encontrada.</p>'));

@@ -23,6 +23,7 @@ export function loadConfig(env = process.env) {
     devLinks: !prod && env.DEV_MOSTRAR_LINKS !== '0',   // em desenvolvimento, devolve o link de login na resposta (nunca em produção)
     sessaoDias: Number(env.SESSAO_DIAS || 30),
     acessoDias: Number(env.ACESSO_DIAS ?? 365),   // o Flora Essencial vale 12 meses; 0 = sem prazo
+    ia: { chave: env.ANTHROPIC_API_KEY || '', modelo: env.ANTHROPIC_MODEL || 'claude-opus-5-5', tentativas: Number(env.IA_TENTATIVAS || 3) },   // criação de riscos: só no servidor
   };
   const erros = [];
   if (prod) {
